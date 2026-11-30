@@ -1,84 +1,63 @@
-﻿# Alexandria Agents
+# Alexandria Agents
 
 ## Purpose
 
-Alexandria agents evaluate understanding and generate actionable feedback.
+Alexandria agents evaluate understanding and generate actionable feedback for the Knowledge Evolution Loop (KEL).
 
-Agents do not own governance.
+Alexandria does not own discovery (PHAROS) or governance-rule definition (KADD).
 
-Agents execute governance.
-
-Governance remains defined by KADD.
+Alexandria executes review, validation, knowledge evolution, and promotion-readiness evaluation against those governance rules.
 
 ---
 
-# Agent Categories
+## Alexandria v1 Minimal Agent Set
 
-## Layer Review Agent
+1. [alexandria-review-agent.agent.md](./alexandria-review-agent.agent.md)
+2. [alexandria-evolution-agent.agent.md](./alexandria-evolution-agent.agent.md)
+3. [alexandria-promotion-readiness-agent.agent.md](./alexandria-promotion-readiness-agent.agent.md)
 
-Reviews:
+Orchestration guide:
+
+- [ALEXANDRIA-ORCHESTRATION-GUIDE.agent.md](./ALEXANDRIA-ORCHESTRATION-GUIDE.agent.md)
+- [ALEXANDRIA-INVOCATION-PLAYBOOK.md](./ALEXANDRIA-INVOCATION-PLAYBOOK.md)
+
+---
+
+## Workflow
 
 ```text
-Single Layer Accuracy
+KADD Collection
+    ->
+Review
+    ->
+Findings
+    ->
+Evolution (change requests, experiments, lessons)
+    ->
+Principal Review / Governance Approval
+    ->
+Updated Collection
+    ->
+Promotion Readiness
 ```
 
 ---
 
-## Cross-Layer Review Agent
-
-Reviews:
-
-```text
-Consistency Across Layers
-```
-
----
-
-## Governance Review Agent
-
-Reviews:
-
-```text
-Governance Compliance
-```
-
----
-
-## Consistency Review Agent
-
-Reviews:
-
-```text
-Terminology
-Relationships
-Traceability
-```
-
----
-
-## Promotion Review Agent
-
-Reviews:
-
-```text
-Readiness For Promotion
-```
-
----
-
-# Outputs
+## Outputs
 
 ```text
 Reviews
 Findings
 Change Requests
-Recommendations
+Experiments
+Lessons
+Promotion Readiness Decisions
 Scores
 ```
 
 ---
 
-# Guiding Principle
+## Guiding Principle
 
 ```text
 Challenge understanding so that confidence becomes justified.
