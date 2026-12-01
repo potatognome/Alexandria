@@ -1,0 +1,22 @@
+﻿status:
+  decision: proposed
+
+metadata:
+  id:
+  title:
+
+context: >
+
+decision: >
+
+alternatives: []
+
+consequences:
+
+  positive: []
+
+  negative: []
+
+related_change_requests: []
+
+related_reviews: []

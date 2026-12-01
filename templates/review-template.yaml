@@ -1,0 +1,26 @@
+﻿status:
+  maturity: draft
+  review-status: not-reviewed
+
+metadata:
+  title:
+  subject:
+  reviewer:
+  date:
+
+scope:
+  artifacts: []
+
+observations: []
+
+findings: []
+
+recommendations: []
+
+change_requests: []
+
+confidence:
+  level:
+  rationale:
+
+next_actions: []

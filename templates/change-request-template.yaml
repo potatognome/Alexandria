@@ -1,0 +1,29 @@
+﻿status:
+  state: proposed
+
+metadata:
+  id:
+  title:
+
+source:
+  review:
+  finding:
+
+problem: >
+
+proposed_change: >
+
+rationale: >
+
+impact:
+
+  benefits: []
+
+  risks: []
+
+decision:
+
+  state: pending
+  approved_by:
+
+implementation_notes: >
