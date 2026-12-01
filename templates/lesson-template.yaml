@@ -1,20 +1,31 @@
-﻿status:
-  maturity: draft
-
+﻿id:
+udi:
+kind:
+version:
+tenant:
+source:
 metadata:
-  title:
+relations:
+validation:
+notes:
+content:
+  status:
+    maturity: draft
+  
+  metadata:
+    title:
 
-context: >
+  context: >
 
-lesson: >
+  lesson: >
 
-evidence: []
+  evidence: []
 
-applicability:
+  applicability:
 
-  domains: []
+    domains: []
 
-recommendations: []
+  recommendations: []
 
-confidence:
-  level:
+  confidence:
+    level:

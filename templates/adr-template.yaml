@@ -1,22 +1,33 @@
-﻿status:
-  decision: proposed
-
+﻿id:
+udi:
+kind:
+version:
+tenant:
+source:
 metadata:
-  id:
-  title:
+relations:
+validation:
+notes:
+content:
+  status:
+    decision: proposed
 
-context: >
+  metadata:
+    id:
+    title:
 
-decision: >
+  context: >
 
-alternatives: []
+  decision: >
 
-consequences:
+  alternatives: []
 
-  positive: []
+  consequences:
 
-  negative: []
+    positive: []
 
-related_change_requests: []
+    negative: []
 
-related_reviews: []
+  related_change_requests: []
+
+  related_reviews: []

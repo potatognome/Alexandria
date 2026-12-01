@@ -1,1 +1,11 @@
-﻿kind: schema
+﻿id:
+udi:
+kind: experiment
+version:
+tenant:
+source:
+metadata:
+relations:
+validation:
+notes:
+content:

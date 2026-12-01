@@ -1,26 +1,37 @@
-﻿status:
-  maturity: draft
-  review-status: not-reviewed
-
+﻿id:
+udi:
+kind:
+version:
+tenant:
+source:
 metadata:
-  title:
-  subject:
-  reviewer:
-  date:
+relations:
+validation:
+notes:
+content:
+  status:
+    maturity: draft
+    review-status: not-reviewed
 
-scope:
-  artifacts: []
+  metadata:
+    title:
+    subject:
+    reviewer:
+    date:
 
-observations: []
+  scope:
+    artifacts: []
 
-findings: []
+  observations: []
 
-recommendations: []
+  findings: []
 
-change_requests: []
+  recommendations: []
 
-confidence:
-  level:
-  rationale:
+  change_requests: []
 
-next_actions: []
+  confidence:
+    level:
+    rationale:
+
+  next_actions: []

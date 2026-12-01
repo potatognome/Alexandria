@@ -1,23 +1,34 @@
-﻿status:
-  maturity: draft
-
+﻿id:
+udi:
+kind:
+version:
+tenant:
+source:
 metadata:
-  title:
+relations:
+validation:
+notes:
+content:
+  status:
+    maturity: draft
 
-observation: >
+  metadata:
+    title:
 
-finding: >
+  observation: >
 
-evidence:
+  finding: >
 
-  - source:
-    rationale:
+  evidence:
 
-confidence:
-  level:
+    - source:
+      rationale:
 
-alternative_explanations: []
+  confidence:
+    level:
 
-related_reviews: []
+  alternative_explanations: []
 
-related_change_requests: []
+  related_reviews: []
+
+  related_change_requests: []

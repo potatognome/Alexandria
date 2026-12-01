@@ -1,29 +1,40 @@
-﻿status:
-  state: candidate
-
+﻿id:
+udi:
+kind:
+version:
+tenant:
+source:
 metadata:
-  title:
+relations:
+validation:
+notes:
+content:
+  status:
+    state: candidate
 
-candidate_type:
+  metadata:
+    title:
 
-  lesson:
-  pattern:
-  guidance:
-  framework:
+  candidate_type:
 
-source_artifacts: []
+    lesson:
+    pattern:
+    guidance:
+    framework:
 
-supporting_evidence: []
+  source_artifacts: []
 
-review_history: []
+  supporting_evidence: []
 
-confidence:
-  level:
+  review_history: []
 
-promotion_recommendation:
+  confidence:
+    level:
 
-  ready: false
+  promotion_recommendation:
 
-  rationale: >
+    ready: false
 
-future_actions: []
+    rationale: >
+
+  future_actions: []

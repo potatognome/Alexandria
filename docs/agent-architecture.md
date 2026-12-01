@@ -55,7 +55,6 @@ Examples:
 
 # Workflow
 
-`	ext
 KAD Collection
     ↓
 
@@ -80,7 +79,6 @@ Updated Collection
     ↓
 
 Promotion Evaluation
-`
 
 ---
 

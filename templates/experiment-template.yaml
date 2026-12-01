@@ -1,38 +1,49 @@
-﻿status:
-  maturity: draft
-
+﻿id:
+udi:
+kind:
+version:
+tenant:
+source:
 metadata:
-  title:
-
-hypothesis: >
-
-motivation: >
-
-parameters: {}
-
-constraints: []
-
-methodology: []
-
+relations:
 validation:
+notes:
+content:
+  status:
+    maturity: draft
 
-  criteria: []
+  metadata:
+    title:
 
-stress_tests: []
+  hypothesis: >
 
-edge_cases: []
+  motivation: >
 
-observations: []
+  parameters: {}
 
-findings: []
+  constraints: []
 
-alternative_explanations: []
+  methodology: []
 
-confidence:
+  validation:
 
-  level:
-  rationale:
+    criteria: []
 
-learned_knowledge: []
+  stress_tests: []
 
-future_work: []
+  edge_cases: []
+
+  observations: []
+
+  findings: []
+
+  alternative_explanations: []
+
+  confidence:
+
+    level:
+    rationale:
+
+  learned_knowledge: []
+
+  future_work: []

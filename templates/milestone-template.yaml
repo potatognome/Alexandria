@@ -1,16 +1,27 @@
-﻿status:
-  maturity: complete
-
+﻿id:
+udi:
+kind:
+version:
+tenant:
+source:
 metadata:
-  title:
-  date:
+relations:
+validation:
+notes:
+content:
+  status:
+    maturity: complete
 
-summary: >
+  metadata:
+    title:
+    date:
 
-significance: >
+  summary: >
 
-outcomes: []
+  significance: >
 
-related_artifacts: []
+  outcomes: []
 
-lessons: []
+  related_artifacts: []
+
+  lessons: []

@@ -1,8 +1,16 @@
 ---
 name: alexandria-promotion-readiness-agent
 description: Assesses readiness for archival/publication promotion based on review and evolution evidence.
-argument-hint: "alexandria promotion readiness"
 ---
+
+udi: alexandria.meta.agents.alexandria-promotion-readiness-agent
+version: 1.1.0
+source:
+  author: Principal
+  created: 2026-11-30
+  last-updated: 2026-11-30
+  path: agents/alexandria-promotion-readiness-agent.agent.md
+argument-hint: "alexandria promotion readiness"
 
 # Alexandria Promotion Readiness Agent
 

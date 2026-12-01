@@ -8,27 +8,23 @@ Describe Alexandria's role within the Knowledge Evolution Loop (KEL).
 
 # Knowledge Evolution Loop
 
-`	ext
-Uncertainty
-    ↓
-
-PHAROS
-    Discover
+**Present State (Uncertainty)**
 
     ↓
 
-KADD
-    Structure
+PHAROS (Discovery)
 
     ↓
 
-Alexandria
-    Evaluate
+KADD (Structure)
 
     ↓
 
-Seshat
-    Preserve
+Alexandria (Evaluate)
+
+    ↓
+
+Seshat (Archive)
 
     ↓
 
@@ -37,7 +33,6 @@ Improved Understanding
     ↓
 
 PHAROS
-`
 
 ---
 

@@ -1,5 +1,13 @@
 # Alexandria v1 Invocation Playbook
 
+udi: alexandria.meta.agent-playbook.alexandria-invocation-playbook
+version: 1.1.0
+source:
+  author: Principal
+  created: 2026-11-30
+  last-updated: 2026-11-30
+  path: agents/ALEXANDRIA-INVOCATION-PLAYBOOK.md
+
 ## Purpose
 
 Provide a simple, repeatable way to run the Alexandria 3-agent cycle end-to-end.
@@ -51,6 +59,15 @@ Generate:
 4) evolution plan
 5) proposal completeness results
 Store outputs in <CYCLE_OUTPUT_PATH>/evolution/<YYYY-MM-DD>/.
+Use the same change request folder scaffolding as the KADD workflow:
+- proposals/inbox/
+- proposals/active/
+- proposals/approved/
+- proposals/rejected/
+- reviews/
+- archive/
+- historical/
+- templates/
 No canonical KADD edits.
 ```
 

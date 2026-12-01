@@ -1,29 +1,40 @@
-﻿status:
-  state: proposed
-
-metadata:
-  id:
-  title:
-
+﻿id:
+udi:
+kind:
+version:
+tenant:
 source:
-  review:
-  finding:
+metadata:
+relations:
+validation:
+notes:
+content:
+  status:
+    state: proposed
 
-problem: >
+  metadata:
+    id:
+    title:
 
-proposed_change: >
+  source:
+    review:
+    finding:
 
-rationale: >
+  problem: >
 
-impact:
+  proposed_change: >
 
-  benefits: []
+  rationale: >
 
-  risks: []
+  impact:
 
-decision:
+    benefits: []
 
-  state: pending
-  approved_by:
+    risks: []
 
-implementation_notes: >
+  decision:
+
+    state: pending
+    approved_by:
+
+  implementation_notes: >

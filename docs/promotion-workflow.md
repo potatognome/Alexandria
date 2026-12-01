@@ -8,8 +8,8 @@ Describe how understanding evolves toward canonical publication.
 
 # Promotion Lifecycle
 
-`	ext
 Observation
+
     ↓
 
 Review
@@ -37,7 +37,6 @@ Promotion Candidate
     ↓
 
 Future Publication
-`
 
 ---
 
@@ -79,14 +78,16 @@ Promotion candidates should be archived before publication.
 
 Future publication flow:
 
-`	ext
 Alexandria
+
     ↓
 
 Seshat
+
     ↓
 
 KADDamy
-`
+
+---
 
 Publication should occur only after validation and preservation.
