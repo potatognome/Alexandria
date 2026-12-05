@@ -1,0 +1,42 @@
+[2026-12-04T19:20:07] script=cmf-populate-source-last-updated-date.ps1 dryrun=True
+[2026-12-04T19:20:07] DRYRUN UPDATE: C:\Repository\Daniel\dev_local\Alexandria\canonical\core.schemas\cmf.schema.yaml
+[2026-12-04T19:20:07] DRYRUN UPDATE: C:\Repository\Daniel\dev_local\Alexandria\canonical\core.schemas\schema.schema.yaml
+[2026-12-04T19:20:07] DRYRUN UPDATE: C:\Repository\Daniel\dev_local\Alexandria\canonical\kadd\1-definitions\1-01-vision.yaml
+[2026-12-04T19:20:07] DRYRUN UPDATE: C:\Repository\Daniel\dev_local\Alexandria\canonical\kadd\1-definitions\1-02-project-profile.yaml
+[2026-12-04T19:20:07] DRYRUN UPDATE: C:\Repository\Daniel\dev_local\Alexandria\canonical\kadd\1-definitions\1-04-principles.yaml
+[2026-12-04T19:20:07] DRYRUN UPDATE: C:\Repository\Daniel\dev_local\Alexandria\canonical\kadd\2-architecture\2-01-systems.yaml
+[2026-12-04T19:20:07] DRYRUN UPDATE: C:\Repository\Daniel\dev_local\Alexandria\canonical\kadd\2-architecture\2-03-relationships.yaml
+[2026-12-04T19:20:07] DRYRUN UPDATE: C:\Repository\Daniel\dev_local\Alexandria\canonical\kadd\3-planning\3-01-requirements.yaml
+[2026-12-04T19:20:07] DRYRUN UPDATE: C:\Repository\Daniel\dev_local\Alexandria\canonical\kadd\5-post-implementation\5-01-research.yaml
+[2026-12-04T19:20:07] NOOP: C:\Repository\Daniel\dev_local\Alexandria\docs\agent-architecture.yaml
+[2026-12-04T19:20:07] NOOP: C:\Repository\Daniel\dev_local\Alexandria\docs\ecosystem-map.yaml
+[2026-12-04T19:20:07] NOOP: C:\Repository\Daniel\dev_local\Alexandria\docs\experiment-framework.yaml
+[2026-12-04T19:20:07] NOOP: C:\Repository\Daniel\dev_local\Alexandria\docs\kel-workflow.yaml
+[2026-12-04T19:20:07] NOOP: C:\Repository\Daniel\dev_local\Alexandria\docs\lesson-framework.yaml
+[2026-12-04T19:20:07] NOOP: C:\Repository\Daniel\dev_local\Alexandria\docs\methodology.yaml
+[2026-12-04T19:20:07] NOOP: C:\Repository\Daniel\dev_local\Alexandria\docs\promotion-framework.yaml
+[2026-12-04T19:20:07] NOOP: C:\Repository\Daniel\dev_local\Alexandria\docs\promotion-workflow.yaml
+[2026-12-04T19:20:07] NOOP: C:\Repository\Daniel\dev_local\Alexandria\docs\review-framework.yaml
+[2026-12-04T19:20:07] NOOP: C:\Repository\Daniel\dev_local\Alexandria\examples\prismata-kadd-orchestration-2026-12-04\01-review-report.yaml
+[2026-12-04T19:20:07] NOOP: C:\Repository\Daniel\dev_local\Alexandria\examples\prismata-kadd-orchestration-2026-12-04\02-findings-register.yaml
+[2026-12-04T19:20:07] NOOP: C:\Repository\Daniel\dev_local\Alexandria\examples\prismata-kadd-orchestration-2026-12-04\03-scorecard.yaml
+[2026-12-04T19:20:07] NOOP: C:\Repository\Daniel\dev_local\Alexandria\examples\prismata-kadd-orchestration-2026-12-04\04-governance-compliance-evaluation.yaml
+[2026-12-04T19:20:07] NOOP: C:\Repository\Daniel\dev_local\Alexandria\examples\prismata-kadd-orchestration-2026-12-04\05-prioritized-change-requests.yaml
+[2026-12-04T19:20:07] NOOP: C:\Repository\Daniel\dev_local\Alexandria\examples\prismata-kadd-orchestration-2026-12-04\06-experiment-backlog.yaml
+[2026-12-04T19:20:07] NOOP: C:\Repository\Daniel\dev_local\Alexandria\examples\prismata-kadd-orchestration-2026-12-04\07-lessons-update-set.yaml
+[2026-12-04T19:20:07] NOOP: C:\Repository\Daniel\dev_local\Alexandria\examples\prismata-kadd-orchestration-2026-12-04\08-evolution-plan-report.yaml
+[2026-12-04T19:20:07] NOOP: C:\Repository\Daniel\dev_local\Alexandria\examples\prismata-kadd-orchestration-2026-12-04\09-proposal-completeness-results.yaml
+[2026-12-04T19:20:07] NOOP: C:\Repository\Daniel\dev_local\Alexandria\examples\prismata-kadd-orchestration-2026-12-04\10-promotion-readiness-report.yaml
+[2026-12-04T19:20:07] NOOP: C:\Repository\Daniel\dev_local\Alexandria\examples\prismata-kadd-orchestration-2026-12-04\11-promotion-decision.yaml
+[2026-12-04T19:20:07] NOOP: C:\Repository\Daniel\dev_local\Alexandria\examples\prismata-kadd-orchestration-2026-12-04\12-blocker-register.yaml
+[2026-12-04T19:20:07] NOOP: C:\Repository\Daniel\dev_local\Alexandria\examples\prismata-kadd-orchestration-2026-12-04\13-promotion-evidence-packet-index.yaml
+[2026-12-04T19:20:07] DRYRUN UPDATE: C:\Repository\Daniel\dev_local\Alexandria\schemas\experiment.schema.yaml
+[2026-12-04T19:20:07] DRYRUN UPDATE: C:\Repository\Daniel\dev_local\Alexandria\templates\cmf-wraps\adr-template.yaml
+[2026-12-04T19:20:07] DRYRUN UPDATE: C:\Repository\Daniel\dev_local\Alexandria\templates\cmf-wraps\change-request-template.yaml
+[2026-12-04T19:20:07] DRYRUN UPDATE: C:\Repository\Daniel\dev_local\Alexandria\templates\cmf-wraps\experiment-template.yaml
+[2026-12-04T19:20:07] DRYRUN UPDATE: C:\Repository\Daniel\dev_local\Alexandria\templates\cmf-wraps\finding-template.yaml
+[2026-12-04T19:20:07] DRYRUN UPDATE: C:\Repository\Daniel\dev_local\Alexandria\templates\cmf-wraps\lesson-template.yaml
+[2026-12-04T19:20:07] DRYRUN UPDATE: C:\Repository\Daniel\dev_local\Alexandria\templates\cmf-wraps\milestone-template.yaml
+[2026-12-04T19:20:07] DRYRUN UPDATE: C:\Repository\Daniel\dev_local\Alexandria\templates\cmf-wraps\promotion-candidate-template.yaml
+[2026-12-04T19:20:07] DRYRUN UPDATE: C:\Repository\Daniel\dev_local\Alexandria\templates\cmf-wraps\review-template.yaml
+[2026-12-04T19:20:07] SUMMARY updated=18 skipped_non_compliant=0 dryrun=True

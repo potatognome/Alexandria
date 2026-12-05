@@ -1,0 +1,99 @@
+id: 08-evolution-plan-report
+udi: alexandria.cycle.evolution.plan-report.prismata-kadd-20261204.008
+kind: document
+version: 1.0.0
+tenant: unknown
+source:
+  created-by: CMF-Wrapper-Utility
+  created-date: 2026-12-04
+  last-updated-date: 2026-12-04
+  path: examples/prismata-kadd-orchestration-2026-12-04/08-evolution-plan-report.md
+metadata:
+  tags: []
+relations:
+  priority: null
+  dependencies: null
+  inherits: null
+validation:
+  agent-review:
+    last-review-date: null
+    next-review-date: null
+    reference-path: null
+    findings: null
+notes: []
+content:
+  markdown: |+
+    udi: alexandria.cycle.evolution.plan-report.prismata-kadd-20261204.008
+    version: 1.0.0
+    source:
+      author: alexandria-orchestration-guide
+      created: 2026-12-04
+      path: examples/prismata-kadd-orchestration-2026-12-04/08-evolution-plan-report.md
+
+    # Evolution Plan Report
+
+    ## Plan Window
+
+    - Start: immediate
+    - End: next governance checkpoint
+
+    ## Execution Sequence
+
+    1. Execute CR-001 (parser reliability) first.
+    2. Execute CR-002 (ID normalization) second.
+    3. Execute CR-003 (review schedule closure) third.
+    4. Run experiments EXP-001..003 in parallel where non-blocking.
+
+    ## Exit Criteria
+
+    - All three change requests closed with evidence.
+    - Parser check passes on all 25 canonical files.
+    - Overdue next-review-date count reduced to zero.
+    - ID normalization rule satisfied across collection.
+
+  structure:
+    headings:
+      - level: 1
+        title: Evolution Plan Report
+      - level: 2
+        title: Plan Window
+      - level: 2
+        title: Execution Sequence
+      - level: 2
+        title: Exit Criteria
+    sections:
+      - level: 1
+        title: Evolution Plan Report
+      - level: 2
+        title: Plan Window
+      - level: 2
+        title: Execution Sequence
+      - level: 2
+        title: Exit Criteria
+    paragraphs:
+      - text: |-
+          udi: alexandria.cycle.evolution.plan-report.prismata-kadd-20261204.008
+          version: 1.0.0
+          source:
+            author: alexandria-orchestration-guide
+            created: 2026-12-04
+            path: examples/prismata-kadd-orchestration-2026-12-04/08-evolution-plan-report.md
+    lists:
+      - type: bullet
+        items:
+          - "Start: immediate"
+          - "End: next governance checkpoint"
+      - type: numbered
+        items:
+          - Execute CR-001 (parser reliability) first.
+          - Execute CR-002 (ID normalization) second.
+          - Execute CR-003 (review schedule closure) third.
+          - Run experiments EXP-001..003 in parallel where non-blocking.
+      - type: bullet
+        items:
+          - All three change requests closed with evidence.
+          - Parser check passes on all 25 canonical files.
+          - Overdue next-review-date count reduced to zero.
+          - ID normalization rule satisfied across collection.
+    tables: []
+    code-blocks: []

@@ -1,0 +1,120 @@
+id: 02-findings-register
+udi: alexandria.cycle.review.findings.prismata-kadd-20261204.002
+kind: document
+version: 1.0.0
+tenant: unknown
+source:
+  created-by: CMF-Wrapper-Utility
+  created-date: 2026-12-04
+  last-updated-date: 2026-12-04
+  path: examples/prismata-kadd-orchestration-2026-12-04/02-findings-register.md
+metadata:
+  tags: []
+relations:
+  priority: null
+  dependencies: null
+  inherits: null
+validation:
+  agent-review:
+    last-review-date: null
+    next-review-date: null
+    reference-path: null
+    findings: null
+notes: []
+content:
+  markdown: |+
+    udi: alexandria.cycle.review.findings.prismata-kadd-20261204.002
+    version: 1.0.0
+    source:
+      author: alexandria-orchestration-guide
+      created: 2026-12-04
+      path: examples/prismata-kadd-orchestration-2026-12-04/02-findings-register.md
+
+    # Prismata KADD Findings Register
+
+    | ID | Severity | Title | Evidence | Impact | Owner |
+    |---|---|---|---|---|---|
+    | F-001 | High | Duplicate YAML key prevents strict parse | `1-definitions/1-00-documentation-discipline.yaml` | Breaks deterministic parser-based automation | Architecture team |
+    | F-002 | High | Duplicate YAML key prevents strict parse | `4-implementation/4-05-development.yaml` | Breaks deterministic parser-based automation | Architecture team |
+    | F-003 | Medium | Overdue next-review-date across implementation/reference | 9 files dated `2026-12-03` while run date is `2026-12-04` | Review cadence drift | Review operations |
+    | F-004 | Medium | ID prefix non-uniformity | `KAD-KADD-...` and `PRISMATA-KAD-...` variants | Weakens uniform identity conventions | Documentation governance |
+    | F-005 | Positive | Full validation status coverage | 25/25 files contain `review-status: completed` and `validation-status: valid` | Indicates disciplined review execution | Review operations |
+
+    ## Evidence Notes
+
+    - Total files in scope: 25
+    - YAML parser failures observed: 2
+    - Overdue next review files observed: 9
+    - ID prefix mismatch files observed: 2
+
+  structure:
+    headings:
+      - level: 1
+        title: Prismata KADD Findings Register
+      - level: 2
+        title: Evidence Notes
+    sections:
+      - level: 1
+        title: Prismata KADD Findings Register
+      - level: 2
+        title: Evidence Notes
+    paragraphs:
+      - text: |-
+          udi: alexandria.cycle.review.findings.prismata-kadd-20261204.002
+          version: 1.0.0
+          source:
+            author: alexandria-orchestration-guide
+            created: 2026-12-04
+            path: examples/prismata-kadd-orchestration-2026-12-04/02-findings-register.md
+    lists:
+      - type: bullet
+        items:
+          - "Total files in scope: 25"
+          - "YAML parser failures observed: 2"
+          - "Overdue next review files observed: 9"
+          - "ID prefix mismatch files observed: 2"
+    tables:
+      - header:
+          - ID
+          - Severity
+          - Title
+          - Evidence
+          - Impact
+          - Owner
+        rows:
+          -
+            - F-001
+            - High
+            - Duplicate YAML key prevents strict parse
+            - "`1-definitions/1-00-documentation-discipline.yaml`"
+            - Breaks deterministic parser-based automation
+            - Architecture team
+          -
+            - F-002
+            - High
+            - Duplicate YAML key prevents strict parse
+            - "`4-implementation/4-05-development.yaml`"
+            - Breaks deterministic parser-based automation
+            - Architecture team
+          -
+            - F-003
+            - Medium
+            - Overdue next-review-date across implementation/reference
+            - 9 files dated `2026-12-03` while run date is `2026-12-04`
+            - Review cadence drift
+            - Review operations
+          -
+            - F-004
+            - Medium
+            - ID prefix non-uniformity
+            - "`KAD-KADD-...` and `PRISMATA-KAD-...` variants"
+            - Weakens uniform identity conventions
+            - Documentation governance
+          -
+            - F-005
+            - Positive
+            - Full validation status coverage
+            - "25/25 files contain `review-status: completed` and `validation-status: valid`"
+            - Indicates disciplined review execution
+            - Review operations
+    code-blocks: []

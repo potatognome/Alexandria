@@ -1,0 +1,15 @@
+[2026-12-04T19:20:15] script=cmf-handler.ps1 dryrun=True
+[2026-12-04T19:20:15] DRYRUN WRITE: C:\Repository\Daniel\dev_local\Alexandria\examples\prismata-kadd-orchestration-2026-12-04\01-review-report.yaml
+[2026-12-04T19:20:15] DRYRUN WRITE: C:\Repository\Daniel\dev_local\Alexandria\examples\prismata-kadd-orchestration-2026-12-04\02-findings-register.yaml
+[2026-12-04T19:20:15] DRYRUN WRITE: C:\Repository\Daniel\dev_local\Alexandria\examples\prismata-kadd-orchestration-2026-12-04\03-scorecard.yaml
+[2026-12-04T19:20:16] DRYRUN WRITE: C:\Repository\Daniel\dev_local\Alexandria\examples\prismata-kadd-orchestration-2026-12-04\04-governance-compliance-evaluation.yaml
+[2026-12-04T19:20:16] DRYRUN WRITE: C:\Repository\Daniel\dev_local\Alexandria\examples\prismata-kadd-orchestration-2026-12-04\05-prioritized-change-requests.yaml
+[2026-12-04T19:20:16] DRYRUN WRITE: C:\Repository\Daniel\dev_local\Alexandria\examples\prismata-kadd-orchestration-2026-12-04\06-experiment-backlog.yaml
+[2026-12-04T19:20:16] DRYRUN WRITE: C:\Repository\Daniel\dev_local\Alexandria\examples\prismata-kadd-orchestration-2026-12-04\07-lessons-update-set.yaml
+[2026-12-04T19:20:16] DRYRUN WRITE: C:\Repository\Daniel\dev_local\Alexandria\examples\prismata-kadd-orchestration-2026-12-04\08-evolution-plan-report.yaml
+[2026-12-04T19:20:16] DRYRUN WRITE: C:\Repository\Daniel\dev_local\Alexandria\examples\prismata-kadd-orchestration-2026-12-04\09-proposal-completeness-results.yaml
+[2026-12-04T19:20:16] DRYRUN WRITE: C:\Repository\Daniel\dev_local\Alexandria\examples\prismata-kadd-orchestration-2026-12-04\10-promotion-readiness-report.yaml
+[2026-12-04T19:20:16] DRYRUN WRITE: C:\Repository\Daniel\dev_local\Alexandria\examples\prismata-kadd-orchestration-2026-12-04\11-promotion-decision.yaml
+[2026-12-04T19:20:16] DRYRUN WRITE: C:\Repository\Daniel\dev_local\Alexandria\examples\prismata-kadd-orchestration-2026-12-04\12-blocker-register.yaml
+[2026-12-04T19:20:16] DRYRUN WRITE: C:\Repository\Daniel\dev_local\Alexandria\examples\prismata-kadd-orchestration-2026-12-04\13-promotion-evidence-packet-index.yaml
+[2026-12-04T19:20:16] SUMMARY failures=0 dryrun=True
