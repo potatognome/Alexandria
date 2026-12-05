@@ -1,0 +1,54 @@
+﻿id:
+udi:
+kind: milestone
+version: 1.0.0
+tenant:
+
+source:
+  author:
+  created: <creation-datestamp (YYYY-MM-DD) (GMT-5:00)>
+  last-updated: <runtime-datestamp (YYYY-MM-DD) (GMT-5:00)>
+  path: <runtime-filepath>
+
+metadata:
+  name: 
+  description: >
+    
+  tags:
+    - milestone
+    - MSL
+
+relations:
+  priority: 
+
+  imports: []
+  # List items by UDI reference.  e.g. prismata.kad.reference.glossary
+
+  dependencies: []
+  # List items by UDI reference.  e.g. prismata.kad.reference.glossary
+  
+validation:
+  agent-review:
+    review-status:
+    validation-status: 
+    review-score:
+    last-review-date:
+    next-review-date:
+    last-review-path:
+    findings: []
+
+notes:
+
+content:
+  status:
+    maturity: complete
+
+  summary: >
+
+  significance: >
+
+  outcomes: []
+
+  related_artifacts: []
+
+  lessons: []

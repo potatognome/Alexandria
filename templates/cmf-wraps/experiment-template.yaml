@@ -1,0 +1,77 @@
+﻿id:
+udi:
+kind: experiment
+version: 1.0.0
+tenant:
+
+source:
+  author:
+  created: <creation-datestamp (YYYY-MM-DD) (GMT-5:00)>
+  last-updated: <runtime-datestamp (YYYY-MM-DD) (GMT-5:00)>
+  path: <runtime-filepath>
+
+metadata:
+  name: 
+  description: >
+    
+  tags:
+    - experiment
+    - EXP
+
+relations:
+  priority: 
+
+  imports: []
+  # List items by UDI reference.  e.g. prismata.kad.reference.glossary
+
+  dependencies: []
+  # List items by UDI reference.  e.g. prismata.kad.reference.glossary
+  
+validation:
+  agent-review:
+    review-status:
+    validation-status: 
+    review-score:
+    last-review-date:
+    next-review-date:
+    last-review-path:
+    findings: []
+
+notes:
+
+content:
+  status:
+    maturity: draft
+
+  hypothesis: >
+
+  motivation: >
+
+  parameters: {}
+
+  constraints: []
+
+  methodology: []
+
+  validation:
+
+    criteria: []
+
+  stress_tests: []
+
+  edge_cases: []
+
+  observations: []
+
+  findings: []
+
+  alternative_explanations: []
+
+  confidence:
+
+    level:
+    rationale:
+
+  learned_knowledge: []
+
+  future_work: []

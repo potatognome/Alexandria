@@ -1,0 +1,62 @@
+﻿id:
+udi:
+kind: review
+version: 1.0.0
+tenant:
+
+source:
+  author:
+  created: <creation-datestamp (YYYY-MM-DD) (GMT-5:00)>
+  last-updated: <runtime-datestamp (YYYY-MM-DD) (GMT-5:00)>
+  path: <runtime-filepath>
+
+metadata:
+  name: 
+  description: >
+    
+  tags:
+    - review
+    - REV
+
+relations:
+  priority: 
+
+  imports: []
+  # List items by UDI reference.  e.g. prismata.kad.reference.glossary
+
+  dependencies: []
+  # List items by UDI reference.  e.g. prismata.kad.reference.glossary
+  
+validation:
+  agent-review:
+    review-status:
+    validation-status: 
+    review-score:
+    last-review-date:
+    next-review-date:
+    last-review-path:
+    findings: []
+
+notes:
+
+content:
+  status:
+    maturity: draft
+    review-status: not-reviewed
+
+  scope:
+    artifacts: []
+
+  observations: []
+
+  findings: []
+
+  recommendations: []
+
+  change_requests: []
+
+  confidence:
+    level:
+    rationale:
+
+  next_actions: []
