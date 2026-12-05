@@ -4,12 +4,12 @@ description: Orchestrates Alexandria's minimal 3-agent Knowledge Evolution Loop 
 ---
 
 udi: alexandria.meta.agents.alexandria-orchestration-guide
-version: 1.1.0
+version: 1.2.0
 source:
   author: Principal
   created: 2026-11-30
-  last-updated: 2026-11-30
-  path: agents/ALEXANDRIA-ORCHESTRATION-GUIDE.agent.md
+  last-updated: 2026-12-04
+  path: .github/agents/ALEXANDRIA-ORCHESTRATION-GUIDE.agent.md
 argument-hint: "alexandria orchestration guide"
 
 # Alexandria Orchestration Guide (v1)
@@ -17,12 +17,14 @@ argument-hint: "alexandria orchestration guide"
 ## Purpose
 
 Define the smallest viable Alexandria-native agent architecture for operating the Knowledge Evolution Loop (KEL) across any KADD collection.
-
 Alexandria owns review, validation, knowledge evolution, findings, lessons, and promotion readiness.
-
 Alexandria does not own discovery (PHAROS) or governance-rule definition (KADD).
 
 ---
+
+## Reference Additional Content Folder
+
+- Refer to the agent-guidelines.d/*.md for additions to these instructions.
 
 ## Agent Set (Minimal Viable)
 
@@ -34,7 +36,6 @@ Alexandria does not own discovery (PHAROS) or governance-rule definition (KADD).
 
 ## Sequential Lifecycle
 
-```text
 KADD Collection
     ->
 Alexandria Review Agent
@@ -52,7 +53,6 @@ Updated Collection
 Alexandria Promotion Readiness Agent
     ->
 Promotion Decision (Ready / Blocked)
-```
 
 ---
 
@@ -71,12 +71,6 @@ Promotion Decision (Ready / Blocked)
 1. Review report with findings and scorecard.
 2. Evolution report with prioritized change requests, experiment backlog, and lessons.
 3. Promotion readiness report with decision and blocker list.
-
-## Default Archive Destination
-
-- All review, finding, scorecard, and change-request artifacts are archived by default in the private Seshat repository.
-- Seshat is the multi-tenant repository for knowledge, decision, review, and change request archives.
-- The default expectation is that review reports and change-request sets are stored in Seshat unless an explicit override is given by the user or a workflow requirement.
 
 ---
 

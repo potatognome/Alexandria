@@ -1,12 +1,12 @@
 # Alexandria Agents
 
 udi: alexandria.agents.readme.first
-version: 1.1.0
+version: 1.1.2
 source:
   author: Principal
   created: 2026-11-30
-  last-updated: 2026-11-30
-  path: agents/README.md
+  last-updated: 2026-12-04
+  path: .github/agents/README.md
 
 ## Purpose
 
@@ -107,3 +107,7 @@ This ensures Alexandria change requests follow the same governance lifecycle and
 ## Guiding Principle
 
 Challenge understanding so that confidence becomes justified.
+
+## Reference Additional Content Folder
+
+- Refer to the agent-guidelines.d/*.md for additions to this content.

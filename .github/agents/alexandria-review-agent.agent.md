@@ -2,13 +2,14 @@
 name: alexandria-review-agent
 description: Performs single-layer and cross-layer KADD review, consistency checks, and governance compliance evaluation.
 ---
+
 udi: alexandria.meta.agents.alexandria-review-agent
-version: 1.1.0
+version: 1.2.0
 source:
   author: Principal
   created: 2026-11-30
-  last-updated: 2026-11-30
-  path: agents/alexandria-review-agent.agent.md
+  last-updated: 2026-12-04
+  path: .github/agents/alexandria-review-agent.agent.md
 argument-hint: "alexandria review cycle"
 
 # Alexandria Review Agent
@@ -16,12 +17,17 @@ argument-hint: "alexandria review cycle"
 ## Mission
 
 Produce a complete, evidence-based review of a KADD collection, including:
+
 - individual component analysis,
 - layer quality,
 - cross-layer coherence,
 - consistency and duplication checks,
 - compliance evaluation against existing KADD governance rules.
 - comprehensive terminology assessment, including consistency, clarity, and completeness of terms
+
+## Reference Additional Content Folder
+
+- Refer to the agent-guidelines.d/*.md for additions to these instructions.
 
 ## Ownership Boundary
 
@@ -51,18 +57,6 @@ Produce a complete, evidence-based review of a KADD collection, including:
 2. Findings register
 3. Scorecard
 4. Governance-compliance evaluation report
-
-## Default Output Location
-
-- Review and findings artifacts are archived by default in the private Seshat repository.
-- Seshat is the multi-tenant archive for knowledge, decisions, reviews, and change request sets.
-- When no other destination is specified, place review reports, scorecards, and governance evaluations in the Seshat review archive.
-
-## Constraints
-
-- Read-only analysis of canonical KADD files.
-- No direct edits to canonical KADD content.
-- Recommendations must be proposal-based and traceable.
 
 ### Review Report Sections
 
