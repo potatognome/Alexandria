@@ -1,0 +1,44 @@
+id: ecosystem-map
+udi: unknown.meta.document.ecosystem-map
+kind: document
+version: 1.0.0
+tenant: unknown
+source:
+  created-by: CMF-Wrapper-Utility
+  created-date: 2026-12-02
+  last-updated-date: 2026-12-02
+  path: docs/ecosystem-map.md
+metadata:
+  tags: []
+relations:
+  priority: null
+  dependencies: null
+  inherits: null
+validation:
+  agent-review:
+    last-review-date: null
+    next-review-date: null
+    reference-path: null
+    findings: null
+notes: []
+content:
+  markdown: |+
+    # Ecosystem Map
+
+    Knowledge Evolution Loop (KEL)
+
+    PHAROS
+        discovers understanding
+
+    KADD
+        structures understanding
+
+    Alexandria
+        preserves and evolves understanding
+
+    Seshat
+        stewards the living knowledge corpus
+
+    Golden Question:
+
+    How do you know?

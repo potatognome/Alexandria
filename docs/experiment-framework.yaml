@@ -1,0 +1,26 @@
+id: experiment-framework
+udi: unknown.meta.document.experiment-framework
+kind: document
+version: 1.0.0
+tenant: unknown
+source:
+  created-by: CMF-Wrapper-Utility
+  created-date: 2026-12-02
+  last-updated-date: 2026-12-02
+  path: docs/experiment-framework.md
+metadata:
+  tags: []
+relations:
+  priority: null
+  dependencies: null
+  inherits: null
+validation:
+  agent-review:
+    last-review-date: null
+    next-review-date: null
+    reference-path: null
+    findings: null
+notes: []
+content:
+  markdown: |+
+    # Experiment Framework

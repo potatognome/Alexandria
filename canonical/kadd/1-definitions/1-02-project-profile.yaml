@@ -1,0 +1,36 @@
+﻿id: project-profile
+udi: alexandria.kad.definitions.project-profile
+kind: kad-document
+version: 1.0.0
+tenant: Alexandria
+
+source: {}
+
+metadata:
+  title: Project Profile
+
+relations: []
+
+validation: {}
+
+notes: []
+
+content:
+  project_type: evaluation-system
+  lifecycle_stage: first-draft
+
+  inputs:
+    - cmf-artifact
+    - structured-artifact
+    - kad-artifact
+
+  outputs:
+    - review
+    - finding
+    - change-request
+    - lesson
+    - promotion-candidate
+
+  downstream_consumers:
+    - seshat
+    - sia

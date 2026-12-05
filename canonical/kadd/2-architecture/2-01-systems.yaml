@@ -1,0 +1,38 @@
+﻿id: systems
+udi: alexandria.kad.architecture.systems
+kind: kad-document
+version: 1.0.0
+tenant: Alexandria
+
+source: {}
+
+metadata:
+  title: Systems
+
+relations: []
+
+validation: {}
+
+notes: []
+
+content:
+  systems:
+    - name: review-engine
+      purpose: >
+        Evaluate artifacts and produce reviews.
+
+    - name: finding-engine
+      purpose: >
+        Extract findings from reviews.
+
+    - name: change-request-engine
+      purpose: >
+        Generate improvement proposals.
+
+    - name: lesson-engine
+      purpose: >
+        Generate reusable lessons.
+
+    - name: promotion-engine
+      purpose: >
+        Identify promotion candidates.

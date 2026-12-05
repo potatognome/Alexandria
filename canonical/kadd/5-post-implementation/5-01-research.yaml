@@ -1,0 +1,38 @@
+﻿id: research
+udi: alexandria.kad.post-implementation.research
+kind: kad-document
+version: 1.0.0
+tenant: Alexandria
+
+source: {}
+
+metadata:
+  title: Research
+
+relations: []
+
+validation: {}
+
+notes: []
+
+content:
+  research_questions:
+    - >
+      Which findings most frequently
+      generate accepted change requests?
+
+    - >
+      Which reviews produce the most
+      actionable outcomes?
+
+    - >
+      Which lessons repeatedly emerge
+      across repositories?
+
+    - >
+      Which artifact categories produce
+      the most long-term value?
+
+    - >
+      How should promotion candidates
+      be evaluated?

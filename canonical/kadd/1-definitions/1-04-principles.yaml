@@ -1,0 +1,26 @@
+﻿id: principles
+udi: alexandria.kad.definitions.principles
+kind: kad-document
+version: 1.0.0
+tenant: Alexandria
+
+source: {}
+
+metadata:
+  title: Principles
+
+relations: []
+
+validation: {}
+
+notes: []
+
+content:
+  principles:
+    - Findings must be evidence-backed.
+    - Recommendations must be traceable.
+    - Reviews should be reproducible.
+    - Assumptions should remain visible.
+    - Contradictory evidence must be preserved.
+    - Lessons must retain lineage.
+    - Alexandria evaluates but does not decide.

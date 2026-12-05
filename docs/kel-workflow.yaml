@@ -1,0 +1,98 @@
+id: kel-workflow
+udi: unknown.meta.document.kel-workflow
+kind: document
+version: 1.0.0
+tenant: unknown
+source:
+  created-by: CMF-Wrapper-Utility
+  created-date: 2026-12-02
+  last-updated-date: 2026-12-02
+  path: docs/kel-workflow.md
+metadata:
+  tags: []
+relations:
+  priority: null
+  dependencies: null
+  inherits: null
+validation:
+  agent-review:
+    last-review-date: null
+    next-review-date: null
+    reference-path: null
+    findings: null
+notes: []
+content:
+  markdown: |+
+    # KEL Workflow
+
+    ## Purpose
+
+    Describe Alexandria's role within the Knowledge Evolution Loop (KEL).
+
+    ---
+
+    # Knowledge Evolution Loop
+
+    **Present State (Uncertainty)**
+
+        ↓
+
+    PHAROS (Discovery)
+
+        ↓
+
+    KADD (Structure)
+
+        ↓
+
+    Alexandria (Evaluate)
+
+        ↓
+
+    Seshat (Archive)
+
+        ↓
+
+    Improved Understanding
+
+        ↓
+
+    PHAROS
+
+    ---
+
+    # Alexandria Responsibilities
+
+    Alexandria evaluates understanding.
+
+    Alexandria owns:
+
+    - Review Agents
+    - Knowledge Evolution Agents
+    - Experiment Frameworks
+    - Promotion Frameworks
+
+    Alexandria does not own:
+
+    - Discovery
+    - Governance
+    - Archives
+
+    These belong to:
+
+    PHAROS
+    KADD
+    Seshat
+
+    respectively.
+
+    ---
+
+    # Outputs
+
+    - Reviews
+    - Findings
+    - Change Requests
+    - Lessons
+    - Confidence Assessments
+    - Promotion Candidates

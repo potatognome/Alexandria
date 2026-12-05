@@ -1,0 +1,34 @@
+﻿id: relationships
+udi: alexandria.kad.architecture.relationships
+kind: kad-document
+version: 1.0.0
+tenant: Alexandria
+
+source: {}
+
+metadata:
+  title: Relationships
+
+relations: []
+
+validation: {}
+
+notes: []
+
+content:
+  upstream:
+    - cmf-wrapper
+    - content-handler
+    - pharos
+    - kadd
+
+  downstream:
+    - seshat
+    - sia
+
+  artifact-flow:
+    - review
+    - finding
+    - change-request
+    - lesson
+    - promotion-candidate

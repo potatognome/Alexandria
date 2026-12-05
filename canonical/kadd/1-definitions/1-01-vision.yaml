@@ -1,0 +1,40 @@
+﻿id: vision
+udi: alexandria.kad.definitions.vision
+kind: kad-document
+version: 1.0.0
+tenant: Alexandria
+
+source: {}
+
+metadata:
+  title: Alexandria Vision
+
+relations: []
+
+validation: {}
+
+notes: []
+
+content:
+  mission: >
+    Transform structured artifacts into
+    evaluated knowledge.
+
+  core_questions:
+    - What did we learn?
+    - What should change?
+    - What evidence supports this?
+
+  purpose: >
+    Alexandria provides review,
+    evaluation, finding generation,
+    change proposal generation,
+    lesson extraction,
+    and knowledge promotion workflows.
+
+  outcomes:
+    - Reviews
+    - Findings
+    - Change Requests
+    - Lessons
+    - Promotion Candidates

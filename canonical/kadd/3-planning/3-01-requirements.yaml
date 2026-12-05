@@ -1,0 +1,31 @@
+﻿id: requirements
+udi: alexandria.kad.planning.requirements
+kind: kad-document
+version: 1.0.0
+tenant: Alexandria
+
+source: {}
+
+metadata:
+  title: Requirements
+
+relations: []
+
+validation: {}
+
+notes: []
+
+content:
+  functional:
+    - Generate reviews
+    - Generate findings
+    - Generate change requests
+    - Generate lessons
+    - Generate promotion candidates
+    - Maintain lineage
+
+  non_functional:
+    - Deterministic
+    - Explainable
+    - Traceable
+    - Evidence-backed

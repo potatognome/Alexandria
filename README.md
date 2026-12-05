@@ -2,11 +2,9 @@
 
 ## Knowledge Preservation & Evolution Methodology
 
-Alexandria is a methodology for preserving, validating, challenging, and evolving understanding over time.
-
-Alexandria exists to ensure that understanding is transformed into evidence-backed knowledge rather than forgotten experience.
-
-Alexandria is the validation and knowledge evolution engine of the Knowledge Evolution Loop (KEL).
+- Alexandria is a methodology for preserving, validating, challenging, and evolving understanding over time.
+- Alexandria exists to ensure that understanding is transformed into evidence-backed knowledge rather than forgotten experience.
+- Alexandria is the validation and knowledge evolution engine of the Knowledge Evolution Loop (KEL).
 
 ---
 
@@ -14,9 +12,7 @@ Alexandria is the validation and knowledge evolution engine of the Knowledge Evo
 
 Alexandria exists to answer:
 
-```text
-What did we learn and how do we know?
-```
+- What did we learn and how do we know?
 
 ---
 
@@ -53,28 +49,25 @@ Alexandria owns:
 
 # Inputs
 
-```text
-KAD Collections
-Reviews
-Implementations
-Observations
-Experiments
-Historical Knowledge
-```
+- KAD Collections
+- Reviews
+- Implementations
+- Observations
+- Experiments
+- Historical Knowledge
 
 ---
 
 # Outputs
 
-```text
-Reviews
-Findings
-Lessons
-Change Requests
-Experiments
-Confidence Assessments
-Promotion Candidates
-```
+- Reviews
+- Scorecards
+- Findings
+- Lessons
+- Change Requests
+- Experiments
+- Confidence Assessments
+- Promotion Candidates
 
 ---
 
@@ -82,26 +75,23 @@ Promotion Candidates
 
 Alexandria supports:
 
-```text
-Hypothesis
-Parameters
-Constraints
-Methodology
-Validation
-Stress Tests
-Edge Cases
-Findings
-Alternative Explanations
-Confidence
-Learned Knowledge
-Future Work
-```
+- Hypothesis
+- Parameters
+- Constraints
+- Methodology
+- Validation
+- Stress Tests
+- Edge Cases
+- Findings
+- Alternative Explanations
+- Confidence
+- Learned Knowledge
+- Future Work
 
 ---
 
 # Validation Workflow
 
-```text
 Claim
     ↓
 
@@ -126,13 +116,11 @@ Lesson
     ↓
 
 Confidence
-```
 
 ---
 
 # Relationship to Other Systems
 
-```text
 PHAROS
     discovers understanding
 
@@ -144,7 +132,9 @@ Alexandria
 
 Seshat
     stewards the living knowledge corpus
-```
+
+Sia
+    analyses institutional knowledge
 
 ---
 
@@ -156,19 +146,13 @@ Seshat
 4. Falsifiability should be preserved.
 5. Understanding gained should be retained.
 6. Knowledge should evolve through evidence.
+7. Transparency drives guidance.
+8. The knowledge loop is closed when institutional knowledge and thoughtful analysis are combined.
 
 ---
 
 # Core Question
 
-```text
 What did we learn and how do we know?
-```
 
 ---
-
-# Guiding Principle
-
-```text
-Knowledge should evolve through evidence.
-```

@@ -1,0 +1,90 @@
+id: methodology
+udi: unknown.meta.document.methodology
+kind: document
+version: 1.0.0
+tenant: unknown
+source:
+  created-by: CMF-Wrapper-Utility
+  created-date: 2026-12-02
+  last-updated-date: 2026-12-02
+  path: docs/methodology.md
+metadata:
+  tags: []
+relations:
+  priority: null
+  dependencies: null
+  inherits: null
+validation:
+  agent-review:
+    last-review-date: null
+    next-review-date: null
+    reference-path: null
+    findings: null
+notes: []
+content:
+  markdown: |+
+    # Alexandria Methodology
+
+    ## Status
+
+    MVI (Minimum Viable Implementation)
+
+    ---
+
+    ## Purpose
+
+    Alexandria preserves, validates, challenges, and evolves understanding.
+
+    Alexandria transforms experience and implementation into evidence-backed knowledge.
+
+    ---
+
+    ## Mission
+
+    ```text
+    What did we learn and how do we know?
+    ```
+
+    ---
+
+    ## Initial Agent Categories
+
+    - Layer Review Agent
+    - Cross-Layer Review Agent
+    - Governance Review Agent
+    - Consistency Review Agent
+    - Promotion Review Agent
+
+    ---
+
+    ## Initial Frameworks
+
+    ### Experiment Framework
+
+    ```text
+    Hypothesis
+    Parameters
+    Constraints
+    Validation
+    Findings
+    Confidence
+    Lessons
+    ```
+
+    ### Review Framework
+
+    ```text
+    Observation
+    Finding
+    Change Request
+    Recommendation
+    ```
+
+    ---
+
+    ## Future Work
+
+    - Knowledge Promotion
+    - Confidence Scoring
+    - Evidence Models
+    - Alternative Explanation Models
