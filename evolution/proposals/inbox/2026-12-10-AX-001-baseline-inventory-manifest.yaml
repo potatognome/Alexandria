@@ -1,0 +1,80 @@
+id: AX-CR-001
+udi: alexandria.agents.evolution.baseline-inventory.alexandria-audit-2026-12-10-001
+kind: change-request
+version: 1.0.0
+tenant: null
+
+source:
+  author: Alexandria Independent Audit
+  created: 2026-12-10
+  last-updated: 2026-12-10
+  path: evolution/proposals/inbox/2026-12-10-AX-001-baseline-inventory-manifest.yaml
+
+metadata:
+  name: Require Baseline and Inventory Manifest
+  description: >
+    Add a mandatory machine-readable baseline to every Alexandria review cycle.
+  tags:
+    - change-request
+    - CR
+    - baseline
+    - inventory
+
+relations:
+  priority: high
+  imports:
+    - alexandria.agents.principal-finding-register.alexandria-audit-2026-12-10
+  dependencies: []
+
+validation:
+  agent-review:
+    review-status: pending
+    validation-status: pending
+    review-score: null
+    last-review-date: null
+    next-review-date: null
+    last-review-path: null
+    findings:
+      - AX-001
+
+notes:
+
+content:
+  status:
+    state: proposed
+
+  source:
+    review: evolution/reviews/principal/2026-12-10-alexandria-audit-review-report.md
+    finding: AX-001
+
+  problem: >
+    Alexandria review cycles do not require a baseline snapshot or reconciled
+    artifact inventory before evidence selection and scoring.
+
+  proposed_change: >
+    Require a baseline manifest containing repository commit, branch or ref,
+    target namespace, reviewed file inventory, source-authority classification,
+    exclusions, active review artifacts, template versions, prior scorecard,
+    and cycle sequence.
+
+  rationale: >
+    A replayable baseline prevents stale templates, stale baselines, missing
+    artifacts, and inventory count discrepancies.
+
+  impact:
+    benefits:
+      - Reproducible evidence selection
+      - Detectable baseline drift
+      - Verifiable inventory counts
+    risks:
+      - Additional cycle setup overhead
+      - Potential incompatibility with ad hoc reviews
+
+  decision:
+    state: pending
+    approved_by: null
+
+  implementation_notes: >
+    Generate the manifest before review, validate it against the repository
+    snapshot, and fail the cycle if required fields or inventory reconciliation
+    are missing.

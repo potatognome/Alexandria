@@ -1,0 +1,63 @@
+id: AX-LSN-2026-12-10
+udi: alexandria.agents.lesson.process-validation.alexandria-audit-2026-12-10
+kind: lesson
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria Independent Audit
+  created: 2026-12-10
+  last-updated: 2026-12-10
+  path: evolution/lessons/2026-12-10-alexandria-audit-lessons.yaml
+metadata:
+  name: Alexandria Process Validation Lessons
+  description: >
+    Lessons learned from auditing Alexandria process, evidence, and packaging
+    controls.
+  tags: [lesson, LSN, alexandria, audit]
+relations:
+  priority: high
+  imports: []
+  dependencies: []
+validation:
+  agent-review:
+    review-status: proposed
+    validation-status: pending
+    review-score: null
+    last-review-date: null
+    next-review-date: null
+    last-review-path: null
+    findings:
+      - AX-001
+      - AX-002
+      - AX-003
+      - AX-004
+      - AX-005
+      - AX-006
+      - AX-007
+notes:
+content:
+  status:
+    maturity: draft
+  context: >
+    Alexandria process documentation and tooling were audited independently
+    from PrismataCore substantive content.
+  lesson: >
+    Structured output packaging is insufficient evidence of review validity.
+    Baseline, provenance, template, scoring, UDI, validation, and handoff controls
+    must be explicit and executable.
+  evidence:
+    - evolution/reviews/principal/2026-12-10-alexandria-audit-review-report.md
+    - evolution/findings/principal/2026-12-10-alexandria-audit.findings-register.yaml
+  applicability:
+    domains:
+      - alexandria-review
+      - alexandria-evolution
+      - alexandria-promotion
+  recommendations:
+    - Require cycle manifests
+    - Require provenance-preserving wrappers
+    - Require versioned scoring
+    - Require substantive validation gates
+    - Require machine-verifiable handoff lineage
+  confidence:
+    level: high

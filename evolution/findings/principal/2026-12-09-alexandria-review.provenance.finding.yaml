@@ -1,0 +1,92 @@
+id: KAD-FINDING-1-00-ALEXANDRIA-REVIEW-PROVENANCE-GAP
+udi: alexandria.agents.principal-finding.alexandria-review-provenance-gap
+kind: finding
+version: 1.0.0
+tenant: null
+
+source:
+  author: Principal
+  created: 2026-12-09
+  last-updated: 2026-12-09
+  path: canonical/kadd/findings/alexandria-review-provenance-gap.yaml
+
+metadata:
+  name: Alexandria Review Provenance and Validation Gap
+  description: >
+    Finding documenting deficiencies observed in the Alexandria-generated
+    PrismataCore review process, including incorrect baseline selection,
+    outdated report template selection, inventory count discrepancies,
+    and scorecard reuse concerns. The finding identifies weaknesses in
+    review provenance, validation controls, and review generation
+    governance rather than deficiencies within the reviewed repository.
+  tags:
+    - finding
+    - alexandria
+    - review-governance
+    - provenance
+    - validation
+    - scorecard
+    - inventory
+    - review-process
+    - seshat
+    - continuous-improvement
+
+relations:
+  domain: governance
+  scope: alexandria-review-process
+  exclusions:
+    - prismatacore-artifact-quality
+    - repository-content-validity
+  priority: high
+  conflict-resolution: latest-authoritative-review-prevails
+  imports:
+    udi_ref_set:
+      - prismata.kad.reference.glossary
+      - prismata.kad.reference.references
+      - prismata.kad.reference.appendices
+
+validation:
+  agent-review:
+    review-status: pending
+    last-agent-review: null
+    next-agent-review: 2027-01-09
+    findings:
+      overall-rating: null
+      scorecard: []
+      udi_ref_set: []
+      file_paths: []
+
+  principal-review:
+    review-status: draft
+    last-principal-review: 2026-12-09
+    next-principal-review: 2027-01-09
+    findings:
+      overall-rating: medium
+      scorecard: []
+      udi_ref_set: []
+      file_paths: []
+
+notes:
+  - The finding originated from review of an Alexandria-generated PrismataCore assessment delivered to Seshat.
+  - Evidence suggests process fidelity issues rather than analytical deficiencies.
+  - Repository conclusions may remain partially valid despite provenance and inventory concerns.
+  - This finding should be used to improve review governance, provenance tracking, and validation controls.
+  - Future Alexandria reviews should explicitly record review baselines, inventory metrics, template sources, and scorecard derivation evidence.
+  - The event reinforces the Prismata principle that conclusions should remain falsifiable and reproducible from available evidence.
+
+content:
+  status: active
+
+  summary: >
+    An Alexandria-generated review of the PrismataCore repository identified
+    several process-level inconsistencies. The review referenced an older
+    review baseline, adopted formatting from an outdated review set,
+    reported an incorrect KAD inventory count, and generated a scorecard
+    identical to previous reviews despite repository changes. These
+    observations indicate gaps in provenance tracking, validation controls,
+    inventory reconciliation, and scorecard regeneration.
+
+  purpose: >
+    Record the observed review-process deficiencies, preserve evidence of
+    the event, and establish a governance-driven improvement path for
+    Alexandria review generation

@@ -1,0 +1,110 @@
+id: AX-FINDINGS-2026-12-10
+udi: alexandria.agents.principal-finding-register.alexandria-audit-2026-12-10
+kind: finding
+version: 1.0.0
+tenant: null
+
+source:
+  author: Alexandria Independent Audit
+  created: 2026-12-10
+  last-updated: 2026-12-10
+  path: evolution/findings/principal/2026-12-10-alexandria-audit.findings-register.yaml
+
+metadata:
+  name: Alexandria Independent Process Audit Findings
+  description: >
+    Process-level findings for baseline, provenance, inventory, template,
+    scoring, validation, handoff, and archival controls.
+  tags:
+    - finding
+    - alexandria
+    - process-audit
+    - provenance
+    - scoring
+    - validation
+    - handoff
+
+relations:
+  priority: high
+  imports:
+    - alexandria.meta.agents.alexandria-review-agent
+    - alexandria.meta.agents.alexandria-evolution-agent
+    - alexandria.meta.agents.alexandria-promotion-readiness-agent
+  dependencies: []
+  excludes:
+    - PrismataCore substantive content
+
+validation:
+  agent-review:
+    review-status: completed
+    validation-status: valid
+    review-score: 66
+    last-review-date: 2026-12-10
+    next-review-date: null
+    last-review-path: evolution/reviews/principal/2026-12-10-alexandria-audit-review-report.md
+    findings: []
+
+notes:
+  - Conclusions rely only on active repository evidence and available review artifacts.
+  - No authoritative Seshat record was available locally.
+  - Historical reviews and examples are lower-authority context, not governing evidence.
+
+content:
+  status:
+    maturity: proposed
+  findings:
+    - id: AX-001
+      severity: high
+      confidence: high
+      title: Missing mandatory baseline and inventory controls
+      evidence:
+        - ".github/agents/alexandria-review-agent.agent.md"
+        - ".github/agents/ALEXANDRIA-INVOCATION-PLAYBOOK.md"
+      remediation: Generate and validate a cycle baseline manifest before review execution.
+    - id: AX-002
+      severity: high
+      confidence: high
+      title: Wrapper provenance conflicts with unique UDI requirements
+      evidence:
+        - "tooling/md-to-cmf.ps1"
+        - ".github/agents/agent-guidelines.d/unique-udi-requirements.md"
+      remediation: Preserve agent and cycle provenance and generate validated unique UDIs.
+    - id: AX-003
+      severity: high
+      confidence: high
+      title: Scoring formula and weights are unspecified
+      evidence:
+        - ".github/agents/alexandria-review-agent.agent.md"
+      remediation: Publish a versioned scoring specification with formula, weights, baseline, rounding, and delta rules.
+    - id: AX-004
+      severity: high
+      confidence: high
+      title: Report packaging has no substantive validation gate
+      evidence:
+        - ".github/agents/agent-guidelines.d/report-packaging-requirements.md"
+        - "tooling/cmf-handler.ps1"
+      remediation: Validate CMF roots, YAML, UDI uniqueness, provenance, template kind, and evidence links.
+    - id: AX-005
+      severity: high
+      confidence: high
+      title: Handoff is descriptive rather than machine-verifiable
+      evidence:
+        - ".github/agents/ALEXANDRIA-ORCHESTRATION-GUIDE.agent.md"
+        - ".github/agents/ALEXANDRIA-INVOCATION-PLAYBOOK.md"
+      remediation: Add a cycle manifest and enforce lifecycle lineage validation.
+    - id: AX-006
+      severity: medium
+      confidence: high
+      title: Template selection is not defined
+      evidence:
+        - ".github/agents/alexandria-evolution-agent.agent.md"
+        - "templates/cmf-wraps/"
+      remediation: Map artifact type to template and validate required fields.
+    - id: AX-007
+      severity: medium
+      confidence: high
+      title: Authoritative Seshat provenance is not locally verifiable
+      evidence:
+        - ".github/agents/agent-guidelines.d/default-paths.md"
+        - ".github/agents/alexandria-promotion-readiness-agent.agent.md"
+      remediation: Require Seshat record IDs or explicit unavailability in promotion evidence.

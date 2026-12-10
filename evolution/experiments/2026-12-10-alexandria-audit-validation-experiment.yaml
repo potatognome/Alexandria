@@ -1,0 +1,75 @@
+id: AX-EXP-2026-12-10
+udi: alexandria.agents.experiment.validation-gates.alexandria-audit-2026-12-10
+kind: experiment
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria Independent Audit
+  created: 2026-12-10
+  last-updated: 2026-12-10
+  path: evolution/experiments/2026-12-10-alexandria-audit-validation-experiment.yaml
+metadata:
+  name: Alexandria Artifact Validation Gates
+  description: >
+    Test whether an enforced validation gate can prevent packaging, provenance,
+    template, and lineage defects.
+  tags: [experiment, validation, alexandria]
+relations:
+  priority: high
+  imports: []
+  dependencies:
+    - AX-CR-001
+    - AX-CR-002
+validation:
+  agent-review:
+    review-status: proposed
+    validation-status: pending
+    review-score: null
+    last-review-date: null
+    next-review-date: null
+    last-review-path: null
+    findings:
+      - AX-004
+      - AX-005
+      - AX-006
+notes:
+content:
+  status:
+    maturity: draft
+  hypothesis: >
+    A machine-readable cycle manifest plus post-generation validation gates
+    will detect provenance, UDI, template, and handoff defects before promotion.
+  motivation: >
+    Packaging currently succeeds even when required semantics remain invalid.
+  parameters:
+    baselineRequired: true
+    validateYaml: true
+    validateCmfRoots: true
+    validateUniqueUdi: true
+    validateTemplateKind: true
+    validateEvidenceLinks: true
+  constraints:
+    - No direct canonical modification
+    - Proposal-based remediation only
+  methodology:
+    - Generate a synthetic three-agent cycle
+    - Inject each known defect class
+    - Require the gate to reject defective output
+    - Measure false negatives and false positives
+  validation:
+    criteria:
+      - Unknown provenance is rejected
+      - Duplicate UDIs are rejected
+      - Invalid CMF roots are rejected
+      - Broken evidence links are rejected
+      - Missing handoff records block promotion
+  stress_tests: []
+  edge_cases: []
+  observations: []
+  findings: []
+  alternative_explanations: []
+  confidence:
+    level: high
+    rationale: The defect classes are directly represented in the repository process and tooling.
+  learned_knowledge: []
+  future_work: []

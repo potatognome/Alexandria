@@ -1,0 +1,53 @@
+id: AX-PROPOSAL-COMPLETENESS-2026-12-10
+udi: alexandria.agents.evolution.completeness.alexandria-audit-2026-12-10
+kind: change-request
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria Independent Audit
+  created: 2026-12-10
+  last-updated: 2026-12-10
+  path: evolution/2026-12-10-alexandria-audit-proposal-completeness.yaml
+metadata:
+  name: Alexandria Audit Proposal Completeness Results
+  description: >
+    Completeness check against the change-request CMF template.
+  tags: [change-request, CR, completeness]
+relations:
+  priority: high
+  imports: []
+  dependencies: []
+validation:
+  agent-review:
+    review-status: completed
+    validation-status: valid
+    review-score: null
+    last-review-date: 2026-12-10
+    next-review-date: null
+    last-review-path: evolution/reviews/principal/2026-12-10-alexandria-audit-review-report.md
+    findings: []
+notes:
+content:
+  status:
+    state: proposed
+  source:
+    review: evolution/reviews/principal/2026-12-10-alexandria-audit-review-report.md
+    finding: AX-001 through AX-007
+  problem: >
+    Proposal completeness must be documented before Principal review.
+  proposed_change: >
+    Each change request uses the tagged change-request template and contains
+    status, source review and finding, problem, proposed change, rationale,
+    impact, decision, and implementation notes.
+  rationale: >
+    This record documents the completeness of the remediation proposal set.
+  impact:
+    benefits:
+      - Explicit proposal inventory
+      - Easier Principal triage
+    risks: []
+  decision:
+    state: pending
+    approved_by: null
+  implementation_notes: >
+    Complete proposals: AX-CR-001 through AX-CR-007.

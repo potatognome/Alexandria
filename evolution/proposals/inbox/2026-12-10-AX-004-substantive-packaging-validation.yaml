@@ -1,0 +1,61 @@
+id: AX-CR-004
+udi: alexandria.agents.evolution.packaging-validation.alexandria-audit-2026-12-10-004
+kind: change-request
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria Independent Audit
+  created: 2026-12-10
+  last-updated: 2026-12-10
+  path: evolution/proposals/inbox/2026-12-10-AX-004-substantive-packaging-validation.yaml
+metadata:
+  name: Add Substantive Packaging Validation Gate
+  description: >
+    Prevent reports with invalid CMF structure, provenance, UDIs, or evidence
+    links from completing a cycle.
+  tags: [change-request, CR, cmf, validation]
+relations:
+  priority: high
+  imports:
+    - alexandria.agents.principal-finding-register.alexandria-audit-2026-12-10
+  dependencies:
+    - AX-CR-002
+validation:
+  agent-review:
+    review-status: pending
+    validation-status: pending
+    review-score: null
+    last-review-date: null
+    next-review-date: null
+    last-review-path: null
+    findings: [AX-004]
+notes:
+content:
+  status:
+    state: proposed
+  source:
+    review: evolution/reviews/principal/2026-12-10-alexandria-audit-review-report.md
+    finding: AX-004
+  problem: >
+    Current packaging requirements verify wrapping intent but do not enforce
+    substantive output validity.
+  proposed_change: >
+    Add a post-packaging validation gate for exact CMF roots, strict YAML parse,
+    required provenance, unique UDIs, artifact template kind, source authority,
+    and evidence-link integrity.
+  rationale: >
+    Structural packaging must not substitute for artifact correctness.
+  impact:
+    benefits:
+      - Fail-fast artifact validation
+      - Lower promotion risk
+      - Traceable validation results
+    risks:
+      - Initial output migration
+      - Additional tooling dependency
+  decision:
+    state: pending
+    approved_by: null
+  implementation_notes: >
+    Emit a validation record and block the promotion handoff when one or more
+    required checks fail.

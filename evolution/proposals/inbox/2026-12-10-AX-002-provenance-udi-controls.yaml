@@ -1,0 +1,60 @@
+id: AX-CR-002
+udi: alexandria.agents.evolution.provenance-udi.alexandria-audit-2026-12-10-002
+kind: change-request
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria Independent Audit
+  created: 2026-12-10
+  last-updated: 2026-12-10
+  path: evolution/proposals/inbox/2026-12-10-AX-002-provenance-udi-controls.yaml
+metadata:
+  name: Enforce Provenance and Unique UDI Controls
+  description: >
+    Replace generic wrapper provenance and enforce cycle-specific unique UDIs.
+  tags: [change-request, CR, provenance, udi]
+relations:
+  priority: high
+  imports:
+    - alexandria.agents.principal-finding-register.alexandria-audit-2026-12-10
+  dependencies: []
+validation:
+  agent-review:
+    review-status: pending
+    validation-status: pending
+    review-score: null
+    last-review-date: null
+    next-review-date: null
+    last-review-path: null
+    findings: [AX-002]
+notes:
+content:
+  status:
+    state: proposed
+  source:
+    review: evolution/reviews/principal/2026-12-10-alexandria-audit-review-report.md
+    finding: AX-002
+  problem: >
+    The wrapper emits unknown document provenance and generic utility
+    attribution, conflicting with unique-UDI requirements.
+  proposed_change: >
+    Accept agent, cycle, target namespace, artifact kind, date, sequence, author,
+    source path, and source commit as explicit wrapper inputs. Reject duplicate
+    or placeholder UDIs.
+  rationale: >
+    Provenance and UDIs must identify who produced the artifact, what cycle and
+    target it belongs to, and where it came from.
+  impact:
+    benefits:
+      - Reproducible ownership
+      - Distinct cycle artifacts
+      - Auditable source links
+    risks:
+      - Wrapper compatibility changes
+      - Migration of existing wrapper output
+  decision:
+    state: pending
+    approved_by: null
+  implementation_notes: >
+    Add wrapper parameters and post-wrap UDI validation. Preserve existing
+    content.markdown exactly.

@@ -1,0 +1,58 @@
+id: AX-CR-003
+udi: alexandria.agents.evolution.scoring-method.alexandria-audit-2026-12-10-003
+kind: change-request
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria Independent Audit
+  created: 2026-12-10
+  last-updated: 2026-12-10
+  path: evolution/proposals/inbox/2026-12-10-AX-003-versioned-scoring-method.yaml
+metadata:
+  name: Publish Versioned Reproducible Scoring Method
+  description: >
+    Define weights, formulas, baseline selection, rounding, and delta rules.
+  tags: [change-request, CR, scoring, scorecard]
+relations:
+  priority: high
+  imports:
+    - alexandria.agents.principal-finding-register.alexandria-audit-2026-12-10
+  dependencies: []
+validation:
+  agent-review:
+    review-status: pending
+    validation-status: pending
+    review-score: null
+    last-review-date: null
+    next-review-date: null
+    last-review-path: null
+    findings: [AX-003]
+notes:
+content:
+  status:
+    state: proposed
+  source:
+    review: evolution/reviews/principal/2026-12-10-alexandria-audit-review-report.md
+    finding: AX-003
+  problem: >
+    The review agent requires weighted composites and deltas but does not
+    specify a reproducible formula or baseline.
+  proposed_change: >
+    Add a versioned scoring specification containing weights, formulas,
+    rounding rules, baseline selection, unavailable-evidence behavior,
+    specialist dimensions, and delta sign conventions.
+  rationale: >
+    A fixed score methodology enables reproducible and comparable cycles.
+  impact:
+    benefits:
+      - Reproducible scores
+      - Comparable cycles
+      - Detectable methodology drift
+    risks:
+      - Initial recalibration of historical scores
+  decision:
+    state: pending
+    approved_by: null
+  implementation_notes: >
+    Include score methodology UDI and version in every scorecard; do not reuse
+    prior score values without baseline derivation evidence.

@@ -1,0 +1,58 @@
+id: AX-CR-007
+udi: alexandria.agents.evolution.seshat-authority.alexandria-audit-2026-12-10-007
+kind: change-request
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria Independent Audit
+  created: 2026-12-10
+  last-updated: 2026-12-10
+  path: evolution/proposals/inbox/2026-12-10-AX-007-seshat-authority-gate.yaml
+metadata:
+  name: Require Authoritative Seshat Evidence or Explicit Block
+  description: >
+    Make Seshat archive identity and availability an explicit promotion gate.
+  tags: [change-request, CR, seshat, promotion]
+relations:
+  priority: medium
+  imports:
+    - alexandria.agents.principal-finding-register.alexandria-audit-2026-12-10
+  dependencies:
+    - AX-CR-005
+validation:
+  agent-review:
+    review-status: pending
+    validation-status: pending
+    review-score: null
+    last-review-date: null
+    next-review-date: null
+    last-review-path: null
+    findings: [AX-007]
+notes:
+content:
+  status:
+    state: proposed
+  source:
+    review: evolution/reviews/principal/2026-12-10-alexandria-audit-review-report.md
+    finding: AX-007
+  problem: >
+    Promotion may reference unverified archive evidence because authoritative
+    Seshat records are not required in the handoff.
+  proposed_change: >
+    Require authoritative Seshat record IDs, or record an explicit unavailable
+    state that blocks Ready decisions.
+  rationale: >
+    Promotion claims need preserved, authoritative archive evidence.
+  impact:
+    benefits:
+      - Auditable promotion claims
+      - Explicit unavailable evidence
+      - Stronger archival lineage
+    risks:
+      - Cross-repository access dependency
+  decision:
+    state: pending
+    approved_by: null
+  implementation_notes: >
+    Validate Seshat record availability before promotion. Historical examples
+    remain lower-authority context.

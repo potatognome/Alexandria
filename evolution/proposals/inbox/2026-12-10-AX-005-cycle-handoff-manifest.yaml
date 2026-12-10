@@ -1,0 +1,60 @@
+id: AX-CR-005
+udi: alexandria.agents.evolution.cycle-handoff.alexandria-audit-2026-12-10-005
+kind: change-request
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria Independent Audit
+  created: 2026-12-10
+  last-updated: 2026-12-10
+  path: evolution/proposals/inbox/2026-12-10-AX-005-cycle-handoff-manifest.yaml
+metadata:
+  name: Add Machine-Readable Cycle Handoff Manifest
+  description: >
+    Bind review, findings, proposals, experiments, approval, promotion, and
+    archival evidence within a cycle manifest.
+  tags: [change-request, CR, handoff, lineage]
+relations:
+  priority: high
+  imports:
+    - alexandria.agents.principal-finding-register.alexandria-audit-2026-12-10
+  dependencies:
+    - AX-CR-001
+validation:
+  agent-review:
+    review-status: pending
+    validation-status: pending
+    review-score: null
+    last-review-date: null
+    next-review-date: null
+    last-review-path: null
+    findings: [AX-005]
+notes:
+content:
+  status:
+    state: proposed
+  source:
+    review: evolution/reviews/principal/2026-12-10-alexandria-audit-review-report.md
+    finding: AX-005
+  problem: >
+    The lifecycle handoff is documented but not represented as verifiable
+    relationships among artifacts.
+  proposed_change: >
+    Add a cycle manifest containing review artifact UDIs, finding UDIs, proposal
+    UDIs, experiment UDIs, approved evidence, updated collection identity,
+    promotion evidence, and Seshat record IDs.
+  rationale: >
+    Machine-readable lineage makes approval and promotion decisions auditable.
+  impact:
+    benefits:
+      - Complete lineage
+      - Detectable missing handoffs
+      - Promotion evidence integrity
+    risks:
+      - Schema implementation effort
+  decision:
+    state: pending
+    approved_by: null
+  implementation_notes: >
+    Validate every finding-to-proposal and proposal-to-expected-outcome link.
+    Block promotion when required lineage fields are missing.
