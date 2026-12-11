@@ -8,7 +8,7 @@ source:
   author: Principal
   created: 2026-12-09
   last-updated: 2026-12-09
-  path: canonical/kadd/findings/alexandria-review-provenance-gap.yaml
+  path: evolution/findings/principal/2026-12-09-alexandria-review.provenance.finding.yaml
 
 metadata:
   name: Alexandria Review Provenance and Validation Gap

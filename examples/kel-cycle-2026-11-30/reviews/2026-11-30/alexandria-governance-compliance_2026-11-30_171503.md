@@ -1,7 +1,7 @@
 # Alexandria Governance Compliance Evaluation
 
 - **Cycle Date:** 2026-11-30
-- **Evaluation Target:** `PrismataCore/canonical/kadd`
+- **Evaluation Target:** `PrismataCore/evolution/kadd`
 - **Governance Authority:** KADD (evaluated, not authored by Alexandria)
 
 ## Compliance Summary

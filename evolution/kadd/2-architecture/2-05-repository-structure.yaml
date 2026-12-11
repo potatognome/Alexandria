@@ -1,0 +1,236 @@
+id: KAD-PRISMATA-2-05-repository-structure
+udi: prismata.kad.architecture.repository-structure
+kind: knowledge architecture document
+version: 1.1.1
+tenant: null
+
+source:
+  author: Principal
+  created: 2026-12-08
+  last-updated: 2026-12-08
+  path: evolution/kadd/2-architecture/2-05-repository-structure.yaml
+
+metadata:
+  name: Repository Structure
+  kad-layer: 2
+  kad-type: architecture
+  description: Standard repository folder scaffold for Prismata-compliant repositories.
+  tags:
+    - prismata
+    - folder-structure
+    - file-structure
+    - scaffold
+    - architecture
+
+relations:
+  domain:
+    - Architecture
+    - Structure
+    - Filesystem
+    - Folders
+  scope:
+    - Repository Structure
+  exclusions:
+    - Historical Decisions
+    - Requirements
+    - Roadmaps
+    - Implementation Details
+    - Research Findings
+    - Retrospectives
+  
+  priority: high
+  
+  conflict-resolution: []
+
+  imports:
+    udi_ref_set:
+      - prismata.kad.definitions.documentation-discipline
+      - prismata.kad.definitions.vision
+      - prismata.kad.definitions.project-profile
+      - prismata.kad.definitions.concepts
+      - prismata.kad.definitions.principles
+      - prismata.kad.definitions.doctrines
+      - prismata.kad.definitions.foundational-narratives
+      - prismata.kad.architecture.systems
+      - prismata.kad.architecture.subsystems
+      - prismata.kad.architecture.relationships
+      - prismata.kad.reference.glossary
+      - prismata.kad.reference.references
+      - prismata.kad.reference.appendices
+
+validation:
+  agent-review:
+    review-status: null
+    last-agent-review: null
+    next-agent-review: 2027-03-08
+    findings:
+      overall-rating: null
+      scorecard: []
+      udi_ref_set: []
+      file_paths: []
+  
+  principal-review:
+    review-status: null
+    last-principal-review: null
+    next-principal-review: 2027-03-08
+    findings:
+      overall-rating: null
+      scorecard: []
+      udi_ref_set: []
+      file_paths: []
+
+notes:
+  - Repository structure should be consistent and follow the defined scaffold to ensure clarity, discoverability, and maintainability.
+
+content:
+
+  purpose: >
+    Define the minimum repository structure required
+    for a Prismata-compliant repository.
+
+  architectural_principle: >
+
+    Repositories separate:
+
+      Evolution
+      Validation
+      Canonical Knowledge
+      Documentation
+      Automation
+      Agent Behaviour
+      Examples
+      Templates
+      Scripts
+
+  required_structure:
+    - README.md
+    - agents/
+    - canonical/
+    - docs/
+    - evolution/
+    - tests/
+    - examples/
+    - templates/
+    - scripts/
+
+  canonical:
+    purpose: >
+      Contains accepted and authoritative artifacts.
+
+    required_subfolders:
+      - policies/
+      - registries/
+      - schemas/
+
+  evolution:
+    purpose: >
+      Contains artifacts that are evolving and have
+      not yet been promoted to canonical status.
+
+    required_files:
+      - evolution-policy-readme.md
+
+    required_subfolders:
+      - kadd/
+      - milestones/
+      - proposals/
+      - reviews/
+      - findings/
+      - change-requests/
+      - experiments/
+      - lessons/
+      - research/
+
+  tests:
+
+    purpose: >
+      Contains validation evidence and test artifacts
+      supporting promotion decisions.
+
+    required: true
+
+    optional_subfolders:
+      - conformance/
+      - non-conformance/
+      - exploratory/
+
+  docs:
+    purpose: >
+      Human-facing documentation, setup guidance,
+      implementation guidance, and operational references.
+
+  agents:
+    purpose: >
+      Agent instructions and behavioural contracts.
+
+  templates:
+    purpose: >
+      Reusable artifact templates.
+
+  examples:
+    purpose: >
+      Demonstration artifacts and reference implementations.
+
+  scripts:
+    purpose: >
+      Automation, validation, and repository tooling.
+
+  conformance_examples:
+    minimum-compliant:
+      description: >
+        Smallest valid Prismata-compliant repository.
+
+      structure:
+        - README.md
+        - agents/
+        - canonical/
+            - policies/
+            - registries/
+            - schemas/
+        - docs/
+        - evolution/
+            - evolution-policy-readme.md
+            - kadd/
+        - tests/
+        - examples/
+        - templates/
+        - scripts/
+
+    full-compliant:
+
+      description: >
+        Fully implemented repository scaffold.
+
+      structure:
+        - README.md
+        - agents/
+        - canonical/
+            - policies/
+            - registries/
+            - schemas/
+        - docs/
+        - evolution/
+            - evolution-policy-readme.md
+            - kadd/
+            - milestones/
+            - proposals/
+            - reviews/
+            - findings/
+            - change-requests/
+            - experiments/
+            - lessons/
+            - research/
+        - tests/
+            - conformance/
+            - non-conformance/
+            - exploratory/
+        - examples/
+        - templates/
+        - scripts/
+
+  success_criteria:
+    - Repository structure is consistent across projects.
+    - Agents can operate predictably across repositories.
+    - Validation is explicitly represented.
+    - Promotion pathways are visible.
+    - Knowledge lineage remains traceable.

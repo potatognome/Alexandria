@@ -32,7 +32,7 @@ content:
   status:
     state: proposed
   source:
-    review: evolution/reviews/principal/2026-12-10-alexandria-audit-review-report.md
+    review: evolution/reviews/agent/2026-12-10-alexandria-audit-review-report.md
     finding: AX-003
   problem: >
     The review agent requires weighted composites and deltas but does not

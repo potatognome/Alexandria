@@ -9,7 +9,7 @@ source:
 
 ## Scope
 
-- Collection: `PrismataCore/canonical/kadd`
+- Collection: `PrismataCore/evolution/kadd`
 - Date: 2026-12-04
 - Files reviewed: 25 YAML artifacts
 

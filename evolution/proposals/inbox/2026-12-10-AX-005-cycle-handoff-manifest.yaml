@@ -3,23 +3,29 @@ udi: alexandria.agents.evolution.cycle-handoff.alexandria-audit-2026-12-10-005
 kind: change-request
 version: 1.0.0
 tenant: null
+
 source:
   author: Alexandria Independent Audit
   created: 2026-12-10
   last-updated: 2026-12-10
   path: evolution/proposals/inbox/2026-12-10-AX-005-cycle-handoff-manifest.yaml
+
 metadata:
   name: Add Machine-Readable Cycle Handoff Manifest
   description: >
     Bind review, findings, proposals, experiments, approval, promotion, and
     archival evidence within a cycle manifest.
   tags: [change-request, CR, handoff, lineage]
+
 relations:
   priority: high
   imports:
-    - alexandria.agents.principal-finding-register.alexandria-audit-2026-12-10
+    udi_ref_set:
+      - alexandria.agents.principal-finding-register.alexandria-audit-2026-12-10
   dependencies:
-    - AX-CR-001
+    udi_ref_set:
+      - alexandria.agents.evolution.baseline-inventory.alexandria-audit-2026-12-10-001
+
 validation:
   agent-review:
     review-status: pending
@@ -29,12 +35,14 @@ validation:
     next-review-date: null
     last-review-path: null
     findings: [AX-005]
+
 notes:
+
 content:
   status:
     state: proposed
   source:
-    review: evolution/reviews/principal/2026-12-10-alexandria-audit-review-report.md
+    review: evolution/reviews/agent/2026-12-10-alexandria-audit-review-report.md
     finding: AX-005
   problem: >
     The lifecycle handoff is documented but not represented as verifiable

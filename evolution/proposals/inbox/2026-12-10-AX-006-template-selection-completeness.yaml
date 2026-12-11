@@ -3,21 +3,25 @@ udi: alexandria.agents.evolution.template-selection.alexandria-audit-2026-12-10-
 kind: change-request
 version: 1.0.0
 tenant: null
+
 source:
   author: Alexandria Independent Audit
   created: 2026-12-10
   last-updated: 2026-12-10
   path: evolution/proposals/inbox/2026-12-10-AX-006-template-selection-completeness.yaml
+
 metadata:
   name: Enforce Template Selection and Completeness
   description: >
     Map artifact types to versioned templates and validate required fields.
   tags: [change-request, CR, template, completeness]
+
 relations:
   priority: medium
   imports:
     - alexandria.agents.principal-finding-register.alexandria-audit-2026-12-10
   dependencies: []
+
 validation:
   agent-review:
     review-status: pending
@@ -27,12 +31,14 @@ validation:
     next-review-date: null
     last-review-path: null
     findings: [AX-006]
+
 notes:
+
 content:
   status:
     state: proposed
   source:
-    review: evolution/reviews/principal/2026-12-10-alexandria-audit-review-report.md
+    review: evolution/reviews/agent/2026-12-10-alexandria-audit-review-report.md
     finding: AX-006
   problem: >
     Artifact templates exist, but template selection and completeness are not

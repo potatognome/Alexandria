@@ -31,4 +31,4 @@ source:
 
 ## Source Collection
 
-- `PrismataCore/canonical/kadd` (25 canonical YAML files)
+- `PrismataCore/evolution/kadd` (25 canonical YAML files)

@@ -1,7 +1,7 @@
 # Alexandria Findings Register
 
 - **Cycle:** 2026-11-30
-- **Collection:** `PrismataCore/canonical/kadd`
+- **Collection:** `PrismataCore/evolution/kadd`
 
 | ID | Severity | Finding | Primary Files |
 |---|---|---|---|

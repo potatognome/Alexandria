@@ -1,17 +1,47 @@
 ﻿id: vision
 udi: alexandria.kad.definitions.vision
-kind: kad-document
-version: 1.0.0
-tenant: Alexandria
+kind: knowledge architecture document
+version: 1.0.1
+tenant: null
 
-source: {}
+source: 
+  author: Principal
+  created: 2026-12-04
+  last-updated: 2026-12-10
+  path: evolution/kadd/1-definitions/1-01-vision.yaml
 
 metadata:
-  title: Alexandria Vision
+  name: Vision
+  kad-layer: 1
+  kad-type: definitions
+  description: Alexandria vision and guiding principles.
+  tags:
+    - prismata
+    - vision
+    - definitions
 
 relations: []
 
-validation: {}
+validation:
+  agent-review:
+    review-status: null
+    last-agent-review: null
+    next-agent-review: 2027-03-08
+    findings:
+      overall-rating: null
+      scorecard: []
+      udi_ref_set: []
+      file_paths: []
+  
+  principal-review:
+    review-status: null
+    last-principal-review: null
+    next-principal-review: 2027-03-08
+    findings:
+      overall-rating: null
+      scorecard: []
+      udi_ref_set: []
+      file_paths: []
 
 notes: []
 

@@ -1,7 +1,7 @@
 # Alexandria Evidence Index
 
 - **Cycle Date:** 2026-11-30
-- **Collection:** `PrismataCore/canonical/kadd`
+- **Collection:** `PrismataCore/evolution/kadd`
 
 ## Review Outputs
 
@@ -25,6 +25,6 @@
 
 ## External Supporting References
 
-- `PrismataCore/.github/.agent-reports/kadd/reviews/2026-11-29/kadd-review-report_2026-11-29_194300.md`
-- `PrismataCore/.github/.agent-reports/kadd/proposals/active/change-request_relationship-hierarchy-normalization_2026-11-29.md`
-- `PrismataCore/.github/.agent-reports/kadd/proposals/active/change-request_requirement-evidence-envelope_2026-11-29.md`
+- `PrismataCore/evolution/reviews/agent/2026-11-29/kadd-review-report_2026-11-29_194300.md`
+- `PrismataCore/evolution/change-requests/proposals/active/change-request_relationship-hierarchy-normalization_2026-11-29.md`
+- `PrismataCore/evolution/change-requests/proposals/active/change-request_requirement-evidence-envelope_2026-11-29.md`

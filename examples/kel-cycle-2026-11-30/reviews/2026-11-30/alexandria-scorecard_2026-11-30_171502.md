@@ -1,7 +1,7 @@
 # Alexandria Scorecard
 
 - **Cycle Date:** 2026-11-30
-- **Collection:** `PrismataCore/canonical/kadd`
+- **Collection:** `PrismataCore/evolution/kadd`
 
 ## Dimension Scorecard
 

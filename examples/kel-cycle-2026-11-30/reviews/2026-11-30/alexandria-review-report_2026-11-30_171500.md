@@ -2,7 +2,7 @@
 
 - **Date:** 2026-11-30
 - **Agent:** alexandria-review-agent
-- **Scope:** `PrismataCore/canonical/kadd` (25 KAD files)
+- **Scope:** `PrismataCore/evolution/kadd` (25 KAD files)
 - **Mode:** Read-only, proposal-based
 
 ## Executive Summary

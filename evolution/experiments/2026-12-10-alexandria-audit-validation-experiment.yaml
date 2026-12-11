@@ -18,8 +18,9 @@ relations:
   priority: high
   imports: []
   dependencies:
-    - AX-CR-001
-    - AX-CR-002
+    udi_ref_set:
+      - alexandria.agents.evolution.baseline-inventory.alexandria-audit-2026-12-10-001
+      - alexandria.agents.evolution.provenance-udi.alexandria-audit-2026-12-10-002
 validation:
   agent-review:
     review-status: proposed

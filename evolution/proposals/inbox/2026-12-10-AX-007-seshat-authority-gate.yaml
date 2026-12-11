@@ -16,9 +16,11 @@ metadata:
 relations:
   priority: medium
   imports:
-    - alexandria.agents.principal-finding-register.alexandria-audit-2026-12-10
+    udi_ref_set:
+      - alexandria.agents.principal-finding-register.alexandria-audit-2026-12-10
   dependencies:
-    - AX-CR-005
+    udi_ref_set:
+      - alexandria.agents.evolution.cycle-handoff.alexandria-audit-2026-12-10-005
 validation:
   agent-review:
     review-status: pending
@@ -33,7 +35,7 @@ content:
   status:
     state: proposed
   source:
-    review: evolution/reviews/principal/2026-12-10-alexandria-audit-review-report.md
+    review: evolution/reviews/agent/2026-12-10-alexandria-audit-review-report.md
     finding: AX-007
   problem: >
     Promotion may reference unverified archive evidence because authoritative

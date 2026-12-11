@@ -1,17 +1,47 @@
 ﻿id: research
 udi: alexandria.kad.post-implementation.research
-kind: kad-document
-version: 1.0.0
-tenant: Alexandria
+kind: knowledge architecture document
+version: 1.0.1
+tenant: null
 
-source: {}
+source: 
+  author: Principal
+  created: 2026-12-04
+  last-updated: 2026-12-10
+  path: evolution/kadd/5-post-implementation/5-01-research.yaml
 
 metadata:
-  title: Research
+  name: Research
+  kad-layer: 5
+  kad-type: post-implementation
+  description: Alexandria research post-implementation document.
+  tags:
+    - prismata
+    - research
+    - post-implementation
 
 relations: []
 
-validation: {}
+validation:
+  agent-review:
+    review-status: null
+    last-agent-review: null
+    next-agent-review: 2027-03-08
+    findings:
+      overall-rating: null
+      scorecard: []
+      udi_ref_set: []
+      file_paths: []
+  
+  principal-review:
+    review-status: null
+    last-principal-review: null
+    next-principal-review: 2027-03-08
+    findings:
+      overall-rating: null
+      scorecard: []
+      udi_ref_set: []
+      file_paths: []
 
 notes: []
 

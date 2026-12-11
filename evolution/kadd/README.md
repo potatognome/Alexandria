@@ -11,4 +11,4 @@ This directory will eventually contain the canonical KADD collection describing:
 
 Current status:
 
-- Pre-KADD
+- Populating minimal first draft set

@@ -1,17 +1,47 @@
 ﻿id: project-profile
 udi: alexandria.kad.definitions.project-profile
 kind: kad-document
-version: 1.0.0
-tenant: Alexandria
+version: 1.0.1
+tenant: null
 
-source: {}
+source: 
+  author: Principal
+  created: 2026-12-04
+  last-updated: 2026-12-10
+  path: evolution/kadd/1-definitions/1-02-project-profile.yaml
 
 metadata:
-  title: Project Profile
+  name: Project Profile
+  kad-layer: 1
+  kad-type: definitions
+  description: Alexandria project profile and related metadata.
+  tags:
+    - prismata
+    - project profile
+    - definitions
 
 relations: []
 
-validation: {}
+validation:
+  agent-review:
+    review-status: null
+    last-agent-review: null
+    next-agent-review: 2027-03-08
+    findings:
+      overall-rating: null
+      scorecard: []
+      udi_ref_set: []
+      file_paths: []
+  
+  principal-review:
+    review-status: null
+    last-principal-review: null
+    next-principal-review: 2027-03-08
+    findings:
+      overall-rating: null
+      scorecard: []
+      udi_ref_set: []
+      file_paths: []
 
 notes: []
 
