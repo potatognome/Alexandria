@@ -27,7 +27,16 @@ content:
 
     ## Default Archive Destination
 
-    Alexandria review and change request artifacts are archived by default in the private Seshat repository. Seshat is the multi-tenant repository for knowledge, decisions, reviews, and change request archives.
+    Alexandria writes authoritative handoff manifests to the private Seshat repository. Seshat stores review-package references, integrity metadata, and governance lineage rather than hosting review-package payloads by default.
+
+    Each handoff manifest must include:
+
+    - destination repository or package store
+    - immutable package reference (URL/URI)
+    - integrity hash/checksum
+    - signature or attestation reference (when available)
+    - access and visibility classification
+    - retrieval verification status
 
     ## Change Request Folder Scaffolding
 

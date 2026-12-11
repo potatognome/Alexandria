@@ -1,0 +1,94 @@
+review-manifest:
+  review-id:
+  repository:
+  review-date:
+
+  baseline:
+    source:
+    review-date:
+    path:
+    repository-commit:
+    repository-ref:
+    target-namespace:
+    authority-precedence:
+    baseline-status:
+
+  inventory:
+    discovered:
+    reviewed:
+    added:
+    modified:
+    removed:
+    reconciliation-status:
+    inventory-evidence-path:
+
+  provenance:
+    review-id:
+    review-date:
+    repository:
+    baseline-source:
+    baseline-review-date:
+    baseline-review-path:
+    artifacts-discovered:
+    artifacts-reviewed:
+    artifacts-added:
+    artifacts-modified:
+    artifacts-removed:
+    review-template:
+    review-template-version:
+    scoring-method:
+    scoring-method-version:
+    generating-agent:
+    author:
+    source-commit:
+    validation-status:
+
+  template:
+    source:
+    udi:
+    kind:
+    version:
+    registry-entry:
+    validation-status:
+
+  scoring:
+    method:
+    udi:
+    version:
+    formula:
+    weights:
+    rounding:
+    unavailable-evidence:
+    delta-rule:
+    evidence-paths:
+
+  validation:
+    baseline-check:
+    inventory-check:
+    template-check:
+    scorecard-check:
+    provenance-check:
+    cmf-envelope-check:
+    udi-uniqueness-check:
+    evidence-link-check:
+    lineage-check:
+    seshat-check:
+    overall-status:
+
+  handoff:
+    review-udi:
+    findings-udi:
+    proposal-udis:
+    experiment-udis:
+    lesson-udis:
+    promotion-udi:
+    seshat-status:
+    seshat-record-ids:
+    package-references:
+      - repository:
+        location:
+        immutable-reference:
+        integrity-hash:
+        signature-reference:
+        visibility:
+        retrieval-verified:

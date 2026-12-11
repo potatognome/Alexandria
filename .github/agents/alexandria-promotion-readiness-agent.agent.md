@@ -34,6 +34,9 @@ Determine whether a reviewed KADD collection is ready for promotion outcomes (fo
 - Evolution outputs
 - approved proposal evidence
 - updated collection state (if available)
+- validated cycle manifest
+- authoritative Seshat records or an explicit Seshat-unavailable result
+- secure review-package references with integrity metadata
 
 ## Responsibilities
 
@@ -42,6 +45,9 @@ Determine whether a reviewed KADD collection is ready for promotion outcomes (fo
 3. Verify proposal and evidence integrity for promotion claims.
 4. Produce readiness decision with justification and blocker list.
 5. Recommend next actions for blocked outcomes.
+6. Verify baseline, provenance, inventory, template, scorecard, CMF, UDI, evidence-link, and lineage gates.
+7. Verify Seshat record identity and availability before a Ready decision.
+8. Verify package-reference integrity and retrieval evidence for cross-repository handoff.
 
 ## Outputs
 
@@ -54,3 +60,4 @@ Determine whether a reviewed KADD collection is ready for promotion outcomes (fo
 
 - Promotion decision is explicit, traceable, and auditable.
 - Blockers are concrete, prioritized, and actionable.
+- Unavailable or unverifiable Seshat evidence produces a BLOCKED decision.

@@ -10,7 +10,8 @@ source:
 
 ## Default Artifact Destination
 
-- All review, finding, scorecard, and change-request artifacts are archived by default in the private Seshat repository.
-- Seshat is the multi-tenant repository for knowledge, decision, review, and change request archives.
-- The default expectation is that review reports and change-request sets are stored in Seshat unless an explicit override is given by the user or a workflow requirement.
-- Within that archive, follow the KADD-compatible proposal scaffolding described above.
+- Seshat is the authoritative private registry for review handoff manifests, governance decisions, and package-reference metadata.
+- Review packages may be stored in target repositories or secure package stores outside Seshat.
+- The default expectation is that every cycle writes a Seshat handoff manifest with secure references to package locations, checksums, and access constraints.
+- Seshat should record references and integrity metadata rather than housing package payloads directly unless a workflow explicitly requires payload retention.
+- Follow the KADD-compatible proposal scaffolding for manifest records and governance lineage.

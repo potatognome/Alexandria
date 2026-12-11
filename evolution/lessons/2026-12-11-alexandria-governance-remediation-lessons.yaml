@@ -1,0 +1,72 @@
+id: AX-LSN-2026-12-11
+udi: alexandria.agents.lesson.alexandria-governance-remediation-2026-12-11
+kind: lesson
+version: 1.0.0
+tenant: alexandria
+
+source:
+  author: Alexandria Governance Remediation
+  created: "2026-12-11"
+  last-updated: "2026-12-11"
+  path: evolution/lessons/2026-12-11-alexandria-governance-remediation-lessons.yaml
+
+metadata:
+  name: Alexandria Governance Remediation Lessons
+  description: Lessons from the 2026-12-10 independent audit and remediation scope.
+  tags: [lesson, LSN, alexandria, governance, audit]
+
+relations:
+  priority: high
+  imports:
+    - AX-LSN-2026-12-10
+    - AX-FINDINGS-2026-12-10
+  dependencies: []
+
+validation:
+  agent-review:
+    review-status: pending
+    validation-status: pending
+    review-score: null
+    last-review-date: null
+    next-review-date: null
+    last-review-path: null
+    findings:
+      - AX-001
+      - AX-002
+      - AX-003
+      - AX-004
+      - AX-005
+      - AX-006
+      - AX-007
+
+notes: []
+
+content:
+  status:
+    maturity: proposed
+  context: >
+    The independent Alexandria audit identified process controls that were
+    documented but not mandatory or executable.
+  lesson: >
+    Baseline, provenance, inventory, template, scoring, validation, lineage,
+    and Seshat controls must be versioned and enforced before a review is
+    authoritative.
+  evidence:
+    - evolution/findings/agent/2026-12-10-alexandria-audit.findings-register.yaml
+    - evolution/2026-12-10-alexandria-audit-evolution-plan.md
+    - evolution/reviews/agent/2026-12-10-alexandria-audit-review-report.md
+  applicability:
+    domains:
+      - alexandria-review
+      - alexandria-evolution
+      - alexandria-promotion
+  recommendations:
+    - Resolve and validate the baseline before evidence collection.
+    - Reconcile inventory counts independently from repository evidence.
+    - Preserve agent and cycle provenance and unique UDIs.
+    - Select templates and scoring methods by versioned registry.
+    - Block publication on any failed mandatory gate.
+    - Require authoritative Seshat evidence or explicit unavailable blocking.
+    - Preserve challenge and contradiction evidence.
+  confidence:
+    level: high
