@@ -36,23 +36,25 @@ Alexandria does not own discovery (PHAROS) or governance-rule definition (KADD).
 
 ## Sequential Lifecycle
 
-KADD Collection
+Review Request
     ->
-Alexandria Review Agent
+Baseline Selection
     ->
-Findings + Scores + Compliance Evaluation
+Evidence Collection
     ->
-Alexandria Evolution Agent
+Inventory Validation
     ->
-Change Requests + Experiments + Lessons
+Provenance Validation
     ->
-Principal Review / Governance Approval
+Review Generation
     ->
-Updated Collection
+Score Generation
     ->
-Alexandria Promotion Readiness Agent
+Validation Gate
     ->
-Promotion Decision (Ready / Blocked)
+Seshat Handoff
+    ->
+Promotion Decision
 
 ---
 
@@ -63,6 +65,8 @@ Promotion Decision (Ready / Blocked)
 3. All recommended changes are proposal-based.
 4. Governance rules are evaluated, not authored, by Alexandria agents.
 5. Promotion decisions require explicit evidence from review and evolution outputs.
+6. No lifecycle stage may infer or bypass a preceding unresolved stage.
+7. If any baseline, provenance, inventory, template, scorecard, CMF, UDI, evidence-link, lineage, or Seshat gate fails, set Review Status = BLOCKED.
 
 ---
 

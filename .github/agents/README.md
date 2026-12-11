@@ -85,7 +85,7 @@ Scores
 
 ## Default Archive Destination
 
-Alexandria-generated review and change-request sets are archived by default in the private Seshat repository, which serves as the multi-tenant archive for knowledge, decision, review, and change-request records.
+Alexandria-generated cycles publish authoritative handoff manifests to the private Seshat repository. Those manifests track package references, integrity metadata, and governance lineage; review package payloads are referenced from secure locations rather than stored in Seshat by default.
 
 ## Change Request Folder Scaffolding
 

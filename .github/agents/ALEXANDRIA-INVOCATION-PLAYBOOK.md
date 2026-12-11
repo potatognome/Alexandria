@@ -17,6 +17,10 @@ Provide a simple, repeatable way to run the Alexandria 3-agent cycle end-to-end.
 1. KADD collection location is known.
 2. Governance rules source is known (KADD-owned).
 3. Output folder for current cycle date is prepared.
+4. Repository commit/ref and target namespace are known.
+5. Baseline manifest has not yet been inferred or reused; it is selected and validated for this cycle.
+6. Template registry and scoring specification are available.
+7. Seshat availability is checked and its result is recorded.
 
 ---
 
@@ -27,6 +31,7 @@ Provide a simple, repeatable way to run the Alexandria 3-agent cycle end-to-end.
 3. `alexandria-promotion-readiness-agent`
 
 Always run in this order unless an explicit rerun is needed for blockers.
+Before the review agent starts, generate and validate the cycle baseline manifest. Before promotion, validate the complete cycle manifest.
 
 ---
 
