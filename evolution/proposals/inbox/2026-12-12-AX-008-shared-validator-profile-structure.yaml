@@ -1,0 +1,218 @@
+id: AX-CR-008
+udi: alexandria.meta.change-request.shared-validator-profile-structure-2026-12-12
+kind: change-request
+version: 1.0.0
+tenant: null
+
+source:
+  author: Alexandria CMF/UDI Assessment
+  created: 2026-12-12
+  last-updated: 2026-12-12
+  path: evolution/proposals/inbox/2026-12-12-AX-008-shared-validator-profile-structure.yaml
+
+metadata:
+  name: Establish Shared Validator Profile Structure
+  description: >
+    Standardize one shared validator profile and per-repository overlays with
+    strict and advisory execution modes.
+  tags:
+    - change-request
+    - CR
+    - validators
+    - cmf
+    - udi
+
+relations:
+  priority: high
+  imports:
+    udi_ref_set:
+      - alexandria.meta.finding.cross-repository-cmf-udi-remediation-backlog-2026-12-12
+      - alexandria.meta.lesson.cross-repository-cmf-udi-assessment-2026-12-12
+      - prismata.core.schema.cmf
+  dependencies:
+    udi_ref_set: []
+
+validation:
+  agent-review:
+    review-status: pending
+    validation-status: pending
+    review-score: null
+    last-review-date: null
+    next-review-date: null
+    last-review-path: null
+    findings:
+      udi_ref_set: []
+    - VAL-001
+    - CMF-ROOT-DRIFT
+    - UDI-SHAPE-DRIFT
+
+notes:
+  - This proposal defines structure and enforcement policy, not implementation code.
+  - Prismata reference repository remains excluded from CMF/UDI enforcement scope.
+
+content:
+  status:
+    state: proposed
+  source:
+    finding: evolution/findings/agent/2026-12-12-cross-repository-cmf-udi-remediation-backlog.yaml
+    lesson: evolution/lessons/2026-12-12-cross-repository-cmf-udi-assessment-lessons.yaml
+  problem: >
+    Validators currently drift between repositories, with inconsistent path
+    classification, rule severity, and fixture handling.
+  proposed_change: >
+    Define a single shared validator profile contract and repository overlays
+    that select namespaces, enforced paths, exclusions, and execution mode.
+  rationale: >
+    Shared policy structure reduces drift, allows consistent pass/fail behavior,
+    and preserves repository-specific authority boundaries.
+  profile_structure:
+    shared_profile_contract:
+      required_keys:
+        - profile_version
+        - rule_set
+        - mode_definitions
+        - path_classes
+        - default_severity
+      rule_set:
+        cmf:
+          - cmf-root-exact-11
+          - cmf-required-subfields
+          - cmf-root-extra-fields-forbidden
+        udi:
+          - udi-required
+          - udi-four-segment-order
+          - udi-regex-kebab-slug
+          - udi-uniqueness
+        relations:
+          - relations-shape-required
+          - relations-udi-ref-shape
+        content:
+          - content-required
+          - content-profile-by-kind
+    mode_definitions:
+      strict:
+        behavior:
+          on_error: fail
+          on_warning: fail
+        intended_paths:
+          - canonical
+          - evolution
+          - tenant-registry
+          - promotion-bound artifacts
+      advisory:
+        behavior:
+          on_error: warn
+          on_warning: warn
+        intended_paths:
+          - templates
+          - examples
+          - migration context files
+    path_classes:
+      authoritative:
+        description: Required to pass all strict checks before merge.
+      fixtures-intentional-invalid:
+        description: Known-invalid test fixtures; excluded from strict compliance counts.
+      templates-placeholder:
+        description: Templates allowed placeholder values but must preserve root CMF structure.
+      examples-normative:
+        description: Examples expected to pass envelope checks, optionally advisory for UDI uniqueness.
+  repository_overlays:
+    alexandria:
+      allowed_namespaces: [alexandria, prismata, seshat, sia]
+      enforced_paths:
+        strict:
+          - canonical/**
+          - evolution/**
+          - docs/**/*.yaml
+        advisory:
+          - templates/**
+          - examples/**
+      excluded_paths:
+        - "**/archive/**"
+        - "**/__pycache__/**"
+    seshat:
+      allowed_namespaces: [seshat, prismata, alexandria]
+      enforced_paths:
+        strict:
+          - canonical/**
+          - tenant-registry/**
+        advisory:
+          - docs/**
+      excluded_paths:
+        - "**/archive/**"
+        - "**/__pycache__/**"
+    prismatacore:
+      allowed_namespaces: [prismata, alexandria, seshat, sia]
+      enforced_paths:
+        strict:
+          - canonical/**
+          - evolution/**
+          - .github/**/*.yaml
+        advisory:
+          - tests/fixtures/**
+      excluded_paths:
+        - "**/archive/**"
+        - "**/__pycache__/**"
+      fixture_policy:
+        intentional_invalid_patterns:
+          - tests/fixtures/invalid_*.yaml
+    prismatasdk:
+      allowed_namespaces: [prismata, alexandria, seshat]
+      enforced_paths:
+        strict:
+          - canonical/**
+          - docs/**/*.yaml
+        advisory:
+          - examples/**
+      excluded_paths:
+        - archive-unwrapped/**
+        - archive-wrapped/**
+        - "**/__pycache__/**"
+    prismatacorp:
+      allowed_namespaces: [prismatacorp, prismata, seshat, alexandria]
+      enforced_paths:
+        strict:
+          - tenant-registry/**
+          - canonical/**
+        advisory:
+          - docs/**
+      excluded_paths:
+        - "**/archive/**"
+        - "**/__pycache__/**"
+    sia:
+      allowed_namespaces: [sia, prismata, alexandria]
+      enforced_paths:
+        strict:
+          - canonical/**
+        advisory:
+          - docs/**
+      excluded_paths:
+        - "**/archive/**"
+        - "**/__pycache__/**"
+  implementation_plan:
+    steps:
+      - Define shared profile contract file in PrismataCore validators/shared/policies/profile.contract.yaml
+      - Define one overlay file per repository in validators/shared/policies/overlays/
+      - Add single validator entrypoint accepting --overlay and --mode options
+      - Add per-repository command alias calling shared entrypoint
+      - Add CI checks for strict paths and advisory reporting for non-strict paths
+    acceptance_gates:
+      - all strict path artifacts pass CMF exact-11 and UDI four-segment checks
+      - fixture exclusions are explicit and auditable
+      - overlay changes require review in owning repository
+      - validator output includes repo, path-class, rule-id, severity, and fix-hint
+  impact:
+    benefits:
+      - Consistent CMF and UDI enforcement across repositories
+      - Lower validator drift and duplicated logic
+      - Explicit handling for fixtures, templates, and examples
+    risks:
+      - Initial policy alignment effort across repositories
+      - Potential temporary CI noise during rollout
+  decision:
+    state: pending
+    approved_by: null
+  implementation_notes: >
+    Keep the validator core centralized and policy overlays decentralized by
+    repository ownership. Promotion and handoff workflows should consume strict
+    mode results only.

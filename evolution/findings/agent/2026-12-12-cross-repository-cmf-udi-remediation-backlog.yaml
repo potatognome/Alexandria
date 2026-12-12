@@ -1,0 +1,307 @@
+id: AX-FIND-2026-12-12-CMF-UDI-BACKLOG
+udi: alexandria.meta.finding.cross-repository-cmf-udi-remediation-backlog-2026-12-12
+kind: finding
+version: 1.0.0
+tenant: alexandria
+
+source:
+  author: Alexandria CMF/UDI Assessment
+  created: "2026-12-12"
+  last-updated: "2026-12-12"
+  path: evolution/findings/agent/2026-12-12-cross-repository-cmf-udi-remediation-backlog.yaml
+
+metadata:
+  name: Cross Repository CMF UDI Remediation Backlog
+  description: File-by-file remediation backlog for CMF envelope and UDI conformance across in-scope repositories.
+  tags: [finding, cmf, udi, backlog, remediation, cross-repository]
+
+relations:
+  priority: high
+  imports:
+    - alexandria.meta.lesson.cross-repository-cmf-udi-assessment-2026-12-12
+    - prismata.core.schema.cmf
+  dependencies: []
+
+validation:
+  agent-review:
+    review-status: proposed
+    validation-status: pending
+    review-score: null
+    last-review-date: null
+    next-review-date: null
+    last-review-path: null
+    findings:
+      - CMF-ROOT-DRIFT
+      - UDI-SHAPE-DRIFT
+      - TEMPLATE-GATE-DRIFT
+
+notes:
+  - Prismata reference repository remains excluded from CMF/UDI scrutiny by instruction and is not included in this backlog.
+  - Active-path filtering excludes migration archives and cache folders.
+  - PrismataCorp currently has no governed YAML/JSON artifacts in scanned paths.
+
+content:
+  status:
+    state: proposed
+  assessment_scope:
+    repositories:
+      - Alexandria
+      - Seshat
+      - PrismataCore
+      - PrismataSDK
+      - PrismataCorp
+      - Sia
+    path_classes:
+      - .github
+      - canonical
+      - docs
+      - evolution
+      - templates
+      - tenant-registry
+      - tests
+      - examples
+    exclusions:
+      - archive-unwrapped
+      - archive-wrapped
+      - __pycache__
+  summary:
+    alexandria:
+      files_scanned: 44
+      dict_docs: 44
+      cmf_noncompliant: 1
+      udi_missing: 10
+      udi_invalid: 9
+    seshat:
+      files_scanned: 16
+      dict_docs: 16
+      cmf_noncompliant: 6
+      udi_missing: 3
+      udi_invalid: 1
+    prismatacore:
+      files_scanned: 48
+      dict_docs: 46
+      cmf_noncompliant: 2
+      udi_missing: 0
+      udi_invalid: 1
+    prismatasdk:
+      files_scanned: 28
+      dict_docs: 28
+      cmf_noncompliant: 14
+      udi_missing: 0
+      udi_invalid: 6
+    prismatacorp:
+      files_scanned: 0
+      dict_docs: 0
+      cmf_noncompliant: 0
+      udi_missing: 0
+      udi_invalid: 0
+    sia:
+      files_scanned: 7
+      dict_docs: 7
+      cmf_noncompliant: 0
+      udi_missing: 0
+      udi_invalid: 0
+  remediation_backlog:
+    phase_1_blockers:
+      - repository: Alexandria
+        path: evolution/2026-12-11-alexandria-review-manifest-template.yaml
+        violations:
+          missing_root_fields: [id, udi, kind, version, tenant, source, metadata, relations, validation, notes, content]
+          extra_root_fields: [review-manifest]
+          udi_missing: true
+        required_fixes:
+          - add-missing-cmf-root-fields
+          - move-review-manifest-under-content
+          - add-valid-4-segment-udi
+      - repository: Seshat
+        path: tenant-registry/prismata/collections/change-request-history.yaml
+        violations:
+          missing_root_fields: [id, udi, version, tenant, source, metadata, relations, validation, notes, content]
+          extra_root_fields: [name]
+          udi_missing: true
+        required_fixes: [add-missing-cmf-root-fields, move-name-into-metadata-or-content, add-valid-4-segment-udi]
+      - repository: Seshat
+        path: tenant-registry/prismata/collections/knowledge-corpus.yaml
+        violations:
+          missing_root_fields: [id, udi, version, tenant, source, metadata, relations, validation, notes, content]
+          extra_root_fields: [name]
+          udi_missing: true
+        required_fixes: [add-missing-cmf-root-fields, move-name-into-metadata-or-content, add-valid-4-segment-udi]
+      - repository: Seshat
+        path: tenant-registry/prismata/collections/review-history.yaml
+        violations:
+          missing_root_fields: [id, udi, version, tenant, source, metadata, relations, validation, notes, content]
+          extra_root_fields: [name]
+          udi_missing: true
+        required_fixes: [add-missing-cmf-root-fields, move-name-into-metadata-or-content, add-valid-4-segment-udi]
+    phase_1_high:
+      - repository: Alexandria
+        path: evolution/experiments/2026-12-10-alexandria-audit-validation-experiment.yaml
+        violations: {udi_invalid: alexandria.agents.experiment.validation-gates.alexandria-audit-2026-12-10}
+        required_fixes: [normalize-udi-to-namespace.scope.kind.slug]
+      - repository: Alexandria
+        path: evolution/proposals/inbox/2026-12-10-alexandria-audit-proposal-completeness.yaml
+        violations: {udi_invalid: alexandria.agents.evolution.completeness.alexandria-audit-2026-12-10}
+        required_fixes: [normalize-udi-to-namespace.scope.kind.slug]
+      - repository: Alexandria
+        path: evolution/proposals/inbox/2026-12-10-AX-001-baseline-inventory-manifest.yaml
+        violations: {udi_invalid: alexandria.agents.evolution.baseline-inventory.alexandria-audit-2026-12-10-001}
+        required_fixes: [normalize-udi-to-namespace.scope.kind.slug]
+      - repository: Alexandria
+        path: evolution/proposals/inbox/2026-12-10-AX-002-provenance-udi-controls.yaml
+        violations: {udi_invalid: alexandria.agents.evolution.provenance-udi.alexandria-audit-2026-12-10-002}
+        required_fixes: [normalize-udi-to-namespace.scope.kind.slug]
+      - repository: Alexandria
+        path: evolution/proposals/inbox/2026-12-10-AX-003-versioned-scoring-method.yaml
+        violations: {udi_invalid: alexandria.agents.evolution.scoring-method.alexandria-audit-2026-12-10-003}
+        required_fixes: [normalize-udi-to-namespace.scope.kind.slug]
+      - repository: Alexandria
+        path: evolution/proposals/inbox/2026-12-10-AX-004-substantive-packaging-validation.yaml
+        violations: {udi_invalid: alexandria.agents.evolution.packaging-validation.alexandria-audit-2026-12-10-004}
+        required_fixes: [normalize-udi-to-namespace.scope.kind.slug]
+      - repository: Alexandria
+        path: evolution/proposals/inbox/2026-12-10-AX-005-cycle-handoff-manifest.yaml
+        violations: {udi_invalid: alexandria.agents.evolution.cycle-handoff.alexandria-audit-2026-12-10-005}
+        required_fixes: [normalize-udi-to-namespace.scope.kind.slug]
+      - repository: Alexandria
+        path: evolution/proposals/inbox/2026-12-10-AX-006-template-selection-completeness.yaml
+        violations: {udi_invalid: alexandria.agents.evolution.template-selection.alexandria-audit-2026-12-10-006}
+        required_fixes: [normalize-udi-to-namespace.scope.kind.slug]
+      - repository: Alexandria
+        path: evolution/proposals/inbox/2026-12-10-AX-007-seshat-authority-gate.yaml
+        violations: {udi_invalid: alexandria.agents.evolution.seshat-authority.alexandria-audit-2026-12-10-007}
+        required_fixes: [normalize-udi-to-namespace.scope.kind.slug]
+      - repository: Seshat
+        path: tenant-registry/prismata/milestones/2026/progress-2026-11-22.yaml
+        violations:
+          missing_root_fields: [id, tenant, source, relations, validation, notes]
+          udi_invalid: prismata.knowledge.milestone.2026-11-22-progress
+        required_fixes: [add-missing-cmf-root-fields, normalize-udi-to-namespace.scope.kind.slug]
+      - repository: PrismataSDK
+        path: examples/registry/menus/test_menu.yaml
+        violations:
+          missing_root_fields: [source]
+          udi_invalid: prismata.example.menu.test_menu
+        required_fixes: [add-missing-cmf-root-fields, normalize-udi-to-namespace.scope.kind.slug]
+      - repository: PrismataSDK
+        path: examples/registry/panes/lh_test_pane.yaml
+        violations:
+          missing_root_fields: [source]
+          udi_invalid: prismata.example.pane.lh_test
+        required_fixes: [add-missing-cmf-root-fields, normalize-udi-to-namespace.scope.kind.slug]
+      - repository: PrismataSDK
+        path: examples/registry/panes/rh_test_pane.yaml
+        violations:
+          missing_root_fields: [source]
+          udi_invalid: prismata.example.pane.rh_test
+        required_fixes: [add-missing-cmf-root-fields, normalize-udi-to-namespace.scope.kind.slug]
+      - repository: PrismataSDK
+        path: examples/registry/ui_frameworks/two_pane.yaml
+        violations: {udi_invalid: prismata.example.ui_framework.two_pane}
+        required_fixes: [normalize-udi-to-namespace.scope.kind.slug]
+      - repository: PrismataSDK
+        path: examples/capabilities/hello_udi/hello_udi.yaml
+        violations: {udi_invalid: prismata.example.capability.hello_udi}
+        required_fixes: [normalize-udi-to-namespace.scope.kind.slug]
+      - repository: PrismataSDK
+        path: examples/manifests/hello_udi/manifest.yaml
+        violations: {udi_invalid: prismata.example.manifest.hello_udi}
+        required_fixes: [normalize-udi-to-namespace.scope.kind.slug]
+    phase_1_medium:
+      - repository: Seshat
+        path: tenant-registry/prismata/collections/milestone-history.yaml
+        violations: {missing_root_fields: [id, tenant, source, relations, validation, notes]}
+        required_fixes: [add-missing-cmf-root-fields]
+      - repository: Seshat
+        path: tenant-registry/prismata/milestones/2026/milestone-cmf-migration-fidelity.yaml
+        violations: {missing_root_fields: [id, tenant, source, relations, validation, notes]}
+        required_fixes: [add-missing-cmf-root-fields]
+      - repository: PrismataCore
+        path: .github/copilot-instructions.d/design/schema-driven-design-rules.yaml
+        violations: {missing_root_fields: [validation]}
+        required_fixes: [add-missing-cmf-root-fields]
+      - repository: PrismataCore
+        path: tests/fixtures/invalid_cmf_missing_fields.yaml
+        violations: {missing_root_fields: [tenant]}
+        required_fixes: [tag-as-intentional-invalid-or-fix-fixture]
+      - repository: PrismataCore
+        path: tests/fixtures/invalid_udi.yaml
+        violations: {udi_invalid: prismata.test-schema.invalid-udi}
+        required_fixes: [tag-as-intentional-invalid-or-fix-fixture]
+      - repository: PrismataSDK
+        path: examples/registry/menu.d/test-noop.menu.object.yaml
+        violations: {extra_root_fields: [description]}
+        required_fixes: [move-description-into-metadata-or-content]
+      - repository: PrismataSDK
+        path: examples/registry/pane.d/default.pane.object.yaml
+        violations: {extra_root_fields: [description]}
+        required_fixes: [move-description-into-metadata-or-content]
+      - repository: PrismataSDK
+        path: examples/registry/pane.d/exemplar-exception.pane.object.yaml
+        violations: {extra_root_fields: [description]}
+        required_fixes: [move-description-into-metadata-or-content]
+      - repository: PrismataSDK
+        path: examples/registry/pane.d/exemplar-primary.pane.object.yaml
+        violations: {extra_root_fields: [description]}
+        required_fixes: [move-description-into-metadata-or-content]
+      - repository: PrismataSDK
+        path: examples/registry/pane.d/exemplar-secondary.pane.object.yaml
+        violations: {extra_root_fields: [description]}
+        required_fixes: [move-description-into-metadata-or-content]
+      - repository: PrismataSDK
+        path: examples/registry/pane.d/exemplar-tertiary.pane.object.yaml
+        violations: {extra_root_fields: [description]}
+        required_fixes: [move-description-into-metadata-or-content]
+      - repository: PrismataSDK
+        path: examples/registry/pane.d/lh-pane.pane.object.yaml
+        violations: {extra_root_fields: [description]}
+        required_fixes: [move-description-into-metadata-or-content]
+      - repository: PrismataSDK
+        path: examples/registry/pane.d/rh-pane.pane.object.yaml
+        violations: {extra_root_fields: [description]}
+        required_fixes: [move-description-into-metadata-or-content]
+      - repository: PrismataSDK
+        path: examples/registry/ui-framework.d/default.ui-framework.object.yaml
+        violations: {extra_root_fields: [description]}
+        required_fixes: [move-description-into-metadata-or-content]
+      - repository: PrismataSDK
+        path: examples/registry/ui-framework.d/exemplar-multi-pane-menus.ui-framework.object.yaml
+        violations: {extra_root_fields: [description]}
+        required_fixes: [move-description-into-metadata-or-content]
+      - repository: PrismataSDK
+        path: examples/registry/ui-framework.d/exemplar.ui-framework.object.yaml
+        violations: {extra_root_fields: [description]}
+        required_fixes: [move-description-into-metadata-or-content]
+  template_udi_placeholders_needing_standardization:
+    - repository: Alexandria
+      path: canonical/schemas/experiment.schema.yaml
+      required_fixes: [add-template-safe-udi-placeholder]
+    - repository: Alexandria
+      path: templates/cmf-wraps/adr-template.yaml
+      required_fixes: [add-template-safe-udi-placeholder]
+    - repository: Alexandria
+      path: templates/cmf-wraps/change-request-template.yaml
+      required_fixes: [add-template-safe-udi-placeholder]
+    - repository: Alexandria
+      path: templates/cmf-wraps/experiment-template.yaml
+      required_fixes: [add-template-safe-udi-placeholder]
+    - repository: Alexandria
+      path: templates/cmf-wraps/finding-template.yaml
+      required_fixes: [add-template-safe-udi-placeholder]
+    - repository: Alexandria
+      path: templates/cmf-wraps/lesson-template.yaml
+      required_fixes: [add-template-safe-udi-placeholder]
+    - repository: Alexandria
+      path: templates/cmf-wraps/milestone-template.yaml
+      required_fixes: [add-template-safe-udi-placeholder]
+    - repository: Alexandria
+      path: templates/cmf-wraps/promotion-candidate-template.yaml
+      required_fixes: [add-template-safe-udi-placeholder]
+    - repository: Alexandria
+      path: templates/cmf-wraps/review-template.yaml
+      required_fixes: [add-template-safe-udi-placeholder]
+  execution_recommendations:
+    - Build a shared validator profile file that can classify intentional-invalid test fixtures separately from production artifacts.
+    - Enforce strict fail mode for authoritative and promotion-bound paths.
+    - Enforce advisory mode for example and template paths until placeholder conventions are finalized.
+    - Add one repository-local command alias per repository that calls the same shared validator entrypoint with repository policy.

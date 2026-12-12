@@ -1,0 +1,49 @@
+id: AX-VAL-OVERLAY-SESHAT-STUB
+udi: alexandria.meta.validator-profile.overlay-seshat-stub-2026-12-12
+kind: validator-profile
+version: 1.0.0
+tenant: null
+
+source:
+  author: Alexandria CMF/UDI Assessment
+  created: 2026-12-12
+  last-updated: 2026-12-12
+  path: evolution/validator-profiles/stubs/overlay-seshat.stub.yaml
+
+metadata:
+  name: Overlay Stub Seshat
+  description: Repository overlay stub for Seshat.
+  tags: [validator-profile, overlay, seshat, stub]
+
+relations:
+  depends_on:
+    udi_ref_set:
+      - alexandria.meta.validator-profile.shared-profile-contract-stub-2026-12-12
+  provides:
+    udi_ref_set:
+      - alexandria.meta.validator-profile.overlay-seshat-stub-2026-12-12
+  conflicts_with:
+    udi_ref_set: []
+
+validation:
+  schema:
+    udi_ref_set:
+      - prismata.core.schema.schema
+  status: pending
+  errors: []
+
+notes: []
+
+content:
+  repository: Seshat
+  allowed_namespaces: [seshat, prismata, alexandria]
+  enforced_paths:
+    strict:
+      - canonical/**
+      - tenant-registry/**
+    advisory:
+      - docs/**
+  excluded_paths:
+    - "**/archive/**"
+    - "**/__pycache__/**"
+

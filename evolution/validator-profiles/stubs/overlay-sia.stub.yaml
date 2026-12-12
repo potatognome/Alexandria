@@ -1,0 +1,47 @@
+id: AX-VAL-OVERLAY-SIA-STUB
+udi: alexandria.meta.validator-profile.overlay-sia-stub-2026-12-12
+kind: validator-profile
+version: 1.0.0
+tenant: null
+
+source:
+  author: Alexandria CMF/UDI Assessment
+  created: 2026-12-12
+  last-updated: 2026-12-12
+  path: evolution/validator-profiles/stubs/overlay-sia.stub.yaml
+
+metadata:
+  name: Overlay Stub Sia
+  description: Repository overlay stub for Sia.
+  tags: [validator-profile, overlay, sia, stub]
+
+relations:
+  depends_on:
+    udi_ref_set:
+      - alexandria.meta.validator-profile.shared-profile-contract-stub-2026-12-12
+  provides:
+    udi_ref_set:
+      - alexandria.meta.validator-profile.overlay-sia-stub-2026-12-12
+  conflicts_with:
+    udi_ref_set: []
+
+validation:
+  schema:
+    udi_ref_set:
+      - prismata.core.schema.schema
+  status: pending
+  errors: []
+
+notes: []
+
+content:
+  repository: Sia
+  allowed_namespaces: [sia, prismata, alexandria]
+  enforced_paths:
+    strict:
+      - canonical/**
+    advisory:
+      - docs/**
+  excluded_paths:
+    - "**/archive/**"
+    - "**/__pycache__/**"

@@ -1,0 +1,50 @@
+id: AX-VAL-MODE-ADVISORY-STUB
+udi: alexandria.meta.validator-profile.mode-preset-advisory-stub-2026-12-12
+kind: validator-profile
+version: 1.0.0
+tenant: null
+
+source:
+  author: Alexandria CMF/UDI Assessment
+  created: 2026-12-12
+  last-updated: 2026-12-12
+  path: evolution/validator-profiles/stubs/mode-preset-advisory.stub.yaml
+
+metadata:
+  name: Validator Mode Advisory Preset Stub
+  description: Stub defining advisory behavior for templates, fixtures, and migration examples.
+  tags: [validator-profile, mode, advisory, stub]
+
+relations:
+  depends_on:
+    udi_ref_set:
+      - alexandria.meta.validator-profile.shared-profile-contract-stub-2026-12-12
+  provides:
+    udi_ref_set:
+      - alexandria.meta.validator-profile.mode-preset-advisory-stub-2026-12-12
+  conflicts_with:
+    udi_ref_set: []
+
+validation:
+  schema:
+    udi_ref_set:
+      - prismata.core.schema.schema
+  status: pending
+  errors: []
+
+notes:
+  - Advisory mode should still report full violations with fix hints.
+
+content:
+  mode: advisory
+  behavior:
+    on_error: warn
+    on_warning: warn
+  required_rules:
+    - cmf-root-exact-11
+    - udi-required
+  target_path_classes:
+    - templates-placeholder
+    - fixtures-intentional-invalid
+    - examples-normative
+

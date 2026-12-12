@@ -1,0 +1,64 @@
+id: AX-CR-009
+udi: alexandria.meta.change-request.shared-validator-profile-stubs-2026-12-12
+kind: change-request
+version: 1.0.0
+tenant: null
+
+source:
+  author: Alexandria CMF/UDI Assessment
+  created: 2026-12-12
+  last-updated: 2026-12-12
+  path: evolution/proposals/inbox/2026-12-12-AX-009-shared-validator-profile-stubs.yaml
+
+metadata:
+  name: Generate Shared Validator Profile Stubs
+  description: >
+    Create concrete CMF-wrapped stub files for shared validator contract,
+    execution modes, and repository overlays described by AX-008.
+  tags:
+    - change-request
+    - CR
+    - validators
+    - cmf
+    - udi
+
+relations:
+  priority: high
+  imports:
+    udi_ref_set:
+      - alexandria.meta.change-request.shared-validator-profile-structure-2026-12-12
+      - alexandria.meta.finding.cross-repository-cmf-udi-remediation-backlog-2026-12-12
+  dependencies:
+    udi_ref_set: []
+
+validation:
+  agent-review:
+    review-status: pending
+    validation-status: pending
+    review-score: null
+    last-review-date: null
+    next-review-date: null
+    last-review-path: null
+    findings:
+      - VAL-001
+
+notes:
+  - Stub files are planning artifacts and not yet wired to executable validators.
+
+content:
+  status:
+    state: proposed
+  output_paths:
+    - evolution/validator-profiles/stubs/shared-profile-contract.stub.yaml
+    - evolution/validator-profiles/stubs/mode-preset-strict.stub.yaml
+    - evolution/validator-profiles/stubs/mode-preset-advisory.stub.yaml
+    - evolution/validator-profiles/stubs/overlay-alexandria.stub.yaml
+    - evolution/validator-profiles/stubs/overlay-seshat.stub.yaml
+    - evolution/validator-profiles/stubs/overlay-prismatacore.stub.yaml
+    - evolution/validator-profiles/stubs/overlay-prismatasdk.stub.yaml
+    - evolution/validator-profiles/stubs/overlay-prismatacorp.stub.yaml
+    - evolution/validator-profiles/stubs/overlay-sia.stub.yaml
+  implementation_notes: >
+    Keep the stub contract and overlays aligned with AX-008 and evolve them into
+    runtime policy files in PrismataCore validators/shared/policies.
+

@@ -1,0 +1,51 @@
+id: AX-VAL-OVERLAY-ALEXANDRIA-STUB
+udi: alexandria.meta.validator-profile.overlay-alexandria-stub-2026-12-12
+kind: validator-profile
+version: 1.0.0
+tenant: null
+
+source:
+  author: Alexandria CMF/UDI Assessment
+  created: 2026-12-12
+  last-updated: 2026-12-12
+  path: evolution/validator-profiles/stubs/overlay-alexandria.stub.yaml
+
+metadata:
+  name: Overlay Stub Alexandria
+  description: Repository overlay stub for Alexandria.
+  tags: [validator-profile, overlay, alexandria, stub]
+
+relations:
+  depends_on:
+    udi_ref_set:
+      - alexandria.meta.validator-profile.shared-profile-contract-stub-2026-12-12
+  provides:
+    udi_ref_set:
+      - alexandria.meta.validator-profile.overlay-alexandria-stub-2026-12-12
+  conflicts_with:
+    udi_ref_set: []
+
+validation:
+  schema:
+    udi_ref_set:
+      - prismata.core.schema.schema
+  status: pending
+  errors: []
+
+notes: []
+
+content:
+  repository: Alexandria
+  allowed_namespaces: [alexandria, prismata, seshat, sia]
+  enforced_paths:
+    strict:
+      - canonical/**
+      - evolution/**
+      - docs/**/*.yaml
+    advisory:
+      - templates/**
+      - examples/**
+  excluded_paths:
+    - "**/archive/**"
+    - "**/__pycache__/**"
+

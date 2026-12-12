@@ -1,0 +1,79 @@
+id: AX-VAL-PROFILE-CONTRACT-STUB
+udi: alexandria.meta.validator-profile.shared-profile-contract-stub-2026-12-12
+kind: validator-profile
+version: 1.0.0
+tenant: null
+
+source:
+  author: Alexandria CMF/UDI Assessment
+  created: 2026-12-12
+  last-updated: 2026-12-12
+  path: evolution/validator-profiles/stubs/shared-profile-contract.stub.yaml
+
+metadata:
+  name: Shared Validator Profile Contract Stub
+  description: CMF-wrapped stub for the shared validator policy contract.
+  tags: [validator-profile, contract, stub]
+
+relations:
+  depends_on:
+    udi_ref_set:
+      - prismata.core.schema.cmf
+  provides:
+    udi_ref_set:
+      - alexandria.meta.validator-profile.shared-profile-contract-stub-2026-12-12
+  conflicts_with:
+    udi_ref_set: []
+
+validation:
+  schema:
+    udi_ref_set:
+      - prismata.core.schema.schema
+  status: pending
+  errors: []
+
+notes:
+  - This is a structure stub for implementation planning.
+
+content:
+  profile_version: 1.0.0
+  default_severity: error
+  required_keys:
+    - profile_version
+    - rule_set
+    - mode_definitions
+    - path_classes
+    - default_severity
+  rule_set:
+    cmf:
+      - cmf-root-exact-11
+      - cmf-required-subfields
+      - cmf-root-extra-fields-forbidden
+    udi:
+      - udi-required
+      - udi-four-segment-order
+      - udi-regex-kebab-slug
+      - udi-uniqueness
+    relations:
+      - relations-shape-required
+      - relations-udi-ref-shape
+    content:
+      - content-required
+      - content-profile-by-kind
+  mode_definitions:
+    strict:
+      on_error: fail
+      on_warning: fail
+    advisory:
+      on_error: warn
+      on_warning: warn
+  path_classes:
+    authoritative:
+      description: Governance-critical artifacts.
+    fixtures-intentional-invalid:
+      description: Known-invalid fixtures excluded from strict compliance counts.
+    templates-placeholder:
+      description: Template artifacts with placeholder values.
+    examples-normative:
+      description: Reference examples targeted for eventual strict conformance.
+

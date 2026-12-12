@@ -1,0 +1,50 @@
+id: AX-VAL-OVERLAY-PRISMATASDK-STUB
+udi: alexandria.meta.validator-profile.overlay-prismatasdk-stub-2026-12-12
+kind: validator-profile
+version: 1.0.0
+tenant: null
+
+source:
+  author: Alexandria CMF/UDI Assessment
+  created: 2026-12-12
+  last-updated: 2026-12-12
+  path: evolution/validator-profiles/stubs/overlay-prismatasdk.stub.yaml
+
+metadata:
+  name: Overlay Stub PrismataSDK
+  description: Repository overlay stub for PrismataSDK.
+  tags: [validator-profile, overlay, prismatasdk, stub]
+
+relations:
+  depends_on:
+    udi_ref_set:
+      - alexandria.meta.validator-profile.shared-profile-contract-stub-2026-12-12
+  provides:
+    udi_ref_set:
+      - alexandria.meta.validator-profile.overlay-prismatasdk-stub-2026-12-12
+  conflicts_with:
+    udi_ref_set: []
+
+validation:
+  schema:
+    udi_ref_set:
+      - prismata.core.schema.schema
+  status: pending
+  errors: []
+
+notes: []
+
+content:
+  repository: PrismataSDK
+  allowed_namespaces: [prismata, alexandria, seshat]
+  enforced_paths:
+    strict:
+      - canonical/**
+      - docs/**/*.yaml
+    advisory:
+      - examples/**
+  excluded_paths:
+    - archive-unwrapped/**
+    - archive-wrapped/**
+    - "**/__pycache__/**"
+

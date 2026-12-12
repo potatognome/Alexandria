@@ -1,0 +1,51 @@
+id: AX-VAL-MODE-STRICT-STUB
+udi: alexandria.meta.validator-profile.mode-preset-strict-stub-2026-12-12
+kind: validator-profile
+version: 1.0.0
+tenant: null
+
+source:
+  author: Alexandria CMF/UDI Assessment
+  created: 2026-12-12
+  last-updated: 2026-12-12
+  path: evolution/validator-profiles/stubs/mode-preset-strict.stub.yaml
+
+metadata:
+  name: Validator Mode Strict Preset Stub
+  description: Stub defining strict pass/fail behavior for authoritative paths.
+  tags: [validator-profile, mode, strict, stub]
+
+relations:
+  depends_on:
+    udi_ref_set:
+      - alexandria.meta.validator-profile.shared-profile-contract-stub-2026-12-12
+  provides:
+    udi_ref_set:
+      - alexandria.meta.validator-profile.mode-preset-strict-stub-2026-12-12
+  conflicts_with:
+    udi_ref_set: []
+
+validation:
+  schema:
+    udi_ref_set:
+      - prismata.core.schema.schema
+  status: pending
+  errors: []
+
+notes:
+  - Intended for promotion-bound and canonical path classes.
+
+content:
+  mode: strict
+  behavior:
+    on_error: fail
+    on_warning: fail
+  required_rules:
+    - cmf-root-exact-11
+    - udi-required
+    - udi-four-segment-order
+    - udi-regex-kebab-slug
+    - udi-uniqueness
+  target_path_classes:
+    - authoritative
+

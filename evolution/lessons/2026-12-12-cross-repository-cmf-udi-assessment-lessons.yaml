@@ -1,0 +1,239 @@
+id: AX-LSN-2026-12-12-CMF-UDI
+udi: alexandria.meta.lesson.cross-repository-cmf-udi-assessment-2026-12-12
+kind: lesson
+version: 1.0.0
+tenant: alexandria
+
+source:
+  author: Alexandria CMF/UDI Assessment
+  created: "2026-12-12"
+  last-updated: "2026-12-12"
+  path: evolution/lessons/2026-12-12-cross-repository-cmf-udi-assessment-lessons.yaml
+
+metadata:
+  name: Cross Repository CMF and UDI Assessment Lessons
+  description: Lessons learned and remediation plan for CMF envelope and UDI standardization across active repositories.
+  tags: [lesson, cmf, udi, governance, remediation, cross-repository]
+
+relations:
+  priority: high
+  imports:
+    - alexandria.agents.lesson.alexandria-governance-remediation-2026-12-11
+    - prismata.core.schema.cmf
+    - prismata.core.schema.schema
+    - prismata.core.schema.manifest
+  dependencies: []
+
+validation:
+  agent-review:
+    review-status: proposed
+    validation-status: pending
+    review-score: null
+    last-review-date: null
+    next-review-date: null
+    last-review-path: null
+    findings:
+      - CMF-001
+      - CMF-002
+      - UDI-001
+      - UDI-002
+      - VAL-001
+
+notes:
+  - PrismataCore remains the highest-fidelity authority for CMF + validator behavior, but relation and validation field-shape drift exists between repositories.
+  - Alexandria and Seshat intentionally replicate core schemas yet currently preserve older relation and validation field forms in several files.
+  - PrismataSDK includes mixed migration-era artifacts and example content that is not consistently CMF-gated.
+  - PrismataCorp is present but unpopulated for CMF/UDI artifacts at this time.
+
+content:
+  status:
+    maturity: proposed
+  scope:
+    assessed_repositories:
+      - Alexandria
+      - Seshat
+      - PrismataCore
+      - PrismataSDK
+      - PrismataCorp
+      - Sia
+    excluded_from_scrutiny:
+      - Prismata (reference only)
+  baseline_observations:
+    cmf_envelope:
+      required_root_fields:
+        - id
+        - udi
+        - kind
+        - version
+        - tenant
+        - source
+        - metadata
+        - relations
+        - validation
+        - notes
+        - content
+      active_snapshot:
+        alexandria:
+          dict_documents_checked: 43
+          exact_11_field_pass: 42
+          non_compliant_documents: 1
+        seshat:
+          dict_documents_checked: 16
+          exact_11_field_pass: 10
+          non_compliant_documents: 6
+        prismatacore:
+          dict_documents_checked: 46
+          exact_11_field_pass: 44
+          non_compliant_documents: 2
+        prismatasdk:
+          dict_documents_checked: 28
+          exact_11_field_pass: 14
+          non_compliant_documents: 14
+        prismatacorp:
+          dict_documents_checked: 0
+          exact_11_field_pass: 0
+          non_compliant_documents: 0
+        sia:
+          dict_documents_checked: 7
+          exact_11_field_pass: 7
+          non_compliant_documents: 0
+    udi_shape:
+      canonical_structure: namespace.scope.kind.slug
+      active_snapshot:
+        alexandria:
+          documents_with_udi: 33
+          udi_regex_pass: 24
+          udi_regex_fail: 9
+        seshat:
+          documents_with_udi: 13
+          udi_regex_pass: 12
+          udi_regex_fail: 1
+        prismatacore:
+          documents_with_udi: 46
+          udi_regex_pass: 45
+          udi_regex_fail: 1
+        prismatasdk:
+          documents_with_udi: 28
+          udi_regex_pass: 22
+          udi_regex_fail: 6
+        prismatacorp:
+          documents_with_udi: 0
+          udi_regex_pass: 0
+          udi_regex_fail: 0
+        sia:
+          documents_with_udi: 7
+          udi_regex_pass: 7
+          udi_regex_fail: 0
+  lessons_learned:
+    - id: CMF-001
+      statement: >
+        Envelope pass rates can look strong while subfield shape drift remains
+        high; gate design must include nested structural checks, not only root
+        key presence.
+    - id: CMF-002
+      statement: >
+        Template and registry collection artifacts are the most frequent source
+        of drift because they are treated as planning material instead of
+        production-governed CMF artifacts.
+    - id: UDI-001
+      statement: >
+        UDI failures are primarily caused by five-segment forms and underscore
+        slugs; deterministic four-segment generation with slug normalization is
+        required at creation time.
+    - id: UDI-002
+      statement: >
+        UDI uniqueness policy must distinguish canonical mirrors from collisions
+        and should evaluate collision domains by authority tier and artifact
+        lifecycle state.
+    - id: VAL-001
+      statement: >
+        A shared validator library with repository-specific policy overlays is
+        more reliable than duplicated scripts maintained independently.
+  required_vs_recommended_standard:
+    required:
+      root_envelope:
+        - all YAML and JSON artifacts in governed paths must include exactly the 11 CMF root fields
+        - no additional root fields are allowed outside the envelope
+      udi:
+        - all governed artifacts must include a UDI
+        - UDI must be exactly four segments in namespace.scope.kind.slug order
+        - UDI slug must be lowercase kebab-case without underscores
+        - UDI must be unique within the active authoritative set
+      subfields:
+        source_required: [author, created, last-updated, path]
+        metadata_required: [name, description, tags]
+        relations_required: [depends_on, provides, conflicts_with]
+        validation_required: [schema, status, errors]
+        content_required: [type, fields, required]
+    recommended:
+      source_optional: [repo, imported_at, commit]
+      metadata_optional: [target_kind, naming]
+      relations_optional: [imports, dependencies, priority]
+      validation_optional: [agent-review, score, next-review-date]
+      notes_guidance:
+        - notes should stay concise and explanatory rather than carrying core data payloads
+      content_guidance:
+        - content may remain flexible by kind but should preserve stable sub-keys per artifact class
+        - schema-like artifacts should retain explicit fields and required blocks
+  remediation_plan:
+    phase_1_baseline_gate:
+      objective: Establish a uniform pass/fail baseline before edits.
+      actions:
+        - publish a single cross-repository CMF/UDI scan command profile and required exclusion policy
+        - classify each artifact path as authoritative, mirror, fixture, template, or migration residue
+        - fail CI if authoritative paths contain envelope or UDI violations
+    phase_2_schema_alignment:
+      objective: Remove structural drift in shared core schema copies.
+      actions:
+        - converge relations representation to udi_ref_set object form where applicable
+        - converge validation.schema representation to udi_ref_set object form where applicable
+        - synchronize cmf.schema.yaml, schema.schema.yaml, and manifest.schema.yaml from PrismataCore authority
+    phase_3_udi_normalization:
+      objective: Enforce deterministic four-segment UDI generation.
+      actions:
+        - normalize all underscore slugs to kebab-case
+        - replace five-segment patterns with four-segment equivalents
+        - add collision scan that runs after normalization and blocks duplicates in authoritative paths
+    phase_4_validator_consolidation:
+      objective: Build one shared validator structure consumed by all repositories.
+      actions:
+        - create a shared validator package rooted from PrismataCore validator logic
+        - expose reusable checks: envelope, udi, relations, schema-content, and uniqueness
+        - add repository policy overlays for allowed namespaces, scope vocabularies, and exclusion paths
+    phase_5_generation_controls:
+      objective: Prevent drift from agent outputs and migration utilities.
+      actions:
+        - require all generator prompts and wrappers to emit only CMF 11-field envelopes
+        - require generator preflight validation before file write
+        - require post-generation validation in CI for all changed YAML and JSON artifacts
+    phase_6_rollout_and_governance:
+      objective: Sustain conformance and reduce rework.
+      actions:
+        - add a quarterly schema and validator drift review between Alexandria, Seshat, PrismataCore, and PrismataSDK
+        - report compliance metrics by repository and path class
+        - gate promotion and handoff on green CMF and UDI checks
+  shared_validator_structure_recommendation:
+    package_layout:
+      - validators/shared/cmf_envelope.py
+      - validators/shared/udi.py
+      - validators/shared/relations.py
+      - validators/shared/content_profiles.py
+      - validators/shared/policies/<repository>.yaml
+    execution_model:
+      - one library, multiple repository policy files
+      - single CLI wrapper with path filters and policy selection
+      - optional strict mode for authoritative paths and advisory mode for templates/examples
+    policy_keys:
+      - allowed_namespaces
+      - allowed_scopes
+      - allowed_kinds
+      - enforced_paths
+      - excluded_paths
+      - uniqueness_domain
+  anti_drift_tips:
+    - Keep canonical CMF and UDI rules sourced from PrismataCore and imported, not re-authored, in tenant and review repositories.
+    - Treat templates as governed artifacts; if placeholders are required, still preserve full CMF envelope shape.
+    - Keep examples in a clearly non-authoritative path class with explicit validator mode labels.
+    - Couple every generator with its validator in the same workflow so structural drift fails fast.
+  confidence:
+    level: medium-high
