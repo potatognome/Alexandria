@@ -1,0 +1,207 @@
+id: KAD-GOV-1-00-AUTHORITY-BOUNDARIES
+udi: alexandria.kad.governance.authority-boundaries
+kind: knowledge architecture document
+version: 1.0.0
+tenant: null
+
+source:
+  author: Principal
+  created: 2026-12-11
+  last-updated: 2026-12-11
+  path: canonical/kadd/governance/authority-boundaries.yaml
+
+metadata:
+  name: Alexandria Authority Boundaries
+  description: >
+    Defines the authority, responsibilities, exclusions,
+    and governance constraints of Alexandria within the
+    Prismata ecosystem.
+  tags:
+    - governance
+    - authority
+    - boundaries
+    - alexandria
+    - seshat
+    - principal
+    - agent-governance
+
+relations:
+  domain: governance
+  scope: alexandria
+  exclusions:
+    - principal-governance-authority
+    - principal-knowledge-ownership
+  priority: critical
+  conflict-resolution: principal-authority-prevails
+  imports:
+    udi_ref_set: []
+
+validation:
+  agent-review:
+    review-status: pending
+    last-agent-review: null
+    next-agent-review: null
+    findings:
+      overall-rating: null
+      scorecard: []
+      udi_ref_set: []
+      file_paths: []
+
+  principal-review:
+    review-status: approved
+    last-principal-review: 2026-12-09
+    next-principal-review: 2027-06-09
+    findings:
+      overall-rating: approved
+      scorecard: []
+      udi_ref_set: []
+      file_paths: []
+
+notes:
+  - Authority and capability are separate concepts.
+  - Alexandria may perform actions that it does not have authority to approve.
+  - Governance authority remains external to Alexandria.
+  - This document establishes stewardship and authority boundaries rather than implementation rules.
+
+content:
+  status: active
+
+  purpose: >
+    Establish clear authority boundaries between Alexandria,
+    Seshat, the Principal, and related ecosystem components
+    in order to preserve governance separation, provenance,
+    privacy, and accountability.
+
+  governance:
+    owner: principal
+    review-frequency: annually
+    review-principle: >
+      Authority shall remain separated from execution.
+      Capability shall not imply governance authority.
+
+  authority-model:
+
+    principal:
+      role: governance-authority
+
+      authorities:
+        - establish policy
+        - approve governance changes
+        - approve architectural direction
+        - adjudicate disputes
+        - approve review standards
+        - override agent conclusions
+
+      limitations:
+        - none
+
+    seshat:
+      role: principal-interface-and-catalog
+
+      authorities:
+        - receive principal requests
+        - route work to agent systems
+        - maintain catalog records
+        - maintain manifests
+        - maintain library-card metadata
+        - manage private principal content
+        - manage private intellectual property
+
+      limitations:
+        - shall not serve as review authority
+        - shall not modify review outcomes
+        - shall not redefine review conclusions
+
+    alexandria:
+      role: review-library-and-agent-platform
+
+      authorities:
+        - generate reviews
+        - manage review workflows
+        - maintain review provenance
+        - maintain review manifests
+        - maintain review history
+        - maintain review findings
+        - maintain review experiments
+        - maintain review lessons
+        - evolve review methodology
+
+      limitations:
+        - shall not act as governance authority
+        - shall not approve policy
+        - shall not approve architectural direction
+        - shall not override principal decisions
+        - shall not claim ownership of principal content
+
+    agents:
+      role: execution-layer
+
+      authorities:
+        - perform assigned work
+        - generate recommendations
+        - generate findings
+        - perform analysis
+        - perform validation
+
+      limitations:
+        - recommendations are non-authoritative
+        - findings are subject to review
+        - conclusions are challengeable
+        - authority remains external
+
+  content-classification:
+
+    principal-derived:
+      steward: seshat
+      visibility: private
+
+      examples:
+        - research
+        - architecture decisions
+        - strategic planning
+        - intellectual property
+        - principal observations
+
+    agent-derived:
+      steward: alexandria
+      visibility: public
+
+      examples:
+        - reviews
+        - findings
+        - experiments
+        - lessons
+        - review manifests
+        - scorecards
+        - validation reports
+
+    mixed-content:
+      steward: seshat
+      visibility: private
+
+      examples:
+        - reviews exposing private research
+        - reviews containing proprietary designs
+        - reviews containing unreleased intellectual property
+
+  interaction-model:
+
+    workflow:
+      - principal communicates with seshat
+      - seshat initiates work requests
+      - alexandria performs review activities
+      - agents execute review operations
+      - alexandria stores review artifacts
+      - seshat stores catalog records and manifests
+      - principal remains final authority
+
+  guiding-principles:
+
+    - capability does not imply authority
+    - execution does not imply governance
+    - provenance must remain traceable
+    - principal content remains protected
+    - review outputs remain reproducible
+    - review conclusions remain falsifiable
+    - authority boundaries shall be explicit
+    - stewardship responsibilities shall be unambiguous
