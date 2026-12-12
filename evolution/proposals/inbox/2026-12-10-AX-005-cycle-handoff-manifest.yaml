@@ -1,5 +1,5 @@
 id: AX-CR-005
-udi: alexandria.agents.evolution.cycle-handoff.alexandria-audit-2026-12-10-005
+udi: alexandria.agents-evolution.change-request.cycle-handoff-alexandria-audit-2026-12-10-005
 kind: change-request
 version: 1.0.0
 tenant: null
@@ -24,7 +24,7 @@ relations:
       - alexandria.agents.principal-finding-register.alexandria-audit-2026-12-10
   dependencies:
     udi_ref_set:
-      - alexandria.agents.evolution.baseline-inventory.alexandria-audit-2026-12-10-001
+      - alexandria.agents-evolution.change-request.baseline-inventory-alexandria-audit-2026-12-10-001
 
 validation:
   agent-review:

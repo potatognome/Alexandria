@@ -1,4 +1,4 @@
-udi: alexandria.agents.evolution.plan.alexandria-audit-2026-12-10
+udi: alexandria.agents-evolution.plan.alexandria-audit-2026-12-10
 version: 1.0.0
 source:
   author: Alexandria Independent Audit

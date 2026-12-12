@@ -1,5 +1,5 @@
 id: AX-CR-001
-udi: alexandria.agents.evolution.baseline-inventory.alexandria-audit-2026-12-10-001
+udi: alexandria.agents-evolution.change-request.baseline-inventory-alexandria-audit-2026-12-10-001
 kind: change-request
 version: 1.0.0
 tenant: null
