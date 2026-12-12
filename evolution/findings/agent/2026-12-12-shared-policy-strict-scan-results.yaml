@@ -1,0 +1,104 @@
+id: AX-FIND-2026-12-12-STRICT-SCAN
+udi: alexandria.meta.finding.shared-policy-strict-scan-results-2026-12-12
+kind: finding
+version: 1.0.0
+tenant: alexandria
+
+source:
+  author: Alexandria CMF/UDI Assessment
+  created: "2026-12-12"
+  last-updated: "2026-12-12"
+  path: evolution/findings/agent/2026-12-12-shared-policy-strict-scan-results.yaml
+
+metadata:
+  name: Shared Policy Strict Scan Results
+  description: Consolidated strict-mode shared-policy scan results across in-scope repositories.
+  tags: [finding, strict-scan, cmf, udi, validators, cross-repository]
+
+relations:
+  priority: high
+  imports:
+    - alexandria.meta.finding.cross-repository-cmf-udi-remediation-backlog-2026-12-12
+    - alexandria.meta.change-request.shared-validator-profile-structure-2026-12-12
+  dependencies: []
+
+validation:
+  agent-review:
+    review-status: proposed
+    validation-status: pending
+    review-score: null
+    last-review-date: null
+    next-review-date: null
+    last-review-path: null
+    findings:
+      - PHASE6-STRICT-SCAN
+
+notes:
+  - Scans executed with strict mode and repository overlays from PrismataCore shared policy bundle.
+  - Prismata reference repository remained excluded per scope instruction.
+  - Scanner path-matching behavior was corrected to anchored full-path glob matching before this scan.
+
+content:
+  status:
+    state: completed
+  scan_configuration:
+    scanner: PrismataCore/validators/scan_udi_fields.py
+    policy_root: PrismataCore/validators/shared/policies
+    mode: strict
+    recursive: true
+    output: csv
+    table_mode: nonconformance
+    nonconformance_split: type
+  output_folder: evolution/findings/agent/scan-results-2026-12-12
+  repository_results:
+    - repository: Alexandria
+      exit_code: 0
+      records_scanned_in_scope: 91
+      critical_nonconformances: 0
+      minor_nonconformances: 0
+      result: pass
+      report_csv: evolution/findings/agent/scan-results-2026-12-12/alexandria-strict-nonconformance.csv
+    - repository: Seshat
+      exit_code: 0
+      records_scanned_in_scope: 13
+      critical_nonconformances: 0
+      minor_nonconformances: 0
+      result: pass
+      report_csv: evolution/findings/agent/scan-results-2026-12-12/seshat-strict-nonconformance.csv
+    - repository: PrismataCore
+      exit_code: 0
+      records_scanned_in_scope: 794
+      critical_nonconformances: 0
+      minor_nonconformances: 0
+      result: pass
+      report_csv: evolution/findings/agent/scan-results-2026-12-12/prismatacore-strict-nonconformance.csv
+    - repository: PrismataSDK
+      exit_code: 0
+      records_scanned_in_scope: 27
+      critical_nonconformances: 0
+      minor_nonconformances: 0
+      result: pass
+      report_csv: evolution/findings/agent/scan-results-2026-12-12/prismatasdk-strict-nonconformance.csv
+    - repository: PrismataCorp
+      exit_code: 0
+      records_scanned_in_scope: 0
+      critical_nonconformances: 0
+      minor_nonconformances: 0
+      result: pass
+      report_csv: evolution/findings/agent/scan-results-2026-12-12/prismatacorp-strict-nonconformance.csv
+    - repository: Sia
+      exit_code: 0
+      records_scanned_in_scope: 7
+      critical_nonconformances: 0
+      minor_nonconformances: 0
+      result: pass
+      report_csv: evolution/findings/agent/scan-results-2026-12-12/sia-strict-nonconformance.csv
+  remediations_applied:
+    - Normalized Alexandria strict-scope UDI values from five-segment form to four-segment form.
+    - Updated Alexandria dependency UDI references to match normalized values.
+    - Normalized PrismataSDK milestone UDIs to four-segment kebab-case slugs.
+    - Converted repeated PrismataSDK plan reference entries from udi to ref_udi where semantically referential.
+  recommended_next_actions:
+    - Keep strict shared-policy scan in CI and require exit code 0 for merge on governed branches.
+    - Add periodic drift checks for new UDI values introduced in evolution and docs plans.
+    - Preserve ref_udi usage for references to avoid false collision on repeated identity pointers.
