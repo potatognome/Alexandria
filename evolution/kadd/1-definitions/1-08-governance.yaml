@@ -34,7 +34,7 @@ relations:
   priority: critical
   conflict-resolution: principal-authority-prevails
   imports:
-    udi_ref_set: []
+    udi-ref-set: []
 
 validation:
   agent-review:
@@ -44,7 +44,7 @@ validation:
     findings:
       overall-rating: null
       scorecard: []
-      udi_ref_set: []
+      udi-ref-set: []
       file_paths: []
 
   principal-review:
@@ -54,7 +54,7 @@ validation:
     findings:
       overall-rating: approved
       scorecard: []
-      udi_ref_set: []
+      udi-ref-set: []
       file_paths: []
 
 notes:

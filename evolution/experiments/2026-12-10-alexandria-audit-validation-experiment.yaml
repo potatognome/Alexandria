@@ -18,7 +18,7 @@ relations:
   priority: high
   imports: []
   dependencies:
-    udi_ref_set:
+    udi-ref-set:
       - alexandria.agents-evolution.change-request.baseline-inventory-alexandria-audit-2026-12-10-001
       - alexandria.agents-evolution.change-request.provenance-udi-alexandria-audit-2026-12-10-002
 validation:

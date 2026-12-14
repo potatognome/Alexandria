@@ -185,8 +185,8 @@ content:
     phase_2_schema_alignment:
       objective: Remove structural drift in shared core schema copies.
       actions:
-        - converge relations representation to udi_ref_set object form where applicable
-        - converge validation.schema representation to udi_ref_set object form where applicable
+        - converge relations representation to udi-ref-set object form where applicable
+        - converge validation.schema representation to udi-ref-set object form where applicable
         - synchronize cmf.schema.yaml, schema.schema.yaml, and manifest.schema.yaml from PrismataCore authority
     phase_3_udi_normalization:
       objective: Enforce deterministic four-segment UDI generation.

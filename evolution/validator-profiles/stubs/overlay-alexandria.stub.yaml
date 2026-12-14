@@ -17,17 +17,17 @@ metadata:
 
 relations:
   depends_on:
-    udi_ref_set:
+    udi-ref-set:
       - alexandria.meta.validator-profile.shared-profile-contract-stub-2026-12-12
   provides:
-    udi_ref_set:
+    udi-ref-set:
       - alexandria.meta.validator-profile.overlay-alexandria-stub-2026-12-12
   conflicts_with:
-    udi_ref_set: []
+    udi-ref-set: []
 
 validation:
   schema:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.core.schema.schema
   status: pending
   errors: []

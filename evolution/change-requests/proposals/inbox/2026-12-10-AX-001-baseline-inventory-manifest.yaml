@@ -23,10 +23,10 @@ metadata:
 relations:
   priority: high
   imports:
-    udi_ref_set:
+    udi-ref-set:
       - alexandria.agents.principal-finding-register.alexandria-audit-2026-12-10
   dependencies: 
-    udi_ref_set: []
+    udi-ref-set: []
 
 validation:
   agent-review:

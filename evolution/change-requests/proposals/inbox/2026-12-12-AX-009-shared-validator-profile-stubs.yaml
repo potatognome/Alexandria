@@ -25,11 +25,11 @@ metadata:
 relations:
   priority: high
   imports:
-    udi_ref_set:
+    udi-ref-set:
       - alexandria.meta.change-request.shared-validator-profile-structure-2026-12-12
       - alexandria.meta.finding.cross-repository-cmf-udi-remediation-backlog-2026-12-12
   dependencies:
-    udi_ref_set: []
+    udi-ref-set: []
 
 validation:
   agent-review:

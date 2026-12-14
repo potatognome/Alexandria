@@ -43,7 +43,7 @@ relations:
   conflict-resolution: []
 
   imports:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.kad.definitions.documentation-discipline
       - prismata.kad.definitions.vision
       - prismata.kad.definitions.project-profile
@@ -66,7 +66,7 @@ validation:
     findings:
       overall-rating: null
       scorecard: []
-      udi_ref_set: []
+      udi-ref-set: []
       file_paths: []
   
   principal-review:
@@ -76,7 +76,7 @@ validation:
     findings:
       overall-rating: null
       scorecard: []
-      udi_ref_set: []
+      udi-ref-set: []
       file_paths: []
 
 notes:

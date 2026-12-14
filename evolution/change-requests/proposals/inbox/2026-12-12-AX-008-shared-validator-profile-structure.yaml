@@ -25,12 +25,12 @@ metadata:
 relations:
   priority: high
   imports:
-    udi_ref_set:
+    udi-ref-set:
       - alexandria.meta.finding.cross-repository-cmf-udi-remediation-backlog-2026-12-12
       - alexandria.meta.lesson.cross-repository-cmf-udi-assessment-2026-12-12
       - prismata.core.schema.cmf
   dependencies:
-    udi_ref_set: []
+    udi-ref-set: []
 
 validation:
   agent-review:
@@ -41,7 +41,7 @@ validation:
     next-review-date: null
     last-review-path: null
     findings:
-      udi_ref_set: []
+      udi-ref-set: []
     - VAL-001
     - CMF-ROOT-DRIFT
     - UDI-SHAPE-DRIFT

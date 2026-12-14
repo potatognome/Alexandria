@@ -40,7 +40,7 @@ relations:
   priority: high
   conflict-resolution: latest-authoritative-review-prevails
   imports:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.kad.reference.glossary
       - prismata.kad.reference.references
       - prismata.kad.reference.appendices
@@ -53,7 +53,7 @@ validation:
     findings:
       overall-rating: null
       scorecard: []
-      udi_ref_set: []
+      udi-ref-set: []
       file_paths: []
 
   principal-review:
@@ -63,7 +63,7 @@ validation:
     findings:
       overall-rating: medium
       scorecard: []
-      udi_ref_set: []
+      udi-ref-set: []
       file_paths: []
 
 notes:
