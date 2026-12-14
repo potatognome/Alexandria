@@ -1,3 +1,5 @@
+# Alexandria Independent Process Audit
+
 udi: alexandria.agents.principal-review.alexandria-audit-process-2026-12-10
 version: 1.0.0
 source:
@@ -5,8 +7,6 @@ source:
   created: 2026-12-10
   last-updated: 2026-12-10
   path: evolution/reviews/principal/2026-12-10-alexandria-audit-review-report.md
-
-# Alexandria Independent Process Audit
 
 ## Executive Scorecard
 
