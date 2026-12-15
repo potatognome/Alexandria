@@ -67,7 +67,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
   
   principal-review:
     review-status: null
@@ -77,7 +77,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
 
 notes:
   - Repository structure should be consistent and follow the defined scaffold to ensure clarity, discoverability, and maintainability.

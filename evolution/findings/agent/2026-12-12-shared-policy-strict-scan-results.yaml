@@ -97,8 +97,9 @@ content:
     - Normalized Alexandria strict-scope UDI values from five-segment form to four-segment form.
     - Updated Alexandria dependency UDI references to match normalized values.
     - Normalized PrismataSDK milestone UDIs to four-segment kebab-case slugs.
-    - Converted repeated PrismataSDK plan reference entries from udi to ref_udi where semantically referential.
+    - Converted repeated PrismataSDK plan reference entries from udi to udi-ref where semantically referential.
   recommended_next_actions:
     - Keep strict shared-policy scan in CI and require exit code 0 for merge on governed branches.
     - Add periodic drift checks for new UDI values introduced in evolution and docs plans.
-    - Preserve ref_udi usage for references to avoid false collision on repeated identity pointers.
+    - Preserve udi-ref usage for references to avoid false collision on repeated identity pointers.
+

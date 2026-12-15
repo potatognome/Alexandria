@@ -4,11 +4,11 @@ description: Performs single-layer and cross-layer KADD review, consistency chec
 ---
 
 udi: alexandria.meta.agents.alexandria-review-agent
-version: 1.2.0
+version: 1.2.1
 source:
   author: Principal
   created: 2026-11-30
-  last-updated: 2026-12-04
+  last-updated: 2026-12-14
   path: .github/agents/alexandria-review-agent.agent.md
 argument-hint: "alexandria review cycle"
 
@@ -97,14 +97,14 @@ If any control fails, set `Review Status = BLOCKED`, record the exact blocker an
    - Key Risks
    - Key Opportunities
 
-2. **Assessment Summary**
+3. **Assessment Summary**
    - Required table with the five common KADD dimensions: Completeness, Clarity, Consistency, Coherence, and Maturity
    - Score each common dimension from 0-100
    - Include one evidence-based rationale for each score
    - Include specialist dimensions: Vision Clarity, Architectural Coherence, and Relationship Completeness
    - Include a foundation composite score from 0-100
 
-3. **Layer 1: Definitions Analysis**
+4. **Layer 1: Definitions Analysis**
    - File by File composite scores (0-100)
    - File by File findings, risks, and opportunities
    - Vision clarity assessment
@@ -112,7 +112,7 @@ If any control fails, set `Review Status = BLOCKED`, record the exact blocker an
    - Narrative coherence findings
    - Definition completeness
 
-4. **Layer 2: Architecture Analysis**
+5. **Layer 2: Architecture Analysis**
    - File by File composite scores (0-100)
    - File by File findings, risks, and opportunities
    - System architecture assessment
@@ -120,7 +120,7 @@ If any control fails, set `Review Status = BLOCKED`, record the exact blocker an
    - Decision quality assessment
    - Subsystem organization analysis
 
-5. **Cross-Layer Coherence**
+6. **Cross-Layer Coherence**
    - File by File composite scores (0-100)
    - File by File findings, risks, and opportunities
    - Vision-to-systems alignment

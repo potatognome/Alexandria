@@ -1,4 +1,4 @@
-﻿id: project-profile
+id: project-profile
 udi: alexandria.kad.definitions.project-profile
 kind: kad-document
 version: 1.0.1
@@ -31,7 +31,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
   
   principal-review:
     review-status: null
@@ -41,7 +41,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
 
 notes: []
 
@@ -64,3 +64,4 @@ content:
   downstream_consumers:
     - seshat
     - sia
+

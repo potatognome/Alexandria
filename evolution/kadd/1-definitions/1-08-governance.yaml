@@ -45,7 +45,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
 
   principal-review:
     review-status: approved
@@ -55,7 +55,7 @@ validation:
       overall-rating: approved
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
 
 notes:
   - Authority and capability are separate concepts.
@@ -205,3 +205,4 @@ content:
     - review conclusions remain falsifiable
     - authority boundaries shall be explicit
     - stewardship responsibilities shall be unambiguous
+

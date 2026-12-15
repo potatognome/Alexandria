@@ -54,7 +54,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
 
   principal-review:
     review-status: draft
@@ -64,7 +64,7 @@ validation:
       overall-rating: medium
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
 
 notes:
   - The finding originated from review of an Alexandria-generated PrismataCore assessment delivered to Seshat.

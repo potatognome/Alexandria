@@ -1,4 +1,4 @@
-﻿id: principles
+id: principles
 udi: alexandria.kad.definitions.principles
 kind: kad-document
 version: 1.0.1
@@ -31,7 +31,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
   
   principal-review:
     review-status: null
@@ -41,7 +41,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
 
 notes: []
 
@@ -54,3 +54,4 @@ content:
     - Contradictory evidence must be preserved.
     - Lessons must retain lineage.
     - Alexandria evaluates but does not decide.
+
