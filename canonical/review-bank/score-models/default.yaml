@@ -1,0 +1,17 @@
+id: default
+udi: udi:alexandria:score-model:default
+kind: score-model
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria
+  path: canonical/review-bank/score-models/default.yaml
+metadata:
+  name: Default Mock Score Model
+relations: {}
+validation:
+  status: active
+notes: []
+content:
+  mode: average
+  blocked-score: 0

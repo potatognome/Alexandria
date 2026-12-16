@@ -1,0 +1,21 @@
+id: basic-validation
+udi: udi:alexandria:review-profile:basic-validation
+kind: review-profile
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria
+  path: canonical/review-bank/profiles/basic-validation.yaml
+metadata:
+  name: Basic Validation
+  description: Core artifact validation.
+status: active
+relations: {}
+validation:
+  status: active
+notes: []
+content:
+  review-definitions:
+    - udi-validation
+    - cmf-validation
+    - version-validation

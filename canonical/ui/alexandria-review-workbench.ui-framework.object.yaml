@@ -1,0 +1,48 @@
+id: alexandria-review-workbench
+udi: alexandria.workbench.ui.framework.four-pane
+kind: ui-framework
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria
+  repository: Alexandria
+  path: canonical/ui/alexandria-review-workbench.ui-framework.object.yaml
+metadata:
+  name: Alexandria Review Workbench
+  label: Alexandria Review Workbench Four-Pane Layout
+  description: Principal-facing governance workbench using PrismataCore pane and UI framework contracts.
+relations:
+  imports:
+    - prismata.core.schema.ui-framework
+    - prismata.core.schema.pane
+validation:
+  status: active
+  errors: []
+notes:
+  - Search and UDI lookup occupy the top band.
+  - The status/scorecard is a framework footer region rather than a primary pane.
+  - Configuration, artifact view, and Review Bank occupy the lower three primary regions.
+  - This framework intentionally contains four primary pane objects.
+content:
+  layout: four_pane
+  panes:
+    - alexandria.workbench.ui.pane.search
+    - alexandria.workbench.ui.pane.configuration
+    - alexandria.workbench.ui.pane.artifact-view
+    - alexandria.workbench.ui.pane.review-bank
+  pane_slots:
+    search: alexandria.workbench.ui.pane.search
+    configuration: alexandria.workbench.ui.pane.configuration
+    artifact_view: alexandria.workbench.ui.pane.artifact-view
+    review_bank: alexandria.workbench.ui.pane.review-bank
+  footer_region:
+    id: alexandria.workbench.ui.status.scorecard
+    udi: alexandria.workbench.ui.status.scorecard
+    content_role: status-scorecard
+  menu_routes:
+    search: slot:search
+    configuration: slot:configuration
+    artifact: slot:artifact_view
+    review-bank: slot:review_bank
+  colour_scheme: default
+  border_pattern: single-line

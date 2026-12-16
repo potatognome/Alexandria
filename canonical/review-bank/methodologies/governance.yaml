@@ -1,0 +1,16 @@
+id: governance
+udi: udi:alexandria:review-methodology:governance
+kind: review-methodology
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria
+  path: canonical/review-bank/methodologies/governance.yaml
+metadata:
+  name: Governance Methodology
+relations: {}
+validation:
+  status: active
+notes: []
+content:
+  evidence-required: true

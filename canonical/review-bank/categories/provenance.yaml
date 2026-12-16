@@ -1,0 +1,17 @@
+id: provenance
+udi: udi:alexandria:review-category:provenance
+kind: review-category
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria
+  path: canonical/review-bank/categories/provenance.yaml
+metadata:
+  name: Provenance
+  description: Origin, lineage, source, and change history.
+relations: {}
+validation:
+  status: active
+notes: []
+content:
+  category: provenance

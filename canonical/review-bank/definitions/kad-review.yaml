@@ -1,0 +1,24 @@
+id: kad-review
+udi: udi:alexandria:review-definition:kad-review
+kind: review-definition
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria
+  path: canonical/review-bank/definitions/kad-review.yaml
+metadata:
+  title: KAD Review
+status: active
+category: governance
+governance:
+  methodology: udi:alexandria:review-methodology:governance
+  score-model: udi:alexandria:score-model:default
+execution:
+  handler: kad-review
+  inputs: [artifact, manifest]
+  outputs: [findings, recommendations, change-requests, score]
+relations: {}
+validation:
+  status: active
+notes: []
+content: {}

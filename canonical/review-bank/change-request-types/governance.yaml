@@ -1,0 +1,16 @@
+id: governance
+udi: udi:alexandria:change-request-type:governance
+kind: change-request-type
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria
+  path: canonical/review-bank/change-request-types/governance.yaml
+metadata:
+  name: Governance
+  description: Adjust authority, provenance, lifecycle, or stewardship.
+relations: {}
+validation:
+  status: active
+notes: []
+content: {}
