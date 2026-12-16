@@ -1,0 +1,312 @@
+id: 4-04-review-workbench-interface-configuration
+
+udi: udi:alexandria:kad:l4:4-04-review-workbench-interface-configuration
+
+kind: implementation
+
+version: 0.1.0
+
+tenant: alexandria
+
+source:
+  repository: alexandria
+  layer: 4
+  category: implementation
+
+metadata:
+  title: Review Workbench Interface Configuration
+
+  status: draft
+
+  owner: alexandria
+
+  review-domain: governance
+
+  tags:
+    - review-bank
+    - governance-workbench
+    - interface
+    - review-cycle
+    - provenance
+    - change-requests
+
+  summary: >
+    Defines the initial interface configuration for the
+    Alexandria Review Workbench and Review Bank.
+
+relations:
+
+  implements:
+    - udi:alexandria:concept:review-bank
+    - udi:alexandria:concept:review-workbench
+
+  references:
+    - udi:alexandria:review-category:compliance
+    - udi:alexandria:review-category:structural
+    - udi:alexandria:review-category:uniqueness
+    - udi:alexandria:review-category:content
+    - udi:alexandria:review-category:provenance
+    - udi:alexandria:review-category:governance
+    - udi:alexandria:review-category:repository
+    - udi:alexandria:review-category:archival
+
+validation:
+
+  status: draft
+
+  requirements:
+
+    - dynamic-review-discovery
+    - repository-selection
+    - review-profile-support
+    - udi-search
+    - change-request-workflow
+    - scorecard-generation
+
+notes:
+
+  rationale: >
+    Review definitions are externalized into the Alexandria
+    Review Bank. The workbench renders from governed review
+    definitions rather than hardcoded review types.
+
+  future-considerations:
+
+    - pane-persistence
+    - hello-udi-integration
+    - provenance-graph-visualization
+    - review-profile-management
+    - cross-repository-governance
+    - public-private-reference-auditing
+
+content:
+
+  objective: >
+    Define the initial interface configuration for a principal-facing
+    review and governance workbench within Alexandria.
+
+  interface:
+
+    layout:
+
+      type: multi-pane
+
+      panes:
+
+        - name: configuration
+          width: 20%
+
+        - name: artifact-view
+          width: 50%
+
+        - name: review-bank
+          width: 30%
+
+        - name: status-bar
+          height: 15%
+
+  configuration-pane:
+
+    purpose: >
+      Configure repositories, review profiles,
+      review selections, output locations,
+      and review execution.
+
+    sections:
+
+      - repository-selection
+
+      - review-profile-selection
+
+      - review-category-selection
+
+      - review-definition-selection
+
+      - output-location
+
+      - execution-controls
+
+    repository-selection:
+
+      dynamic-discovery: true
+
+    execution-controls:
+
+      - run-validation
+
+      - run-review-cycle
+
+      - generate-scorecard
+
+  artifact-view-pane:
+
+    purpose: >
+      Display the selected artifact and its associated
+      governance information.
+
+    tabs:
+
+      - artifact
+
+      - diff
+
+      - provenance
+
+      - archive
+
+    fields:
+
+      - udi
+
+      - title
+
+      - repository
+
+      - status
+
+      - version
+
+      - owner
+
+      - relations
+
+      - content
+
+  review-bank-pane:
+
+    purpose: >
+      Present review history,
+      findings,
+      recommendations,
+      and change requests.
+
+    sections:
+
+      - reviews
+
+      - findings
+
+      - recommendations
+
+      - change-requests
+
+    actions:
+
+      - view-diff
+
+      - accept
+
+      - reject
+
+      - defer
+
+  status-pane:
+
+    purpose: >
+      Display execution status and review scorecard metrics.
+
+    fields:
+
+      - current-repository
+
+      - artifacts-reviewed
+
+      - review-count
+
+      - change-request-count
+
+      - validation-status
+
+      - current-score
+
+      - previous-score
+
+      - score-delta
+
+      - execution-progress
+
+  review-bank:
+
+    description: >
+      Alexandria-owned catalogue of review definitions,
+      review profiles, review methodologies,
+      review categories, score models,
+      and change request types.
+
+    categories:
+
+      - compliance
+      - structural
+      - uniqueness
+      - content
+      - provenance
+      - governance
+      - repository
+      - archival
+
+    capabilities:
+
+      dynamic-discovery: true
+
+      profile-support: true
+
+      definition-support: true
+
+      category-support: true
+
+  search:
+
+    primary:
+
+      - udi
+
+    secondary:
+
+      - title
+
+      - review-id
+
+      - change-request-id
+
+  review-cycle:
+
+    - select-repository
+
+    - select-review-profile
+
+    - select-review-definitions
+
+    - execute-validations
+
+    - execute-reviews
+
+    - generate-findings
+
+    - generate-change-requests
+
+    - review-diffs
+
+    - accept-or-reject
+
+    - update-provenance
+
+    - archive-prior-version
+
+    - generate-scorecard
+
+  extensibility:
+
+    review-definitions:
+      source: review-bank
+
+    review-categories:
+      source: review-bank
+
+    review-profiles:
+      source: review-bank
+
+    repositories:
+      discovery: dynamic
+
+    handlers:
+      discovery: plugin-based
