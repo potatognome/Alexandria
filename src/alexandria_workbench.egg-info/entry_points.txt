@@ -1,2 +1,0 @@
-[console_scripts]
-alexandria-workbench = alexandria_workbench.app:main

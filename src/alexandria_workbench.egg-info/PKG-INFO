@@ -1,8 +1,0 @@
-Metadata-Version: 2.4
-Name: alexandria-workbench
-Version: 0.1.0
-Summary: Local-first governance and review workbench
-Requires-Python: >=3.12
-License-File: LICENSE
-Requires-Dist: PyYAML>=6.0
-Dynamic: license-file
