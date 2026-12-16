@@ -1,0 +1,16 @@
+id: compliance
+udi: udi:alexandria:review-methodology:compliance
+kind: review-methodology
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria
+  path: canonical/review-bank/methodologies/compliance.yaml
+metadata:
+  name: Compliance Methodology
+relations: {}
+validation:
+  status: active
+notes: []
+content:
+  evidence-required: true

@@ -1,0 +1,24 @@
+id: schema-validation
+udi: udi:alexandria:review-definition:schema-validation
+kind: review-definition
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria
+  path: canonical/review-bank/definitions/schema-validation.yaml
+metadata:
+  title: Schema Validation
+status: active
+category: structural
+governance:
+  methodology: udi:alexandria:review-methodology:compliance
+  score-model: udi:alexandria:score-model:default
+execution:
+  handler: schema-validation
+  inputs: [artifact, schema]
+  outputs: [findings, recommendations, change-requests, score]
+relations: {}
+validation:
+  status: active
+notes: []
+content: {}

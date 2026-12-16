@@ -1,0 +1,17 @@
+id: uniqueness
+udi: udi:alexandria:review-category:uniqueness
+kind: review-category
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria
+  path: canonical/review-bank/categories/uniqueness.yaml
+metadata:
+  name: Uniqueness
+  description: Identifier and identity uniqueness.
+relations: {}
+validation:
+  status: active
+notes: []
+content:
+  category: uniqueness

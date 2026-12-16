@@ -1,0 +1,24 @@
+id: version-validation
+udi: udi:alexandria:review-definition:version-validation
+kind: review-definition
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria
+  path: canonical/review-bank/definitions/version-validation.yaml
+metadata:
+  title: Version Validation
+status: active
+category: compliance
+governance:
+  methodology: udi:alexandria:review-methodology:governance
+  score-model: udi:alexandria:score-model:default
+execution:
+  handler: version-validation
+  inputs: [artifact, review-history]
+  outputs: [findings, recommendations, change-requests, score]
+relations: {}
+validation:
+  status: active
+notes: []
+content: {}

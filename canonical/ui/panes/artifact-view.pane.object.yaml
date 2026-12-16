@@ -1,0 +1,32 @@
+id: alexandria-workbench-artifact-view
+udi: alexandria.workbench.ui.pane.artifact-view
+kind: pane
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria
+  path: canonical/ui/panes/artifact-view.pane.object.yaml
+metadata:
+  name: Artifact View
+  label: Artifact View
+relations: {}
+validation:
+  status: active
+notes: []
+content:
+  title: Artifact View
+  position:
+    mode: split
+    orientation: horizontal
+    index: 1
+    ratio: 0.50
+  size:
+    width: 50
+    height: 70
+  visible: true
+  enabled: true
+  colour_scheme: default
+  colour_roles: [primary-surface]
+  border_role: border
+  border_pattern: single-line
+  content_role: artifact-view

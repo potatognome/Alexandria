@@ -1,0 +1,16 @@
+id: provenance
+udi: udi:alexandria:review-methodology:provenance
+kind: review-methodology
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria
+  path: canonical/review-bank/methodologies/provenance.yaml
+metadata:
+  name: Provenance Methodology
+relations: {}
+validation:
+  status: active
+notes: []
+content:
+  evidence-required: true

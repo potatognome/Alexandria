@@ -1,0 +1,32 @@
+id: alexandria-workbench-review-bank
+udi: alexandria.workbench.ui.pane.review-bank
+kind: pane
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria
+  path: canonical/ui/panes/review-bank.pane.object.yaml
+metadata:
+  name: Review Bank
+  label: Review Bank
+relations: {}
+validation:
+  status: active
+notes: []
+content:
+  title: Review Bank
+  position:
+    mode: split
+    orientation: horizontal
+    index: 2
+    ratio: 0.30
+  size:
+    width: 30
+    height: 70
+  visible: true
+  enabled: true
+  colour_scheme: default
+  colour_roles: [accent-surface]
+  border_role: accent-surface
+  border_pattern: single-line
+  content_role: review-bank

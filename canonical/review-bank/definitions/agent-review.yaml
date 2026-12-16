@@ -1,0 +1,24 @@
+id: agent-review
+udi: udi:alexandria:review-definition:agent-review
+kind: review-definition
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria
+  path: canonical/review-bank/definitions/agent-review.yaml
+metadata:
+  title: Agent Review
+status: active
+category: governance
+governance:
+  methodology: udi:alexandria:review-methodology:governance
+  score-model: udi:alexandria:score-model:default
+execution:
+  handler: agent-review
+  inputs: [artifact, review-history]
+  outputs: [findings, recommendations, change-requests, score]
+relations: {}
+validation:
+  status: active
+notes: []
+content: {}

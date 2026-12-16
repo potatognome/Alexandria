@@ -1,0 +1,16 @@
+id: corrective
+udi: udi:alexandria:change-request-type:corrective
+kind: change-request-type
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria
+  path: canonical/review-bank/change-request-types/corrective.yaml
+metadata:
+  name: Corrective
+  description: Correct a detected defect or nonconformance.
+relations: {}
+validation:
+  status: active
+notes: []
+content: {}

@@ -1,0 +1,21 @@
+id: alexandria-review
+udi: udi:alexandria:review-profile:alexandria-review
+kind: review-profile
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria
+  path: canonical/review-bank/profiles/alexandria-review.yaml
+metadata:
+  name: Alexandria Review
+  description: KAD, agent, and provenance review.
+status: active
+relations: {}
+validation:
+  status: active
+notes: []
+content:
+  review-definitions:
+    - kad-review
+    - agent-review
+    - provenance-review

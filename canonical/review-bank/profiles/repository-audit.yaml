@@ -1,0 +1,20 @@
+id: repository-audit
+udi: udi:alexandria:review-profile:repository-audit
+kind: review-profile
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria
+  path: canonical/review-bank/profiles/repository-audit.yaml
+metadata:
+  name: Repository Audit
+  description: Repository, provenance, and reference review.
+status: active
+relations: {}
+validation:
+  status: active
+notes: []
+content:
+  review-definitions:
+    - provenance-review
+    - cmf-validation
