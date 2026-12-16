@@ -1,0 +1,374 @@
+id: 5-01-review-definition-model
+
+udi: udi:alexandria:kad:l5:5-01-review-definition-model
+
+kind: review
+
+version: 0.1.0
+
+tenant: alexandria
+
+source:
+  repository: alexandria
+  layer: 5
+  category: review
+
+metadata:
+  title: Review Definition Model
+
+  status: draft
+
+  owner: alexandria
+
+  review-domain: review-bank
+
+  tags:
+    - review-definition
+    - review-bank
+    - governance
+    - provenance
+    - lifecycle
+
+  summary: >
+    Defines the canonical structure and governance model
+    for review definitions maintained within the Alexandria
+    Review Bank.
+
+relations:
+
+  implements:
+    - udi:alexandria:kad:l4:4-05-review-bank-architecture
+
+  references:
+    - udi:alexandria:kad:l4:4-04-review-workbench-interface-configuration
+
+  enables:
+
+    - udi:alexandria:capability:dynamic-review-discovery
+
+    - udi:alexandria:capability:review-profiles
+
+    - udi:alexandria:capability:review-execution
+
+validation:
+
+  status: draft
+
+  requirements:
+
+    - category-assignment
+
+    - review-methodology
+
+    - version-control
+
+    - provenance-support
+
+    - lifecycle-support
+
+    - ui-discoverability
+
+notes:
+
+  rationale: >
+    Reviews are knowledge assets and governance assets.
+    Review definitions must therefore participate in
+    governance, provenance, lifecycle management,
+    version control, and review processes.
+
+  design-principles:
+
+    - reviews-are-artifacts
+
+    - reviews-are-versioned
+
+    - reviews-are-reviewable
+
+    - reviews-are-discoverable
+
+    - reviews-are-reusable
+
+    - reviews-are-auditable
+
+  future-considerations:
+
+    - review-composition
+
+    - review-inheritance
+
+    - review-effectiveness-metrics
+
+    - review-retirement
+
+    - review-deprecation
+
+content:
+
+  objective: >
+    Establish a canonical artifact model for review
+    definitions managed by the Alexandria Review Bank.
+
+  review-definition:
+
+    description: >
+      A review definition describes a governed review
+      capability available to repositories, workbenches,
+      agents, and governance processes.
+
+    responsibilities:
+
+      - define-review-purpose
+
+      - define-review-scope
+
+      - define-required-inputs
+
+      - define-generated-outputs
+
+      - define-methodology
+
+      - define-score-model
+
+  required-properties:
+
+    identity:
+
+      - udi
+
+      - id
+
+      - version
+
+    classification:
+
+      - category
+
+      - status
+
+      - owner
+
+    governance:
+
+      - methodology
+
+      - score-model
+
+      - lifecycle-state
+
+    execution:
+
+      - handler
+
+      - inputs
+
+      - outputs
+
+  categories:
+
+    initial:
+
+      - compliance
+
+      - structural
+
+      - uniqueness
+
+      - content
+
+      - provenance
+
+      - governance
+
+      - repository
+
+      - archival
+
+  lifecycle:
+
+    states:
+
+      - proposed
+
+      - draft
+
+      - active
+
+      - suspended
+
+      - deprecated
+
+      - archived
+
+  execution-model:
+
+    description: >
+      Workbenches discover review definitions dynamically
+      from the Review Bank.
+
+    workflow:
+
+      - discover-definition
+
+      - load-configuration
+
+      - display-in-ui
+
+      - select-review
+
+      - execute-handler
+
+      - collect-results
+
+      - generate-findings
+
+      - generate-change-requests
+
+  inputs:
+
+    examples:
+
+      - artifact
+
+      - repository
+
+      - schema
+
+      - manifest
+
+      - review-history
+
+      - change-request-history
+
+      - scorecard-history
+
+  outputs:
+
+    review-results:
+
+      - findings
+
+      - recommendations
+
+      - change-requests
+
+      - scores
+
+      - metrics
+
+  review-definition-template:
+
+    example:
+
+      id: provenance-review
+
+      kind: review-definition
+
+      version: 1.0.0
+
+      category: provenance
+
+      status: active
+
+      methodology:
+        udi: methodology-reference
+
+      score-model:
+        udi: score-model-reference
+
+      handler:
+        provenance_review.py
+
+      inputs:
+
+        - artifact
+
+        - review-history
+
+      outputs:
+
+        - findings
+
+        - recommendations
+
+        - change-requests
+
+  provenance:
+
+    requirements:
+
+      - review-definition-origin
+
+      - change-history
+
+      - review-history
+
+      - supersession-history
+
+      - lifecycle-history
+
+  review-bank-integration:
+
+    storage-location:
+
+      canonical/review-bank/definitions
+
+    discovery:
+
+      dynamic: true
+
+      repository-scoped: true
+
+  profiles:
+
+    description: >
+      Review profiles group multiple review definitions
+      into reusable review configurations.
+
+    examples:
+
+      - basic-validation
+
+      - alexandria-review
+
+      - provenance-audit
+
+      - repository-audit
+
+  scorecards:
+
+    description: >
+      Review definitions may contribute findings,
+      recommendations, scores, and metrics to repository
+      scorecards.
+
+  long-term-vision:
+
+    objective: >
+      Enable Alexandria to maintain a governed,
+      versioned, discoverable catalogue of review
+      capabilities that can be reused throughout
+      the Prismata ecosystem.
+
+    consumers:
+
+      - alexandria-workbench
+
+      - sia
+
+      - prismatacore
+
+      - seshat
+
+      - pharos
+
+    future-capabilities:
+
+      - composite-reviews
+
+      - review-chains
+
+      - review-dependencies
+
+      - ecosystem-audits
+
+      - federated-review-banks
