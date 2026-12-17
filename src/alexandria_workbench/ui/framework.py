@@ -30,6 +30,7 @@ class WorkbenchUIFramework:
     title: str
     layout: str
     panes: tuple[WorkbenchPane, ...]
+    menus: tuple[str, ...]
     pane_slots: dict[str, str]
     menu_routes: dict[str, str]
     footer_region: dict[str, str]
@@ -95,6 +96,7 @@ class PrismataUIFrameworkLoader:
             title=str(metadata.get("label") or metadata.get("name") or payload["id"]),
             layout=str(content.get("layout", "four_pane")),
             panes=panes,
+            menus=tuple(str(item) for item in content.get("menus", [])),
             pane_slots={
                 str(slot): str(target)
                 for slot, target in self._mapping(content.get("pane_slots")).items()

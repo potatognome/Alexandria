@@ -5,7 +5,8 @@ import textwrap
 
 from ..models.artifacts import Artifact
 from ..models.reviews import ChangeRequest, ReviewResult, Scorecard
-from .framework import WorkbenchPane, WorkbenchUIFramework
+from .framework import WorkbenchUIFramework
+from .menus import Menu
 
 
 def _box(title: str, content: list[str], width: int, height: int) -> list[str]:
@@ -50,6 +51,8 @@ class WorkbenchTerminalRuntime:
         definitions: tuple[str, ...] = (),
         scorecard: Scorecard | None = None,
         search_query: str = "",
+        menu: Menu | None = None,
+        menu_messages: tuple[str, ...] = (),
     ) -> str:
         terminal = shutil.get_terminal_size((120, 40))
         total_width = max(60, terminal.columns)
@@ -84,6 +87,21 @@ class WorkbenchTerminalRuntime:
             "Definitions:",
             *(f"- {item}" for item in definitions),
         ]
+        if menu is not None:
+            config_content.extend(
+                [
+                    "Menu:",
+                    *(f"{item.id}) {item.label}" for item in menu.items if item.enabled),
+                    "q) Quit",
+                ]
+            )
+        if menu_messages:
+            config_content.extend(
+                [
+                    "Last action:",
+                    *menu_messages,
+                ]
+            )
 
         artifact_content = []
         if artifact is None:

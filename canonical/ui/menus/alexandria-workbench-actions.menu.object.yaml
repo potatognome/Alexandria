@@ -1,0 +1,26 @@
+id: alexandria-workbench-actions
+udi: alexandria.workbench.ui.menu.actions
+kind: menu
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria
+  repository: Alexandria
+  path: canonical/ui/menus/alexandria-workbench-actions.menu.object.yaml
+metadata:
+  name: Alexandria Workbench Actions
+  label: Workbench Actions
+  description: Menu capabilities for review and proposal action workflows.
+relations: {}
+validation:
+  status: active
+  errors: []
+notes: []
+content:
+  items:
+    - id: "1"
+      label: Action all Approved Proposals
+      action: execute_capability
+      capability: action-all-approved-proposals
+      target_pane: alexandria.workbench.ui.pane.review-bank
+      enabled: true
