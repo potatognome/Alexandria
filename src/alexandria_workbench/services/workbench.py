@@ -93,12 +93,56 @@ class Workbench:
             ),
         )
 
+    def execute_profile_for_artifacts(
+        self,
+        repository_id: str,
+        profile_id: str,
+        artifacts: tuple[Artifact, ...],
+    ) -> Scorecard:
+        profile = next(
+            (item for item in self.review_bank.load_profiles() if item.id == profile_id),
+            None,
+        )
+        if profile is None:
+            raise KeyError(f"Unknown review profile: {profile_id}")
+        return self.execute_definitions_for_artifacts(
+            repository_id,
+            tuple(profile.definition_ids),
+            artifacts,
+        )
+
     def execute_definitions(self, repository_id: str, definition_ids: tuple[str, ...]) -> Scorecard:
         repository = self.get_repository(repository_id)
         if repository is None:
             raise KeyError(f"Unknown repository: {repository_id}")
 
         artifacts = self.load_artifacts(repository_id)
+        if not artifacts:
+            artifacts = [
+                Artifact(
+                    udi=f"udi:local:{repository_id}:repository",
+                    title=repository.name,
+                    status="selected",
+                    version="1.0.0",
+                    repository=repository.name,
+                )
+            ]
+        return self.execute_definitions_for_artifacts(
+            repository_id,
+            definition_ids,
+            tuple(artifacts),
+        )
+
+    def execute_definitions_for_artifacts(
+        self,
+        repository_id: str,
+        definition_ids: tuple[str, ...],
+        artifacts: tuple[Artifact, ...],
+    ) -> Scorecard:
+        repository = self.get_repository(repository_id)
+        if repository is None:
+            raise KeyError(f"Unknown repository: {repository_id}")
+
         definitions = {
             item.id: item
             for item in self.review_bank.load_definitions()
@@ -108,16 +152,7 @@ class Workbench:
             definition = definitions.get(definition_id)
             if definition is None:
                 continue
-            target_artifacts = artifacts or [
-                Artifact(
-                    udi=f"udi:local:{repository_id}:repository",
-                    title=repository.name,
-                    status="selected",
-                    version="1.0.0",
-                    repository=repository.name,
-                )
-            ]
-            for artifact in target_artifacts:
+            for artifact in artifacts:
                 result = self.handlers.execute(definition, artifact)
                 results.append(result)
                 for change_request in result.change_requests:

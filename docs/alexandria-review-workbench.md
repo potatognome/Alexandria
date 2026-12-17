@@ -90,6 +90,20 @@ PRISMATA_SDK_ROOT=/path/to/PrismataSDK .venv/bin/alexandria-workbench --ui
 Without PrismataSDK, the CLI renders a framework-neutral terminal preview from the same
 CMF/UDI pane definitions.
 
+Hello-UDI-style menu capability flow:
+
+```bash
+.venv/bin/alexandria-workbench --menu --target-repository PrismataCore
+```
+
+In the menu, select:
+
+- `1) Action all Approved Proposals`
+
+This executes the Alexandria review profile against artifacts in:
+
+- `evolution/change-requests/proposals/approved`
+
 ## Authority boundary
 
 The workbench generates findings and recommendations. Accept, Reject, and Defer transitions are explicit local state changes and do not grant the application governance authority. Principal decisions remain external to Alexandria.

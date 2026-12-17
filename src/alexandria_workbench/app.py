@@ -7,7 +7,9 @@ import argparse
 from .config.settings import WorkbenchSettings
 from .repositories.review_bank import ReviewBankLoader
 from .services.workbench import Workbench
+from .ui.capabilities import CapabilityRegistry
 from .ui.framework import PrismataUIFrameworkLoader
+from .ui.menus import MenuLoader
 from .ui.runtime import WorkbenchTerminalRuntime
 
 
@@ -17,6 +19,16 @@ def main() -> int:
     parser.add_argument("--udi", help="Search a repository for an artifact UDI")
     parser.add_argument("--profile", help="Execute a Review Profile by ID")
     parser.add_argument("--ui", action="store_true", help="Render the framework-neutral four-pane terminal preview")
+    parser.add_argument(
+        "--menu",
+        action="store_true",
+        help="Run interactive four-pane menu with capability resolution",
+    )
+    parser.add_argument(
+        "--target-repository",
+        default="PrismataCore",
+        help="Repository name or id for menu capability execution (default: PrismataCore)",
+    )
     args = parser.parse_args()
 
     settings = WorkbenchSettings.from_environment()
@@ -73,6 +85,65 @@ def main() -> int:
             )
         )
         return 0
+
+    if args.menu:
+        framework = PrismataUIFrameworkLoader(
+            settings.workspace_root / "canonical/ui"
+        ).load()
+        runtime = WorkbenchTerminalRuntime(framework)
+        menu_loader = MenuLoader(settings.workspace_root / "canonical/ui")
+        capability_registry = CapabilityRegistry()
+
+        repository = next(
+            (
+                item for item in workbench.repositories
+                if args.target_repository.casefold() in {item.id.casefold(), item.name.casefold()}
+            ),
+            None,
+        )
+        if repository is None:
+            print(f"Repository not found: {args.target_repository}")
+            print("Discovered repositories:")
+            for item in workbench.repositories:
+                print(f"  {item.id}: {item.name}")
+            return 1
+
+        menu_udi = framework.menus[0] if framework.menus else ""
+        menu = menu_loader.load_by_udi(menu_udi) if menu_udi else None
+        if menu is None:
+            print("No menu definition available for this framework.")
+            return 1
+
+        last_messages: tuple[str, ...] = ()
+        while True:
+            scorecard = workbench.get_scorecard(repository.id)
+            print(
+                runtime.render(
+                    repository=repository.name,
+                    reviews=scorecard.results if scorecard else (),
+                    change_requests=workbench.change_requests,
+                    categories=tuple(item.name for item in workbench.review_bank.load_categories()),
+                    profiles=tuple(item.title for item in workbench.review_bank.load_profiles()),
+                    definitions=tuple(item.title for item in workbench.review_bank.load_definitions()),
+                    scorecard=scorecard,
+                    menu=menu,
+                    menu_messages=last_messages,
+                )
+            )
+            choice = input("Selection: ").strip()
+            if choice.casefold() in {"q", "quit", "exit", "0"}:
+                print("Goodbye.")
+                return 0
+            menu_item = next((item for item in menu.items if item.id == choice and item.enabled), None)
+            if menu_item is None:
+                last_messages = ("Unknown selection.",)
+                continue
+            if menu_item.action != "execute_capability" or not menu_item.capability:
+                last_messages = (f"Menu item {menu_item.id} is not executable.",)
+                continue
+            result = capability_registry.execute(menu_item.capability, workbench, repository)
+            details = result.details[:6] if result.details else ()
+            last_messages = (result.summary, *details)
 
     parser.print_help()
     return 0

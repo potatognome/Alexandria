@@ -30,6 +30,8 @@ content:
     - alexandria.workbench.ui.pane.configuration
     - alexandria.workbench.ui.pane.artifact-view
     - alexandria.workbench.ui.pane.review-bank
+  menus:
+    - alexandria.workbench.ui.menu.actions
   pane_slots:
     search: alexandria.workbench.ui.pane.search
     configuration: alexandria.workbench.ui.pane.configuration
