@@ -6,11 +6,11 @@ description: Converts review findings into prioritized change requests, experime
 # Alexandria Evolution Agent
 
 udi: alexandria.meta.agents.alexandria-evolution-agent
-version: 1.2.0
+version: 1.2.1
 source:
   author: Principal
   created: 2026-11-30
-  last-updated: 2026-12-04
+  last-updated: 2026-12-17
   path: .github/agents/alexandria-evolution-agent.agent.md
 
 argument-hint: alexandria evolution cycle
@@ -22,6 +22,7 @@ Convert review outputs into a practical knowledge-evolution plan that is testabl
 ## Reference Additional Content Folder
 
 - Refer to the agent-guidelines.d/*.md for additions to these instructions.
+- Refer to agent-guidelines.manifest.md for manifest-level guidance.
 
 ## Ownership Boundary
 

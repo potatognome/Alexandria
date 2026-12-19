@@ -1,0 +1,192 @@
+id: review-manifest-template
+udi: alexandria.meta.templates.review-manifest
+kind: alexandria-review-manifest
+version: 1.1.1
+tenant: <$TARGET_REPOSITORY_NAME>
+
+source:
+  author: Alexandria Review Agents
+  created: 2026-12-17
+  last-updated: 2026-12-18
+  path: /evolution/templates/cmf-wraps/alexandria-review-manifest-template.yaml
+
+metadata:
+  name: Alexandria Review Manifest Template
+  status: active
+  description: >        
+    Template for Alexandria Review Manifest documents.
+  tags:
+    - ADR
+    - CR-AX-001-2026-12-10
+    - template
+    - review-manifest
+
+relations:
+  priority: 
+
+  references: 
+    udi-ref-set:
+      # List items by UDI reference.  e.g. prismata.kad.reference.glossary
+      - alexandria.agents-evolution.change-request.baseline-inventory-alexandria-audit-2026-12-10-001
+      - alexandria.agents-evolution.change-request.template-selection-alexandria-audit-2026-12-10-006
+      - alexandria.agents-evolution.plan.alexandria-audit-2026-12-10
+      - alexandria.meta.adr.review-manifest-template
+
+  imports: 
+    udi-ref-set: []
+      # List items by UDI reference.  e.g. prismata.kad.reference.glossary
+
+  dependencies: 
+    udi-ref-set: []
+      # List items by UDI reference.  e.g. prismata.kad.reference.glossary
+  
+validation:
+  agent-review:
+    review-status: null
+    validation-status: null
+    review-score: null
+    last-review-date: null
+    next-review-date: null
+    last-review-path: null
+    findings: []
+
+  principal-review:
+    review-status: completed
+    validation-status: passed
+    review-score: null
+    last-review-date: 2026-12-17
+    next-review-date: 2027-03-17
+    last-review-path: null
+    findings: 
+      - 2026-12-17 - Built full first draft.  Passed principal review.
+
+notes: 
+  - Alexandria Review Manifests document all aspects of the review process for transparency & provenance.
+  - Artifact references are always tracked by their UDI (Unique Document Identifier) references.
+  - When specifying UDI values that may include multiple entries (for imports, dependencies, and other
+    relationships), they must be referenced with the subfield `udi-ref-set`, which ensures consistent traceability
+  - When specifying UDI values that are always singular, use `udi-ref`.
+  - 2026-12-18 - Updated relations section to include references by UDI; separated imports, dependencies, and references.
+
+content:
+  template-content:
+    id: review-manifest-<$RUNTIME_UNIQUE_IDENTIFIER>
+    udi: <$TARGET_REPOSITORY_NAME>.meta.review-manifest.<$RUNTIME_UNIQUE_IDENTIFIER>
+    kind: alexandria-review-manifest
+    version: 1.0.0
+    tenant: <$TARGET_REPOSITORY_NAME>
+
+    source:
+      author: Alexandria Review Agents
+      created: <creation-datestamp (YYYY-MM-DD) (GMT-5:00)>
+      last-updated: <runtime-datestamp (YYYY-MM-DD) (GMT-5:00)>
+      path: <runtime-filepath>
+
+    metadata:
+      name: Alexandria Review Manifest <$RUNTIME_UNIQUE_IDENTIFIER>
+      status: active
+      description: >        
+        Alexandria Review Manifest documents.
+      tags:
+        - review-manifest
+
+    relations:
+      priority: null
+
+      reference: 
+        udi-ref-set: []
+        # List items by UDI reference.  e.g. prismata.kad.reference.glossary
+
+      imports: 
+        udi-ref-set:
+        # List items by UDI reference.  e.g. prismata.kad.reference.glossary
+        - alexandria.meta.adr.review-manifest-template
+
+      dependencies: 
+        udi-ref-set: []
+        # List items by UDI reference.  e.g. prismata.kad.reference.glossary
+
+    validation:
+      baseline-check:
+      inventory-check:
+      template-check:
+      scorecard-check:
+      provenance-check:
+      cmf-envelope-check:
+      udi-uniqueness-check:
+      evidence-link-check:
+      lineage-check:
+      seshat-check:
+      overall-status:
+
+    notes:   
+      
+    content:
+      baseline:
+        source:
+        review-date:
+        path:
+        repository-commit:
+        repository-ref:
+        target-namespace:
+        authority-precedence:
+        baseline-status:
+      
+      inventory:
+        discovered:
+        reviewed:
+        added:
+        modified:
+        removed:
+        reconciliation-status:
+        inventory-evidence-path:
+
+      provenance:
+        review-id:
+        review-date:
+        repository:
+        baseline-source:
+        baseline-review-date:
+        baseline-review-path:
+        artifacts-discovered:
+        artifacts-reviewed:
+        artifacts-added:
+        artifacts-modified:
+        artifacts-removed:
+        review-template:
+        review-template-version:
+        scoring-method:
+        scoring-method-version:
+        generating-agent:
+        author:
+        source-commit:
+        validation-status:
+
+      scoring:
+        method:
+        udi:
+        version:
+        formula:
+        weights:
+        rounding:
+        unavailable-evidence:
+        delta-rule:
+        evidence-paths:
+
+      handoff:
+        review-udi:
+        findings-udi:
+        proposal-udis:
+        experiment-udis:
+        lesson-udis:
+        promotion-udi:
+        seshat-status:
+        seshat-record-ids:
+        package-references:
+          - repository:
+            location:
+            immutable-reference:
+            integrity-hash:
+            signature-reference:
+            visibility:
+            retrieval-verified:

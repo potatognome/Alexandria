@@ -1,0 +1,97 @@
+id: AX-FINDINGS-2026-12-18
+udi: alexandria.agents.principal-finding-register.alexandria-kadd-evolution-2026-12-18
+kind: finding
+version: 1.0.0
+tenant: null
+
+source:
+  author: Alexandria Evolution Review
+  created: 2026-12-18
+  last-updated: 2026-12-18
+  path: evolution/findings/agent/2026-12-18-alexandria-kadd-evolution.findings-register.yaml
+
+metadata:
+  name: Alexandria KADD + Evolution Review Findings Register
+  description: >
+    Findings for the 2026-12-18 KADD and evolution-folder review cycle,
+    including template migration governance, lineage enforcement, KADD review
+    closure, and strict CMF/UDI gate continuity.
+  tags:
+    - finding
+    - alexandria
+    - kadd
+    - evolution
+    - governance
+    - validation
+
+relations:
+  priority: high
+  imports:
+    - alexandria.agents.principal-review.alexandria-kadd-evolution-review-2026-12-18
+  dependencies: []
+  excludes:
+    - PrismataCore substantive content
+
+validation:
+  agent-review:
+    review-status: completed
+    validation-status: valid
+    review-score: 62
+    last-review-date: 2026-12-18
+    next-review-date: null
+    last-review-path: evolution/reviews/agent/2026-12-18-alexandria-kadd-evolution-review-report.md
+    findings: []
+
+notes:
+  - Findings are grounded in repository evidence under evolution/, docs/, tooling/, and examples/logs.
+  - Review status remains BLOCKED until mandatory gates are implemented and validated.
+
+content:
+  status:
+    maturity: proposed
+  findings:
+    - id: AX-010
+      severity: high
+      confidence: high
+      title: Template migration lacks registry-backed enforcement
+      evidence:
+        - evolution/templates/cmf-wraps/alexandria-review-manifest-template.yaml
+        - examples/logs/cmf-populate-source-path.dryrun.log
+        - evolution/findings/agent/2026-12-12-cross-repository-cmf-udi-remediation-backlog.yaml
+      remediation: >
+        Enforce artifact-type template registry, versioned template selection,
+        and migration metadata validation (AX-CR-010).
+    - id: AX-011
+      severity: high
+      confidence: high
+      title: Cycle manifest lineage is not fully machine-verifiable
+      evidence:
+        - evolution/templates/cmf-wraps/alexandria-review-manifest-template.yaml
+        - evolution/reviews/agent/2026-12-18-alexandria-kadd-evolution-review-report.md
+        - evolution/change-requests/proposals/inbox/2026-12-10-AX-005-cycle-handoff-manifest.yaml
+      remediation: >
+        Require complete cycle-manifest linkage with integrity metadata and
+        fail on unresolved lineage edges (AX-CR-011).
+    - id: AX-012
+      severity: high
+      confidence: high
+      title: KADD layer review closure is incomplete for readiness assertions
+      evidence:
+        - evolution/kadd/README.md
+        - evolution/kadd/1-definitions/1-01-vision.yaml
+        - evolution/kadd/2-architecture/2-05-repository-structure.yaml
+      remediation: >
+        Add mandatory layer-closure gate before promotion-readiness decisions
+        can pass (AX-CR-012).
+    - id: AX-013
+      severity: medium
+      confidence: high
+      title: Strict CMF/UDI controls require continuous enforcement in governed paths
+      evidence:
+        - evolution/findings/agent/2026-12-12-cross-repository-cmf-udi-remediation-backlog.yaml
+        - evolution/findings/agent/2026-12-12-shared-policy-strict-scan-results.yaml
+        - evolution/change-requests/proposals/inbox/2026-12-12-AX-008-shared-validator-profile-structure.yaml
+      remediation: >
+        Enforce strict CMF root, UDI shape, and uniqueness gates for governed
+        evolution artifacts (AX-CR-013).
+

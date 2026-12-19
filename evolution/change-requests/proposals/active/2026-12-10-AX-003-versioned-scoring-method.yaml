@@ -1,13 +1,13 @@
 id: AX-CR-003
 udi: alexandria.agents-evolution.change-request.scoring-method-alexandria-audit-2026-12-10-003
 kind: change-request
-version: 1.0.0
+version: 1.0.1
 tenant: null
 source:
   author: Alexandria Independent Audit
   created: 2026-12-10
-  last-updated: 2026-12-10
-  path: evolution/proposals/inbox/2026-12-10-AX-003-versioned-scoring-method.yaml
+  last-updated: 2026-12-18
+  path: evolution/change-requests/proposals/inbox/2026-12-10-AX-003-versioned-scoring-method.yaml
 metadata:
   name: Publish Versioned Reproducible Scoring Method
   description: >
@@ -51,8 +51,11 @@ content:
     risks:
       - Initial recalibration of historical scores
   decision:
-    state: pending
-    approved_by: null
+    state: proposed
+    approved-by: null
+    approved-date: null
+    actioned-by: null
+    actioned-date: null
   implementation_notes: >
     Include score methodology UDI and version in every scorecard; do not reuse
     prior score values without baseline derivation evidence.

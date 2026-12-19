@@ -1,0 +1,75 @@
+id: AX-CR-011
+udi: alexandria.meta.change-request.cycle-manifest-lineage-enforcement-2026-12-18
+kind: change-request
+version: 1.0.1
+tenant: null
+
+source:
+  author: Alexandria Evolution Review
+  created: 2026-12-18
+  last-updated: 2026-12-18
+  path: evolution/change-requests/proposals/inbox/2026-12-18-AX-011-cycle-manifest-lineage-enforcement.yaml
+
+metadata:
+  name: Enforce Machine-Verifiable Cycle Manifest and Lineage
+  description: >
+    Require a complete cycle manifest linking review, findings, change requests,
+    experiments, lessons, and promotion evidence as a mandatory validation gate.
+  tags: [change-request, CR, manifest, lineage, handoff, governance]
+
+relations:
+  priority: high
+  imports:
+    udi-ref-set:
+      - alexandria.agents.principal-review.alexandria-kadd-evolution-review-2026-12-18
+      - alexandria.agents.principal-finding-register.alexandria-audit-2026-12-10
+  dependencies:
+    udi-ref-set:
+      - alexandria.agents-evolution.change-request.cycle-handoff-alexandria-audit-2026-12-10-005
+
+validation:
+  agent-review:
+    review-status: pending
+    validation-status: pending
+    review-score: null
+    last-review-date: null
+    next-review-date: null
+    last-review-path: null
+    findings:
+      - AX-011
+
+notes:
+  - Review-manifest template exists; enforcement must move from descriptive to executable.
+
+content:
+  status:
+    state: proposed
+  source:
+    review: evolution/reviews/agent/2026-12-18-alexandria-kadd-evolution-review-report.md
+    finding: AX-011
+  problem: >
+    Current handoff expectations are documented, but lineage is not enforced as
+    a machine-verifiable gate for complete cycle closure.
+  proposed_change: >
+    Require a cycle manifest instance containing resolved UDI links, baseline
+    identity, package references, integrity metadata, and Seshat evidence status
+    before a cycle can be marked complete.
+  rationale: >
+    Lifecycle lineage is required to prove traceability, reproducibility, and
+    promotion integrity across all cycle outputs.
+  impact:
+    benefits:
+      - Auditable end-to-end lineage
+      - Deterministic cycle closure criteria
+      - Stronger promotion evidence quality
+    risks:
+      - Additional manifest authoring and validation overhead
+  decision:
+    state: proposed
+    approved-by: null
+    approved-date: null
+    actioned-by: null
+    actioned-date: null
+  implementation_notes: >
+    Validation must fail when any required lineage edge is missing or unresolved.
+

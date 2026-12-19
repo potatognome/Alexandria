@@ -1,0 +1,273 @@
+id: artifact-governance
+udi: alexandria.kad.definitions.artifact-governance
+kind: kad-document
+version: 1.1.2
+tenant: null
+
+source:
+  created-by: Principal
+  created-date: 2026-12-18
+  last-modified-by: Principal
+  last-modified-date: 2026-12-18
+  path: evolution/kadd/1-definitions/1-07-artifact-governance.yaml
+
+metadata:
+  name: Artifact Governance
+  description: >
+    Defines the governance dimensions that apply to all artifacts
+    within the Prismata ecosystem, including origin, priority,
+    and validation, and establishes principles, rules, and examples
+    for managing these dimensions consistently.
+
+  tags:
+    - prismata
+    - governance
+    - artifact governance
+    - promotion
+    - origin
+    - priority
+    - validation
+    - reference
+
+relations:
+  domain:
+    - Operational Context
+    - User Scenarios
+    - Ecosystem Narratives
+
+  scope:
+    - Illustrative Scenarios
+    - Human-Centered Examples
+    - Problem Context
+    - Ecosystem Value
+    - Opportunity Exploration
+
+  exclusions:
+    - Requirements
+    - Architecture
+    - Design Decisions
+    - Implementation Details
+    - Test Cases
+    - Historical Records
+    - Research Findings
+    - Feature Requests
+    - Approved Roadmap Items
+
+  priority: high
+
+  conflict-resolution: >
+    Foundational narratives are illustrative and exploratory.
+    Narratives may inspire future concepts, planning,
+    requirements, capabilities, or ecosystem opportunities,
+    but do not constitute approved work. Vision, Principles,
+    Concepts, Architecture, Laws, Requirements, and Roadmaps
+    always take precedence.
+
+  imports:
+    udi-ref-set:
+      - alexandria.kad.reference.glossary
+      - alexandria.kad.reference.references
+      - alexandria.kad.reference.appendices
+      - alexandria.kad.definitions.documentation-discipline
+      - alexandria.kad.definitions.vision
+      - alexandria.kad.definitions.project-profile
+      - alexandria.kad.definitions.principles
+
+validation:
+  agent-review:
+    review-status: null
+    last-agent-review: null
+    next-agent-review: 2027-03-09
+    findings:
+      overall-rating: null
+      scorecard: []
+      udi-ref-set: []
+      file-paths: []
+  
+  principal-review:
+    review-status: null
+    last-principal-review: null
+    next-principal-review: 2027-03-09
+    findings:
+      overall-rating: null
+      scorecard: []
+      udi-ref-set: []
+      file-paths: []
+
+notes: 
+  - Artifact governance defines the rules and principles for managing artifacts within the Prismata ecosystem.
+  - It focuses on origin, priority, and validation as key governance dimensions.
+  - These dimensions are independent and should not be used as substitutes for one another.
+  - Proper artifact governance ensures clarity, accountability, and traceability within the ecosystem.
+  - It helps maintain the integrity and reliability of the artifacts used in decision-making and operational processes.
+
+content:
+  status: first-draft
+
+  purpose: >
+    Define the governance dimensions that apply
+    to all artifacts within the Prismata ecosystem.
+
+  governance:
+    owner: Principal
+    review-frequency: quarterly
+    review-principle: retrospectives improve future decisions without overriding approved architecture or policy
+    archive-policy: preserve-by-status
+    action-tracking: required
+    proposal-review-lifecycle:
+      - proposed
+      - in-review
+      - changes-requested
+      - approved
+      - implemented
+      - archived
+    proposal-workflow:
+      proposal-directory: evolution/proposals
+      review-directory: evolution/reviews
+      archive-directory: evolution/archive
+      historical-directory: evolution/historical
+
+  decision-principle: >
+    Artifact governance decisions shall be managed through the
+    same proposal-review-archive process used for KADD records.
+    Origin, priority, and validation are independent governance dimensions.
+    No dimension may be used as a substitute for another.
+
+  governance_dimensions:
+    - origin
+    - priority
+    - validation
+
+  origin:
+    purpose: >
+      Identify where an artifact originated.
+    question: >
+      Who created this artifact?
+    values:
+      - principal
+      - agent
+      - joint
+      - external
+    rules:
+      - Origin establishes provenance.
+      - Origin establishes lineage.
+      - Origin does not establish correctness.
+      - Origin does not establish validation status.
+      - Origin does not establish authority over evidence.
+
+  priority:
+    purpose: >
+      Determine workflow urgency and processing order.
+
+    question: >
+      How urgently should this artifact be addressed?
+
+    levels:
+      - null
+      - low
+      - medium
+      - high
+      - critical
+      - fatal
+      - catastrophic
+
+    rules:
+      - Priority affects workflow ordering.
+      - Priority affects review ordering.
+      - Priority does not establish correctness.
+      - Priority does not establish validation status.
+      - Priority does not override evidence.
+
+    examples:
+      principal-proposal:
+        description: >
+          May receive elevated processing priority
+          because it represents intentional direction.
+        implication: >
+          Elevated attention does not imply
+          elevated correctness.
+      catastrophic-finding:
+        description: >
+          May outrank all other work regardless
+          of origin.
+
+  validation:
+    purpose: >
+      Represent confidence established through
+      review, evidence, experimentation,
+      and verification.
+
+    question: >
+      What survived scrutiny?
+
+    states:
+      - unreviewed
+      - reviewed
+      - supported
+      - validated
+      - invalidated
+      - superseded
+
+    rules:
+      - Validation is evidence driven.
+      - Validation may increase.
+      - Validation may decrease.
+      - All origins are subject to validation.
+      - All priorities are subject to validation.
+      - Validation determines confidence.
+
+  falsifiability:
+    principle: >
+      Any artifact may be challenged,
+      tested, contradicted, superseded,
+      or invalidated.
+
+    examples:
+      principal-proposal:
+        valid_outcomes:
+          - validated
+          - invalidated
+          - superseded
+
+      agent-finding:
+        valid_outcomes:
+          - validated
+          - invalidated
+          - superseded
+
+  emergence_model:
+    principle: >
+      Principal-authored artifacts represent
+      intentional direction.
+      Agent-generated artifacts represent
+      emergent discovery.
+      Neither establishes correctness.
+
+    guidance:
+      - Intentional direction may influence priority.
+      - Emergent discoveries may influence priority.
+      - Validation remains independent.
+
+  governance_rule: >
+    Origin determines provenance.
+    Priority determines attention.
+    Validation determines confidence.
+
+  anti_patterns:
+    - Assuming principal authorship implies correctness.
+    - Assuming agent authorship implies lower validity.
+    - Using priority as evidence.
+    - Using authority as evidence.
+    - Skipping validation due to origin.
+
+  success_criteria:
+	- All artifacts preserve provenance.
+    - All artifacts may carry priority.
+    - All artifacts may be validated.
+    - Principal artifacts remain falsifiable.
+    - Agent artifacts may achieve validation.
+    - Confidence emerges from evidence.
+    - Validation remains independent of origin.
+    - Validation remains independent of priority.
+
+

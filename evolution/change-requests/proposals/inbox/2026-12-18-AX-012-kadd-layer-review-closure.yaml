@@ -1,0 +1,75 @@
+id: AX-CR-012
+udi: alexandria.meta.change-request.kadd-layer-review-closure-2026-12-18
+kind: change-request
+version: 1.0.1
+tenant: null
+
+source:
+  author: Alexandria Evolution Review
+  created: 2026-12-18
+  last-updated: 2026-12-18
+  path: evolution/change-requests/proposals/inbox/2026-12-18-AX-012-kadd-layer-review-closure.yaml
+
+metadata:
+  name: Require KADD Layer Review Closure Before Promotion
+  description: >
+    Enforce completed review coverage across KADD layers 1 through 5 before
+    collection-level readiness or promotion outcomes can be asserted.
+  tags: [change-request, CR, kadd, review-closure, promotion]
+
+relations:
+  priority: high
+  imports:
+    udi-ref-set:
+      - alexandria.agents.principal-review.alexandria-kadd-evolution-review-2026-12-18
+  dependencies:
+    udi-ref-set:
+      - alexandria.agents-evolution.change-request.baseline-inventory-alexandria-audit-2026-12-10-001
+      - alexandria.agents-evolution.change-request.versioned-scoring-alexandria-audit-2026-12-10-003
+
+validation:
+  agent-review:
+    review-status: pending
+    validation-status: pending
+    review-score: null
+    last-review-date: null
+    next-review-date: null
+    last-review-path: null
+    findings:
+      - AX-012
+
+notes:
+  - KADD README currently identifies the collection as a minimal first draft set.
+
+content:
+  status:
+    state: proposed
+  source:
+    review: evolution/reviews/agent/2026-12-18-alexandria-kadd-evolution-review-report.md
+    finding: AX-012
+  problem: >
+    KADD content is structurally populated but not uniformly closed with
+    completed review status and validated layer-level acceptance.
+  proposed_change: >
+    Add a layer-closure gate requiring completed review outcomes, scorecard
+    coverage, and baseline reconciliation for each KADD layer before promotion
+    readiness can pass.
+  rationale: >
+    Collection-level readiness claims must be grounded in complete layer-level
+    review evidence rather than draft-only status.
+  impact:
+    benefits:
+      - Clear readiness threshold for KADD maturity
+      - Reduced ambiguity in promotion decisions
+      - Better accountability for unresolved layers
+    risks:
+      - Longer cycle duration while closing open layers
+  decision:
+    state: proposed
+    approved-by: null
+    approved-date: null
+    actioned-by: null
+    actioned-date: null
+  implementation_notes: >
+    Block promotion readiness when any required layer remains null or pending.
+

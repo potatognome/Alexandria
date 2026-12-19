@@ -3,15 +3,21 @@ udi: udi:alexandria:review-category:content
 kind: review-category
 version: 1.0.0
 tenant: null
+
 source:
   author: Alexandria
   path: canonical/review-bank/categories/content.yaml
+
 metadata:
   name: Content
   description: Substance, completeness, and clarity.
+
 relations: {}
+
 validation:
   status: active
+
 notes: []
+
 content:
   category: content

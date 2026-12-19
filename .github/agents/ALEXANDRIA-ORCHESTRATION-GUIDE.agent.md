@@ -4,11 +4,11 @@ description: Orchestrates Alexandria's minimal 3-agent Knowledge Evolution Loop 
 ---
 
 udi: alexandria.meta.agents.alexandria-orchestration-guide
-version: 1.2.0
+version: 1.2.1
 source:
   author: Principal
   created: 2026-11-30
-  last-updated: 2026-12-04
+  last-updated: 2026-12-17
   path: .github/agents/ALEXANDRIA-ORCHESTRATION-GUIDE.agent.md
 argument-hint: "alexandria orchestration guide"
 
@@ -25,6 +25,7 @@ Alexandria does not own discovery (PHAROS) or governance-rule definition (KADD).
 ## Reference Additional Content Folder
 
 - Refer to the agent-guidelines.d/*.md for additions to these instructions.
+- Refer to agent-guidelines.manifest.md for manifest-level guidance.
 
 ## Agent Set (Minimal Viable)
 

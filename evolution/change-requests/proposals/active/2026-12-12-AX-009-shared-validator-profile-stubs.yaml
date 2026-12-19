@@ -1,14 +1,14 @@
 id: AX-CR-009
 udi: alexandria.meta.change-request.shared-validator-profile-stubs-2026-12-12
 kind: change-request
-version: 1.0.0
+version: 1.0.1
 tenant: null
 
 source:
   author: Alexandria CMF/UDI Assessment
   created: 2026-12-12
-  last-updated: 2026-12-12
-  path: evolution/proposals/inbox/2026-12-12-AX-009-shared-validator-profile-stubs.yaml
+  last-updated: 2026-12-18
+  path: evolution/change-requests/proposals/active/2026-12-12-AX-009-shared-validator-profile-stubs.yaml
 
 metadata:
   name: Generate Shared Validator Profile Stubs
@@ -62,3 +62,9 @@ content:
     Keep the stub contract and overlays aligned with AX-008 and evolve them into
     runtime policy files in PrismataCore validators/shared/policies.
 
+  decision:
+    state: proposed
+    approved-by: null
+    approved-date: null
+    actioned-by: null
+    actioned-date: null

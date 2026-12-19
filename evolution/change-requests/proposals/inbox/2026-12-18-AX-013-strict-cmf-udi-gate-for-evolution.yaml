@@ -1,0 +1,78 @@
+id: AX-CR-013
+udi: alexandria.meta.change-request.strict-cmf-udi-gate-for-evolution-2026-12-18
+kind: change-request
+version: 1.0.1
+tenant: null
+
+source:
+  author: Alexandria Evolution Review
+  created: 2026-12-18
+  last-updated: 2026-12-18
+  path: evolution/change-requests/proposals/inbox/2026-12-18-AX-013-strict-cmf-udi-gate-for-evolution.yaml
+
+metadata:
+  name: Enforce Strict CMF/UDI Gate for Evolution Artifacts
+  description: >
+    Require strict CMF root-field, UDI shape, and uniqueness validation for
+    governed evolution artifacts before review and promotion outputs are accepted.
+  tags: [change-request, CR, cmf, udi, strict-mode, validation]
+
+relations:
+  priority: high
+  imports:
+    udi-ref-set:
+      - alexandria.agents.principal-review.alexandria-kadd-evolution-review-2026-12-18
+      - alexandria.meta.finding.cross-repository-cmf-udi-remediation-backlog-2026-12-12
+      - alexandria.meta.finding.shared-policy-strict-scan-results-2026-12-12
+  dependencies:
+    udi-ref-set:
+      - alexandria.meta.change-request.shared-validator-profile-structure-2026-12-12
+
+validation:
+  agent-review:
+    review-status: pending
+    validation-status: pending
+    review-score: null
+    last-review-date: null
+    next-review-date: null
+    last-review-path: null
+    findings:
+      - AX-013
+
+notes:
+  - Drift history requires continued strict enforcement in governed paths.
+
+content:
+  status:
+    state: proposed
+  source:
+    review: evolution/reviews/agent/2026-12-18-alexandria-kadd-evolution-review-report.md
+    finding: AX-013
+  problem: >
+    Historical CMF/UDI drift indicates structural correctness can regress unless
+    strict validation remains a required gate for evolution-scoped governance
+    artifacts.
+  proposed_change: >
+    Require strict-mode validation for governed evolution artifacts, including
+    exact CMF roots, valid four-segment UDIs, and UDI uniqueness enforcement,
+    with explicit fail behavior on violations.
+  rationale: >
+    Promotion and handoff trust depends on structurally valid, uniquely
+    identifiable artifacts with enforceable provenance semantics.
+  impact:
+    benefits:
+      - Reduced structural drift risk
+      - Better cross-repository policy alignment
+      - Higher confidence in review-package integrity
+    risks:
+      - Increased CI and remediation workload during onboarding
+  decision:
+    state: proposed
+    approved-by: null
+    approved-date: null
+    actioned-by: null
+    actioned-date: null
+  implementation_notes: >
+    Keep strict enforcement for governed paths and advisory reporting for
+    templates/examples as defined by overlay policy.
+

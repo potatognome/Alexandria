@@ -3,15 +3,21 @@ udi: udi:alexandria:review-category:repository
 kind: review-category
 version: 1.0.0
 tenant: null
+
 source:
   author: Alexandria
   path: canonical/review-bank/categories/repository.yaml
+
 metadata:
   name: Repository
   description: Repository discovery and inventory.
+
 relations: {}
+
 validation:
   status: active
+
 notes: []
+
 content:
   category: repository

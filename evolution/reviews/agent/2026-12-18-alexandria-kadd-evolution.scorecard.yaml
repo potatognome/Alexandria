@@ -1,0 +1,113 @@
+id: AX-SCORECARD-2026-12-18
+udi: alexandria.agents.review.scorecard.alexandria-kadd-evolution-2026-12-18
+kind: scorecard
+version: 1.0.0
+tenant: null
+
+source:
+  author: Alexandria Evolution Review
+  created: 2026-12-18
+  last-updated: 2026-12-18
+  path: evolution/reviews/agent/2026-12-18-alexandria-kadd-evolution.scorecard.yaml
+
+metadata:
+  name: Alexandria KADD + Evolution Scorecard
+  description: >
+    Scorecard for the 2026-12-18 Alexandria KADD and evolution-folder review
+    cycle. Composite is interim equal-weighted pending full versioned scoring
+    model enforcement.
+  tags:
+    - scorecard
+    - alexandria
+    - kadd
+    - evolution
+    - review-cycle
+
+relations:
+  priority: high
+  imports:
+    - alexandria.agents.principal-review.alexandria-kadd-evolution-review-2026-12-18
+    - alexandria.agents.principal-finding-register.alexandria-kadd-evolution-2026-12-18
+  dependencies: []
+
+validation:
+  agent-review:
+    review-status: completed
+    validation-status: valid
+    review-score: 62
+    last-review-date: 2026-12-18
+    next-review-date: null
+    last-review-path: evolution/reviews/agent/2026-12-18-alexandria-kadd-evolution-review-report.md
+    findings: []
+
+notes:
+  - This scorecard reflects current repository evidence and remains BLOCKED for readiness.
+  - Composite weighting is equal-weighted interim until AX-003 scoring governance is fully enforced.
+
+content:
+  review:
+    review-udi: alexandria.agents.principal-review.alexandria-kadd-evolution-review-2026-12-18
+    review-path: evolution/reviews/agent/2026-12-18-alexandria-kadd-evolution-review-report.md
+    review-status: BLOCKED
+  scoring-method:
+    method-udi: alexandria.meta.scoring.interim-equal-weighted
+    method-version: 0.1.0-draft
+    formula: equal-weighted-average
+    baseline: current-repository-state-2026-12-18
+  dimensions:
+    - name: Completeness
+      score: 63
+      rationale: Strong draft coverage across layers, but closure controls remain incomplete.
+    - name: Clarity
+      score: 74
+      rationale: Responsibilities and intent are clear in KADD and governance artifacts.
+    - name: Consistency
+      score: 62
+      rationale: Template-path migration and artifact-path conventions remain uneven.
+    - name: Coherence
+      score: 71
+      rationale: Lifecycle intent is coherent; enforcement between stages is incomplete.
+    - name: Maturity
+      score: 56
+      rationale: Process is still transition-stage from draft controls to validated gates.
+    - name: Traceability
+      score: 52
+      rationale: Lineage expectations exist, but machine-verifiable cycle linkage is incomplete.
+    - name: Actionability
+      score: 75
+      rationale: Existing findings and proposals are concrete and implementation-ready.
+    - name: Risk Posture
+      score: 48
+      rationale: Missing gate enforcement still permits governance drift.
+  layer-scorecard:
+    - layer: 1
+      name: Definitions
+      files: 4
+      composite-score: 72
+    - layer: 2
+      name: Architecture
+      files: 4
+      composite-score: 68
+    - layer: 3
+      name: Planning
+      files: 1
+      composite-score: 58
+    - layer: 4
+      name: Implementation
+      files: 1
+      composite-score: 54
+    - layer: 5
+      name: Post-Implementation
+      files: 2
+      composite-score: 61
+  composite:
+    score: 62
+    delta: null
+    delta-rationale: prior authoritative baseline not finalized
+  readiness:
+    state: blocked
+    blockers:
+      - missing-baseline-and-inventory-gate-enforcement
+      - missing-versioned-scoring-method-enforcement
+      - incomplete-cycle-manifest-lineage-enforcement
+      - incomplete-kadd-layer-review-closure

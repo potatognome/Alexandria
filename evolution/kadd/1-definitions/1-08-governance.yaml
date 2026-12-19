@@ -1,14 +1,15 @@
 id: KAD-GOV-1-00-AUTHORITY-BOUNDARIES
-udi: alexandria.kad.governance.authority-boundaries
+udi: alexandria.kad.definitions.authority-boundaries
 kind: knowledge architecture document
-version: 1.0.0
+version: 1.0.1
 tenant: null
 
 source:
-  author: Principal
-  created: 2026-12-11
-  last-updated: 2026-12-11
-  path: canonical/kadd/governance/authority-boundaries.yaml
+  created-by: Principal
+  created-date: 2026-12-11
+  last-modified-by: Principal
+  last-modified-date: 2026-12-18
+  path: evolution/kadd/1-definitions/1-08-governance.yaml
 
 metadata:
   name: Alexandria Authority Boundaries

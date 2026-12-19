@@ -21,6 +21,7 @@ Determine whether a reviewed KADD collection is ready for promotion outcomes (fo
 ## Reference Additional Content Folder
 
 - Refer to the agent-guidelines.d/*.md for additions to these instructions.
+- Refer to agent-guidelines.manifest.md for manifest-level guidance.
 
 ## Ownership Boundary
 

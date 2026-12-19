@@ -4,11 +4,11 @@ description: Performs single-layer and cross-layer KADD review, consistency chec
 ---
 
 udi: alexandria.meta.agents.alexandria-review-agent
-version: 1.2.1
+version: 1.2.2
 source:
   author: Principal
   created: 2026-11-30
-  last-updated: 2026-12-14
+  last-updated: 2026-12-17
   path: .github/agents/alexandria-review-agent.agent.md
 argument-hint: "alexandria review cycle"
 
@@ -28,6 +28,7 @@ Produce a complete, evidence-based review of a KADD collection, including:
 ## Reference Additional Content Folder
 
 - Refer to the agent-guidelines.d/*.md for additions to these instructions.
+- Refer to agent-guidelines.manifest.md for manifest-level guidance.
 
 ## Ownership Boundary
 

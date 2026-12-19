@@ -1,0 +1,78 @@
+id: AX-CR-010
+udi: alexandria.meta.change-request.template-registry-migration-enforcement-2026-12-18
+kind: change-request
+version: 1.0.0
+tenant: null
+
+source:
+  author: Alexandria Evolution Review
+  created: 2026-12-18
+  last-updated: 2026-12-18
+  path: evolution/change-requests/proposals/inbox/2026-12-18-AX-010-template-registry-migration-enforcement.yaml
+
+metadata:
+  name: Enforce Template Registry and Migration Validation
+  description: >
+    Require artifact-type template resolution, versioned template selection, and
+    migration validation from legacy template paths to evolution-scoped
+    templates.
+  tags: [change-request, CR, template, migration, registry, validation]
+
+relations:
+  priority: high
+  imports:
+    udi-ref-set:
+      - alexandria.agents.principal-review.alexandria-kadd-evolution-review-2026-12-18
+      - alexandria.agents.principal-finding-register.alexandria-audit-2026-12-10
+  dependencies:
+    udi-ref-set:
+      - alexandria.agents-evolution.change-request.template-selection-alexandria-audit-2026-12-10-006
+
+validation:
+  agent-review:
+    review-status: pending
+    validation-status: pending
+    review-score: null
+    last-review-date: null
+    next-review-date: null
+    last-review-path: null
+    findings:
+      - AX-010
+
+notes:
+  - Templates are now maintained under evolution/templates and require explicit governance mapping.
+
+content:
+  status:
+    state: proposed
+  source:
+    review: evolution/reviews/agent/2026-12-18-alexandria-kadd-evolution-review-report.md
+    finding: AX-010
+  problem: >
+    Template files were moved under evolution/templates, but artifact generation
+    and validation do not yet enforce a single authoritative template registry
+    and migration evidence for legacy paths.
+  proposed_change: >
+    Define and enforce an artifact-type-to-template registry with template UDI,
+    version, required fields, and validation rules. Require migration metadata
+    when legacy template paths are detected.
+  rationale: >
+    Registry-backed enforcement prevents stale template selection, improves
+    provenance consistency, and makes template transitions auditable.
+  impact:
+    benefits:
+      - Deterministic template selection
+      - Auditable template migrations
+      - Reduced path/reference drift
+    risks:
+      - Additional maintenance for template registry updates
+  decision:
+    state: proposed
+    approved-by: null
+    approved-date: null
+    actioned-by: null
+    actioned-date: null
+
+  implementation_notes: >
+    Add registry resolution and migration checks to validation workflows before
+    review-package acceptance.

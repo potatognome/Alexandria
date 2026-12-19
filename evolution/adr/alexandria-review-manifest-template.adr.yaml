@@ -1,0 +1,73 @@
+id: review-manifest-template-adr
+udi: alexandria.meta.adr.review-manifest-template
+kind: architecture-decision-record
+version: 1.1.1
+tenant: null
+
+source:
+  author: Principal
+  created: 2026-12-17
+  last-updated: 2026-12-18
+  path: /evolution/adr/alexandria-review-manifest-template.adr.yaml
+
+metadata:
+  name: Alexandria Review Manifest Template ADR
+  status: approved
+  description: >
+    Approval to define and implement the Alexandria Review Manifest template.
+  tags:
+    - architecture-decision-record
+    - ADR
+
+relations:
+  priority: high
+
+  reference:
+    udi-ref-set: []
+    # List items by UDI reference.  e.g. prismata.kad.reference.glossary
+    - alexandria.agents.principal-review.alexandria-audit-process-2026-12-10
+    - alexandria.agents-evolution.change-request.template-selection-alexandria-audit-2026-12-10-006
+    - alexandria.agents-evolution.change-request.baseline-inventory-alexandria-audit-2026-12-10-001
+
+  imports:
+    udi-ref-set: 
+    # List items by UDI reference.  e.g. prismata.kad.reference.glossary
+
+  dependencies: 
+    udi-ref-set: 
+    # List items by UDI reference.  e.g. prismata.kad.reference.glossary
+    - alexandria.meta.templates.review-manifest
+  
+  validation:
+    agent-review:
+      review-status: null
+      validation-status: null
+      review-score: null
+      last-review-date: null
+      next-review-date: null
+      last-review-path: null
+      findings: []
+
+    principal-review:
+      review-status: completed
+      validation-status: passed
+      review-score: null
+      last-review-date: 2026-12-17
+      next-review-date: 2027-03-17
+      last-review-path: null
+      findings: 
+        - 2026-12-17 - Built full first draft.  Passed principal review.
+
+  notes: 
+    - Alexandria Review Manifests document all aspects of the review process for transparency & provenance.
+    - Artifact references are always tracked by their UDI (Unique Document Identifier) references.
+    - When specifying UDI values that may include multiple entries (for imports, dependencies, and other
+      relationships), they must be referenced with the subfield `udi-ref-set`, which ensures consistent traceability
+    - When specifying UDI values that are always singular, use `udi-ref`.
+    - 2026-12-18 - Updated notes to include guidance on UDI references for imports, dependencies, and other relationships.
+    - 2026-12-18 - Added template-content section with udi-ref for the review-manifest template.
+    - 2026-12-18 - Added references to relations section for the review-manifest template.
+
+content:
+  template-content:
+    udi-ref: alexandria.meta.templates.review-manifest

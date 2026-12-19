@@ -1,7 +1,7 @@
 id: AX-CR-008
 udi: alexandria.meta.change-request.shared-validator-profile-structure-2026-12-12
 kind: change-request
-version: 1.0.0
+version: 1.0.1
 tenant: null
 
 source:
@@ -210,8 +210,11 @@ content:
       - Initial policy alignment effort across repositories
       - Potential temporary CI noise during rollout
   decision:
-    state: pending
-    approved_by: null
+    state: proposed
+    approved-by: null
+    approved-date: null
+    actioned-by: null
+    actioned-date: null
   implementation_notes: >
     Keep the validator core centralized and policy overlays decentralized by
     repository ownership. Promotion and handoff workflows should consume strict

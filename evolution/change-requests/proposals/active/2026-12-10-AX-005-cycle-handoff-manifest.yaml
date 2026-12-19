@@ -1,14 +1,14 @@
 id: AX-CR-005
 udi: alexandria.agents-evolution.change-request.cycle-handoff-alexandria-audit-2026-12-10-005
 kind: change-request
-version: 1.0.0
+version: 1.0.1
 tenant: null
 
 source:
   author: Alexandria Independent Audit
   created: 2026-12-10
-  last-updated: 2026-12-10
-  path: evolution/proposals/inbox/2026-12-10-AX-005-cycle-handoff-manifest.yaml
+  last-updated: 2026-12-18
+  path: evolution/change-requests/proposals/active/2026-12-10-AX-005-cycle-handoff-manifest.yaml
 
 metadata:
   name: Add Machine-Readable Cycle Handoff Manifest
@@ -61,8 +61,11 @@ content:
     risks:
       - Schema implementation effort
   decision:
-    state: pending
-    approved_by: null
+    state: proposed
+    approved-by: null
+    approved-date: null
+    actioned-by: null
+    actioned-date: null
   implementation_notes: >
     Validate every finding-to-proposal and proposal-to-expected-outcome link.
     Block promotion when required lineage fields are missing.

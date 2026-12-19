@@ -1,23 +1,27 @@
 id: AX-CR-002
 udi: alexandria.agents-evolution.change-request.provenance-udi-alexandria-audit-2026-12-10-002
 kind: change-request
-version: 1.0.0
+version: 1.0.1
 tenant: null
+
 source:
   author: Alexandria Independent Audit
   created: 2026-12-10
-  last-updated: 2026-12-10
-  path: evolution/proposals/inbox/2026-12-10-AX-002-provenance-udi-controls.yaml
+  last-updated: 2026-12-18
+  path: evolution/change-requests/proposals/inbox/2026-12-10-AX-002-provenance-udi-controls.yaml
+
 metadata:
   name: Enforce Provenance and Unique UDI Controls
   description: >
     Replace generic wrapper provenance and enforce cycle-specific unique UDIs.
   tags: [change-request, CR, provenance, udi]
+
 relations:
   priority: high
   imports:
     - alexandria.agents.principal-finding-register.alexandria-audit-2026-12-10
   dependencies: []
+
 validation:
   agent-review:
     review-status: pending
@@ -27,7 +31,9 @@ validation:
     next-review-date: null
     last-review-path: null
     findings: [AX-002]
+
 notes:
+
 content:
   status:
     state: proposed
@@ -53,8 +59,11 @@ content:
       - Wrapper compatibility changes
       - Migration of existing wrapper output
   decision:
-    state: pending
-    approved_by: null
-  implementation_notes: >
+    state: proposed
+    approved-by: null
+    approved-date: null
+    actioned-by: null
+    actioned-date: null
+ implementation_notes: >
     Add wrapper parameters and post-wrap UDI validation. Preserve existing
     content.markdown exactly.

@@ -3,15 +3,21 @@ udi: udi:alexandria:review-category:compliance
 kind: review-category
 version: 1.0.0
 tenant: null
+
 source:
   author: Alexandria
   path: canonical/review-bank/categories/compliance.yaml
+
 metadata:
   name: Compliance
   description: Policy and standards conformance.
+
 relations: {}
+
 validation:
   status: active
+
 notes: []
+
 content:
   category: compliance

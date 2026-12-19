@@ -3,15 +3,21 @@ udi: udi:alexandria:review-category:archival
 kind: review-category
 version: 1.0.0
 tenant: null
+
 source:
   author: Alexandria
   path: canonical/review-bank/categories/archival.yaml
+
 metadata:
   name: Archival
   description: Archival, supersession, and retention.
+
 relations: {}
+
 validation:
   status: active
+
 notes: []
+
 content:
   category: archival
