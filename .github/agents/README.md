@@ -1,11 +1,12 @@
 # Alexandria Agents
 
 udi: alexandria.agents.readme.first
-version: 1.1.2
+version: 1.1.3
 source:
-  author: Principal
-  created: 2026-11-30
-  last-updated: 2026-12-04
+  created-by: Principal
+  created-date: 2026-11-30
+  last-modified-by: Principal
+  last-modified-date: 2026-12-20
   path: .github/agents/README.md
 
 ## Purpose

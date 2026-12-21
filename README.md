@@ -1,5 +1,14 @@
 # Alexandria
 
+udi: alexandria.meta.readme.first
+version: 1.1.0
+source:
+  created-by: Principal
+  created-date: 2026-11-30
+  last-modified-by: Principal
+  last-modified-date: 2026-12-20
+  path: README.md
+
 ## Knowledge Preservation & Evolution Methodology
 
 - Alexandria is a methodology for preserving, validating, challenging, and evolving understanding over time.
@@ -8,7 +17,7 @@
 
 ---
 
-# Mission
+## Mission
 
 Alexandria exists to answer:
 
@@ -16,7 +25,7 @@ Alexandria exists to answer:
 
 ---
 
-# Philosophy
+## Philosophy
 
 Knowledge is more than conclusions.
 
@@ -33,7 +42,7 @@ Alexandria exists to preserve and strengthen the reliability of knowledge over t
 
 ---
 
-# Responsibilities
+## Responsibilities
 
 Alexandria owns:
 
@@ -47,7 +56,7 @@ Alexandria owns:
 
 ---
 
-# Inputs
+## Inputs
 
 - KAD Collections
 - Reviews
@@ -58,7 +67,7 @@ Alexandria owns:
 
 ---
 
-# Outputs
+## Outputs
 
 - Reviews
 - Scorecards
@@ -71,7 +80,7 @@ Alexandria owns:
 
 ---
 
-# Experiment Framework
+## Experiment Framework
 
 Alexandria supports:
 
@@ -90,7 +99,7 @@ Alexandria supports:
 
 ---
 
-# Validation Workflow
+## Validation Workflow
 
 Claim
     ↓
@@ -119,7 +128,7 @@ Confidence
 
 ---
 
-# Relationship to Other Systems
+## Relationship to Other Systems
 
 PHAROS
     discovers understanding
@@ -138,7 +147,7 @@ Sia
 
 ---
 
-# Guiding Principles
+## Guiding Principles
 
 1. Evidence should accompany conclusions.
 2. Confidence should be justified.
@@ -151,7 +160,7 @@ Sia
 
 ---
 
-# Core Question
+## Core Question
 
 What did we learn and how do we know?
 

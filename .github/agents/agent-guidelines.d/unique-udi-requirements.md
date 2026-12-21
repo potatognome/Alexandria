@@ -1,4 +1,4 @@
-# Unique UDI Requirements (CRITICAL)
+# Unique UDI Requirements
 
 udi: alexandria.meta.agent-guidelines.unique-udi-requirements
 version: 1.0.0
@@ -8,7 +8,7 @@ source:
   last-updated: 2026-12-04
   path: .github/agents/agent-guidelines.d/unique-udi-requirements.md
 
-## Unique UDI Requirements (CRITICAL)
+## Key Requirements
 
 - Every artifact in the output set must have a unique `udi`.
 - Do not reuse the same `udi` for multiple files in a cycle.
