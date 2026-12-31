@@ -1,12 +1,12 @@
 # Alexandria Guidelines Manifest
 
 udi: alexandria.meta.manifest.agent-guidelines
-version: 1.0.0
+version: 1.0.1
 source:
   created-by: Principal
   created-date: 2026-12-20
   last-modified-by: Principal
-  last-modified-date: 2026-12-20
+  last-modified-date: 2026-12-31
   path: .github/copilot-instructions.md
 
 ## Purpose
@@ -24,4 +24,4 @@ Agents should follow the guidelines outlined in this document when performing ta
 ## Additional Instructions
 
 Agents should also refer to the .github/agents/agent-guidelines.d/*.md files for any supplementary instructions or updates regarding agent reviews and generated artifacts from those reviews.
-Agents should also refer to the .github/copilot-instructions.d/*.md files for any supplementary instructions or updates to the guidelines.f
+Agents should also refer to the .github/copilot-instructions.d/*.md files for any supplementary instructions or updates to the guidelines.
