@@ -1,12 +1,17 @@
 # Alexandria Tooling Developer Guide
 
-udi: alexandria.docs.developer-guide.tooling-guide
-version: 1.0.0
+```yaml
+udi: alexandria.docs.dev-guide.tooling-guide
+version: 1.0.1
 source:
-  author: Principal
-  created: 2026-12-04
-  last-updated: 2026-12-04
-  path: docs/tooling.developer-guide.md
+  created-by: Principal
+  created-date: 2026-12-04
+  last-updated-by: Principal
+  last-updated-date: 2026-12-31
+  path: docs/tooling.dev-guide.md
+```
+
+---
 
 ## Purpose
 
